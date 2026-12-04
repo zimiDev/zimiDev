@@ -15,7 +15,7 @@
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [UZEX AI](https://github.com/zimiDev/uzex-ai) | Answers questions about commodity exchange deals using query results as evidence. | Python, FastAPI, DuckDB, Gemini |
-| [BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization) | Shows how breadth-first and depth-first search explore a grid. Includes a grid editor, step-by-step playback, and algorithm tests. [Live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | JavaScript, HTML, CSS<br>[![Algorithm tests](https://github.com/zimiDev/bfs_and_dfs_visualization/actions/workflows/algorithm-tests.yml/badge.svg?branch=main)](https://github.com/zimiDev/bfs_and_dfs_visualization/actions/workflows/algorithm-tests.yml) |
+| [BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization) | Shows how breadth-first and depth-first search explore a grid. Includes a grid editor, step-by-step playback, and algorithm tests. [Live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | JavaScript, HTML, CSS<br>[![Algorithm test source](https://img.shields.io/badge/Algorithm%20tests-view%20source-123524?style=flat-square)](https://github.com/zimiDev/bfs_and_dfs_visualization/blob/main/algorithms.test.js) |
 | [Navbatchi](https://github.com/zimiDev/navbatchi-bot-) | Automates duty schedules and reminders in Telegram. | Python |
 
 ## Algorithms and coursework
