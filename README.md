@@ -23,7 +23,7 @@
 # clipped from a notebook margin
 name:     Azimjon
 alias:    Zimi
-role:     Software Engineer 
+role:     AI & Software Engineer
 system:   Linux
 studying: AI Solutions & Applications @ PDP University
 ```
@@ -31,7 +31,7 @@ studying: AI Solutions & Applications @ PDP University
 > ✂️ *"I like understanding how things work, not just making them work."*
 
 🎓 Student — Artificial Intelligence Solutions and Applications
-💻 Python Backend Developer
+💻 I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
 🐧 Linux is where I actually live, not just where I `ssh` into
 🧩 LeetCode problem solver, one scrap at a time
 📚 42.uz Express Algorithm — graduated
@@ -184,7 +184,7 @@ RESULT
 <!-- ============ SCRAP 10 · PROJECTS ============ -->
 <img src="./assets/banner_10_projects.svg" width="100%">
 
-<table><tr><td>📌 <b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br><sub>Interactive graph traversal · JavaScript</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">View demo ↗</a></td><td>🩺 <b><a href="https://github.com/zimiDev/for_class_work_medlink">CareTrack Clinic</a></b><br><sub>Clinic class project · React &amp; Node.js</sub></td></tr><tr><td>🧩 <b><a href="https://github.com/zimiDev/leetcode_solutions">LeetCode Solutions</a></b><br><sub>Algorithms and data structures · Python</sub></td><td>✂️ <b><a href="https://github.com/zimiDev/portifolio-">Portfolio</a></b><br><sub>Personal site · HTML, CSS &amp; JavaScript</sub></td></tr></table>
+<table><tr><td>📌 <b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br><sub>Interactive graph traversal · JavaScript</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">View demo ↗</a></td><td>🔔 <b><a href="https://github.com/zimiDev/navbatchi-bot-">Navbatchi Bot</a></b><br><sub>Rotating duty schedules and reminders · Python &amp; Telegram</sub></td></tr><tr><td>🧩 <b><a href="https://github.com/zimiDev/leetcode_solutions">LeetCode Solutions</a></b><br><sub>Algorithms and data structures · Python</sub></td><td>✂️ <b><a href="https://zimi.uz/#projects">Portfolio</a></b><br><sub>Personal site · HTML, CSS &amp; JavaScript</sub></td></tr></table>
 
 <img src="./assets/divider_b.svg" width="100%">
 
@@ -237,7 +237,7 @@ RESULT
 
 <br><br>
 
-<a href="https://www.zimi.uz">🌐 Website</a> · <a href="https://github.com/zimiDev">GitHub</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://t.me/zimidev">Telegram</a> · <a href="mailto:zimidevs@gmail.com">Email</a>
+<a href="https://zimi.uz/">🌐 Website</a> · <a href="https://github.com/zimiDev">GitHub</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://t.me/zimidev">Telegram</a> · <a href="mailto:zimidevs@gmail.com">Email</a>
 
 <br><br>
 
