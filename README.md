@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero_zimi.svg" width="940" alt="Zimi in cut-paper lettering on a collage of notebook paper, with PDP University and Python stickers">
+  <img src="./assets/hero_zimi.svg" width="940" alt="Azimjon, also known as Zimi, in cut-paper lettering surrounded by university and technology stickers">
 </p>
 
 # Azimjon Yusupov
