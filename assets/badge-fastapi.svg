@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="28" viewBox="0 0 79 28">
+  <title>FastAPI</title>
+  <path d="M1 2H78V24L72 27 13 25 1 27Z" fill="#aac3af" stroke="#504437"/>
+  <text x="39.5" y="18" fill="#24251f" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13">FastAPI</text>
+</svg>
