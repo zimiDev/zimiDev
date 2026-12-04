@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28">
+  <title>PostgreSQL</title>
+  <path d="M1 2H107V24L101 27 13 25 1 27Z" fill="#c8b8d7" stroke="#504437"/>
+  <text x="54" y="18" fill="#24251f" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13">PostgreSQL</text>
+</svg>
