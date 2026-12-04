@@ -125,7 +125,7 @@
       <path d="M0,-18 C-11,-18 -20,-9 -20,2 C-20,11 -14,19 -6,21 C-5,21 -4,20 -4,19                L-4,15 C-10,17 -12,13 -12,13 C-13,11 -15,10 -15,10 C-17,9 -14,9 -14,9                C-12,9 -11,11 -11,11 C-9,15 -5,13 -4,12 C-4,10 -3,9 -2,8                C-8,7 -14,5 -14,-4 C-14,-7 -13,-9 -11,-11 C-11,-12 -12,-14 -10,-17                C-10,-17 -8,-18 -4,-15 C-1,-16 2,-16 5,-15 C9,-18 11,-17 11,-17                C13,-14 12,-12 12,-11 C14,-9 15,-7 15,-4 C15,5 9,7 3,8 C4,9 5,11 5,14                L5,19 C5,20 6,21 7,21 C15,19 21,11 21,2 C21,-9 12,-18 0,-18 Z"/>
     </g></g>
       <text x="0" y="27.0" text-anchor="middle" font-family="'Fira Code', 'Courier New', monospace" font-size="9" fill="#20201c" letter-spacing="1">GITHUB</text>
-    </g><g transform="translate(705,87) rotate(-8)">
+    </g><g transform="translate(470.0,40) rotate(-3)">
       <path d="M -30.0,-31.2 L -24.7,-31.2 L -19.3,-28.0 L -14.0,-28.5 L -8.7,-28.7 L -3.3,-29.6 L 2.0,-27.0 L 7.3,-30.0 L 12.7,-29.8 L 18.0,-30.8 L 23.3,-30.1 L 28.7,-27.0 L 34.0,-29.1 L 34.0,33.9 L 28.7,33.1 L 23.3,35.7 L 18.0,33.6 L 12.7,36.3 L 7.3,35.8 L 2.0,35.9 L -3.3,33.2 L -8.7,35.1 L -14.0,33.1 L -19.3,35.2 L -24.7,35.8 L -30.0,33.2 Z" fill="#00000050"/>
       <path d="M -32.0,-29.9 L -26.7,-30.4 L -21.3,-33.2 L -16.0,-30.8 L -10.7,-32.0 L -5.3,-31.1 L 0.0,-31.8 L 5.3,-31.8 L 10.7,-33.1 L 16.0,-30.7 L 21.3,-30.1 L 26.7,-29.9 L 32.0,-30.1 L 32.0,29.8 L 26.7,30.8 L 21.3,33.8 L 16.0,30.9 L 10.7,30.4 L 5.3,33.1 L 0.0,32.0 L -5.3,30.8 L -10.7,31.7 L -16.0,32.2 L -21.3,30.6 L -26.7,32.9 L -32.0,34.0 Z" fill="#dfe6e4" stroke="#20201c" stroke-width="1.4"/>
       <path d="M -32.0,-29.9 L -26.7,-30.4 L -21.3,-33.2 L -16.0,-30.8 L -10.7,-32.0 L -5.3,-31.1 L 0.0,-31.8 L 5.3,-31.8 L 10.7,-33.1 L 16.0,-30.7 L 21.3,-30.1 L 26.7,-29.9 L 32.0,-30.1 L 32.0,29.8 L 26.7,30.8 L 21.3,33.8 L 16.0,30.9 L 10.7,30.4 L 5.3,33.1 L 0.0,32.0 L -5.3,30.8 L -10.7,31.7 L -16.0,32.2 L -21.3,30.6 L -26.7,32.9 L -32.0,34.0 Z" fill="url(#halftone)"/>
@@ -202,7 +202,7 @@
     </g>
 
   <line x1="280.0" y1="184" x2="660.0" y2="184" stroke="#b5551f" stroke-width="1.2" opacity="0.6" stroke-dasharray="1 4"/>
-  <text x="470.0" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#20201c">AI &amp; Software Engineer</text>
+  <text x="470.0" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#20201c">Software Engineer · Backend · Algorithms · AI</text>
 
   <g transform="translate(60,12) rotate(-10)" opacity="0.82"><rect x="-27.0" y="-10.0" width="54" height="20" fill="#cdd8c9"/><rect x="-27.0" y="-10.0" width="54" height="20" fill="url(#tapeTexture)"/></g><g transform="translate(876,16) rotate(9)" opacity="0.82"><rect x="-27.0" y="-10.0" width="54" height="20" fill="#d9c2a8"/><rect x="-27.0" y="-10.0" width="54" height="20" fill="url(#tapeTexture)"/></g><g transform="translate(70,284) rotate(8)" opacity="0.82"><rect x="-27.0" y="-10.0" width="54" height="20" fill="#d9c2a8"/><rect x="-27.0" y="-10.0" width="54" height="20" fill="url(#tapeTexture)"/></g><g transform="translate(870,286) rotate(-9)" opacity="0.82"><rect x="-27.0" y="-10.0" width="54" height="20" fill="#cdd8c9"/><rect x="-27.0" y="-10.0" width="54" height="20" fill="url(#tapeTexture)"/></g>
 </svg>
