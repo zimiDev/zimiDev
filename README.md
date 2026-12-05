@@ -5,7 +5,6 @@
 <sub>PYTHON · LINUX · POSTGRES · DOCKER · GITHUB · Go · GOLANG</sub>
 
 
-
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2800&pause=900&color=3A8586&background=00000000&center=true&vCenter=true&width=650&lines=Backend+%E2%80%A2+Algorithms+%E2%80%A2+AI;Linux+is+my+primary+environment;scraps+of+logic%2C+glued+into+systems" alt="Typing SVG" />
 
 <br>
@@ -18,7 +17,8 @@
 
 <br>
 
-<!-- ============ SCRAP 01 · WHOAMI ============ -->
+<table><tr><td align="center" width="25%"><a href="#who-am-i"><img src="./assets/courtyard/spring.webp" width="100%" alt="A spring feeds the turquoise courtyard canal"><br><b>Who am I</b></a></td><td align="center" width="25%"><a href="#stack"><img src="./assets/courtyard/loom.webp" width="100%" alt="An artisan weaving atlas silk beside the canal"><br><b>Stack</b></a></td><td align="center" width="25%"><a href="#philosophy"><img src="./assets/courtyard/tapchan.webp" width="100%" alt="Two clay elders share tea on a carved tapchan"><br><b>Philosophy</b></a></td><td align="center" width="25%"><a href="#connect"><img src="./assets/courtyard/gate.webp" width="100%" alt="A seated clay elder near the waterwheel and garden gate"><br><b>Connect</b></a></td></tr></table>
+
 ## Who am I
 
 ```yaml
@@ -32,34 +32,21 @@ studying: AI Solutions & Applications @ PDP University
 
 > ✂️ *"I like understanding how things work, not just making them work."*
 
-🎓 Student — Artificial Intelligence Solutions and Applications
-💻 I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
-🐧 Linux is where I actually live, not just where I `ssh` into
-🧩 LeetCode problem solver, one scrap at a time
-📚 42.uz Express Algorithm — graduated
+<table><tr><td valign="middle"><p>🎓 Student — Artificial Intelligence Solutions and Applications</p><p>💻 I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.</p><p>🐧 Linux is where I actually live, not just where I <code>ssh</code> into</p><p>🧩 LeetCode problem solver, one scrap at a time</p><p>📚 42.uz Express Algorithm — graduated</p></td><td width="36%" align="center"><img src="./assets/courtyard/spring.webp" width="100%" alt="A spring feeds the turquoise courtyard canal"></td></tr></table>
 
-<!-- ============ SCRAP 02 · STACK ============ -->
-<img src="./assets/uzbek/ceramics.webp" width="100%" alt="">
 
 ## Stack
 
 <sub>cut from different sheets</sub>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,go,fastapi,nodejs,postgres,linux,git,github&theme=dark" alt="stack icons">
-
+<table><tr><td width="36%" align="center"><img src="./assets/courtyard/loom.webp" width="100%" alt="An artisan weaving atlas silk beside the canal"></td><td valign="middle"><img src="https://skillicons.dev/icons?i=py,go,fastapi,nodejs,postgres,linux,git,github&theme=dark" alt="stack icons">
 <br><br>
-
 <img src="https://img.shields.io/badge/REST_APIs-245F60?style=flat-square&color=26736C">
 <img src="https://img.shields.io/badge/Data_Structures-24365A?style=flat-square&color=26736C">
 <img src="https://img.shields.io/badge/OOP-934732?style=flat-square&color=26736C">
 <img src="https://img.shields.io/badge/OS_%26_Networks-245F60?style=flat-square&color=26736C">
-<img src="https://img.shields.io/badge/System_Design-24365A?style=flat-square&color=26736C">
+<img src="https://img.shields.io/badge/System_Design-24365A?style=flat-square&color=26736C"></td></tr></table>
 
-</div>
-
-<!-- ============ SCRAP 03 · CURRENTLY ============ -->
 ## Currently
 
 <sub>sticky notes on the desk</sub>
@@ -74,22 +61,12 @@ studying: AI Solutions & Applications @ PDP University
 + Understanding systems beyond the abstraction
 ```
 
-<!-- ============ SCRAP 04 · PHILOSOPHY ============ -->
 ## Philosophy
 
 <sub>cut in a loop, pinned in a circle</sub>
 
-<div align="center">
+<table><tr><td valign="middle"><p><code>LEARN → BUILD → BREAK → DEBUG → UNDERSTAND → REPEAT</code></p><p><strong>"If I don't understand it, I don't consider it learned."</strong></p></td><td width="36%" align="center"><img src="./assets/courtyard/tapchan.webp" width="100%" alt="Two clay elders share tea on a carved tapchan"></td></tr></table>
 
-```
-   LEARN → BUILD → BREAK → DEBUG → UNDERSTAND → REPEAT
-```
-
-**"If I don't understand it, I don't consider it learned."**
-
-</div>
-
-<!-- ============ SCRAP 05 · PROBLEM SOLVING ============ -->
 ## Problem solving
 
 <sub>thread connecting the pins</sub>
@@ -102,18 +79,16 @@ Read → Understand → Pattern → Design → Complexity → Implement → Test
 > I don't solve problems just to move a number.
 > **The goal is to become better at thinking.**
 
-<!-- ============ SCRAP 06 · BACKEND DIAGRAM ============ -->
 ## Backend
 
 <sub>the blueprint clipping</sub>
 
 <div align="center">
 
-<img src="./assets/uzbek/backend_diagram.svg" width="90%" alt="Client to API, FastAPI or Node.js, business logic and PostgreSQL">
+<img src="./assets/courtyard/backend.svg" width="90%" alt="Client to API, FastAPI or Node.js, business logic and PostgreSQL">
 
 </div>
 
-<!-- ============ SCRAP 07 · LINUX ============ -->
 ## Linux
 
 <sub>the corner sticker</sub>
@@ -139,8 +114,6 @@ Linux
 
 **Linux isn't something I occasionally use — it's where I work.**
 
-<!-- ============ SCRAP 08 · INTERESTS ============ -->
-<img src="./assets/uzbek/textiles.webp" width="100%" alt="">
 
 ## Interests
 
@@ -161,7 +134,6 @@ Linux
 
 </div>
 
-<!-- ============ SCRAP 09 · 42.uz ============ -->
 ## 42.uz
 
 <sub>the certificate cutout</sub>
@@ -185,14 +157,12 @@ RESULT
 └── More problems to solve
 ```
 
-<!-- ============ SCRAP 10 · PROJECTS ============ -->
 ## Projects
 
 <sub>an empty frame, waiting</sub>
 
 <table><tr><td>📌 <b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br><sub>Interactive graph traversal · JavaScript</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">View demo ↗</a></td><td>🔔 <b><a href="https://github.com/zimiDev/navbatchi-bot-">Navbatchi Bot</a></b><br><sub>Rotating duty schedules and reminders · Python &amp; Telegram</sub></td></tr><tr><td>🧩 <b><a href="https://github.com/zimiDev/leetcode_solutions">LeetCode Solutions</a></b><br><sub>Algorithms and data structures · Python</sub></td><td>✂️ <b><a href="https://zimi.uz/#projects">Portfolio</a></b><br><sub>Personal site · HTML, CSS &amp; JavaScript</sub></td></tr></table>
 
-<!-- ============ SCRAP 11 · STATS COLLAGE ============ -->
 ## GitHub stats
 
 <sub>the numbers pinboard</sub>
@@ -212,7 +182,6 @@ RESULT
 
 </div>
 
-<!-- ============ SCRAP 12 · PAC-MAN CONTRIBUTION GRAPH ============ -->
 ## Contribution snake
 
 <sub>the ribbon holding it together</sub>
@@ -227,32 +196,18 @@ RESULT
 
 </div>
 
-<!-- ============ SCRAP 14 · CONNECT ============ -->
-<img src="./assets/uzbek/craft.webp" width="100%" alt="">
 
 ## Connect
 
 <sub>the last sticker on the board</sub>
 
-<div align="center">
-
-✂️ <b>FIND ME ELSEWHERE</b> · links from my notebook<br><br>
-
+<table><tr><td width="36%" align="center"><img src="./assets/courtyard/gate.webp" width="100%" alt="A seated clay elder near the waterwheel and garden gate"></td><td valign="middle">✂️ <b>FIND ME ELSEWHERE</b> · links from my notebook<br><br>
 <a href="https://github.com/zimiDev"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="55"></a>
 <a href="https://linkedin.com/in/zimidev"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="55"></a>
 <a href="https://t.me/zimidev"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="55"></a>
 <a href="mailto:zimidevs@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="55"></a>
-
 <br><br>
-
 <a href="https://zimi.uz/">🌐 Website</a> · <a href="https://github.com/zimiDev">GitHub</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://t.me/zimidev">Telegram</a> · <a href="mailto:zimidevs@gmail.com">Email</a>
-
 <br><br>
-
 <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-202B47?style=flat-square&logo=leetcode&logoColor=7FCCC0"></a>
-
-<br><br>
-
-<img src="./assets/uzbek/footer.webp" width="100%" alt="">
-
-</div>
+</td></tr></table>
