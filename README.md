@@ -1,6 +1,24 @@
+<p align="center">
+<a href="#who-am-i"><img src="./assets/code-courtyard/01-1.webp" width="100.000000%" alt="Azimjon “Zimi” · AI &amp; Software Engineer · PDP University"></a><br>
+<a href="#who-am-i"><img src="./assets/code-courtyard/02-1.webp" width="100.000000%" alt="Who am I"></a><br>
+<a href="#stack"><img src="./assets/code-courtyard/03a-0.webp" width="40.625000%" alt="Stack"></a><a href="#linux"><img src="./assets/code-courtyard/03a-1.webp" width="23.828125%" alt="Linux"></a><a href="#philosophy"><img src="./assets/code-courtyard/03a-2.webp" width="35.546875%" alt="Philosophy"></a><br>
+<a href="#stack"><img src="./assets/code-courtyard/03b-0.webp" width="40.625000%" alt="Stack"></a><a href="#interests"><img src="./assets/code-courtyard/03b-1.webp" width="23.828125%" alt="Interests"></a><a href="#philosophy"><img src="./assets/code-courtyard/03b-2.webp" width="35.546875%" alt="Philosophy"></a><br>
+<a href="#currently"><img src="./assets/code-courtyard/04-1.webp" width="59.570312%" alt="Currently"></a><a href="#philosophy"><img src="./assets/code-courtyard/04-2.webp" width="40.429688%" alt="Philosophy"></a><br>
+<a href="#philosophy"><img src="./assets/code-courtyard/05-1.webp" width="70.019531%" alt="Two ceramic elders share tea on the tapchan"></a><a href="#problem-solving"><img src="./assets/code-courtyard/05-2.webp" width="29.980469%" alt="Problem solving"></a><br>
+<a href="#philosophy"><img src="./assets/code-courtyard/06-1.webp" width="70.019531%" alt="Atlas cushions and a porcelain teapot"></a><a href="#backend"><img src="./assets/code-courtyard/06-2.webp" width="29.980469%" alt="Backend"></a><br>
+<a href="#projects"><img src="./assets/code-courtyard/07-1.webp" width="100.000000%" alt="Projects"></a><br>
+<a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/code-courtyard/08-1.webp" width="100.000000%" alt="BFS &amp; DFS Lab"></a><br>
+<a href="https://github.com/zimiDev/navbatchi-bot-"><img src="./assets/code-courtyard/09-1.webp" width="100.000000%" alt="Navbatchi Bot"></a><br>
+<a href="https://github.com/zimiDev/leetcode_solutions"><img src="./assets/code-courtyard/10-1.webp" width="100.000000%" alt="LeetCode Solutions"></a><br>
+<a href="https://zimi.uz/#projects"><img src="./assets/code-courtyard/11-1.webp" width="100.000000%" alt="Portfolio"></a><br>
+<a href="#42uz"><img src="./assets/code-courtyard/12-1.webp" width="51.757812%" alt="42.uz · Express Algorithm"></a><a href="#github-stats"><img src="./assets/code-courtyard/12-2.webp" width="20.507812%" alt="GitHub stats"></a><a href="#contribution-snake"><img src="./assets/code-courtyard/12-3.webp" width="27.734375%" alt="Contribution snake"></a><br>
+<a href="#connect"><img src="./assets/code-courtyard/13-top.webp" width="100.000000%" alt="Connect"></a><br>
+<a href="https://zimi.uz/"><img src="./assets/code-courtyard/13-link-0.webp" width="34.863281%" alt="Website"></a><a href="https://github.com/zimiDev"><img src="./assets/code-courtyard/13-link-1.webp" width="11.230469%" alt="GitHub"></a><a href="https://linkedin.com/in/zimidev"><img src="./assets/code-courtyard/13-link-2.webp" width="12.109375%" alt="LinkedIn"></a><a href="https://t.me/zimidev"><img src="./assets/code-courtyard/13-link-3.webp" width="11.328125%" alt="Telegram"></a><a href="mailto:zimidevs@gmail.com"><img src="./assets/code-courtyard/13-link-4.webp" width="30.468750%" alt="Email"></a>
+</p>
+
 <div align="center">
 
-<img src="./assets/uzbek/hero.webp" width="100%" alt="Azimjon “Zimi” — Software Engineer · Backend · Algorithms · AI. PDP University, Python, Linux, Postgres, Docker, GitHub, Go, Golang.">
+
 
 <sub>PYTHON · LINUX · POSTGRES · DOCKER · GITHUB · Go · GOLANG</sub>
 
@@ -17,7 +35,7 @@
 
 <br>
 
-<table><tr><td align="center" width="25%"><a href="#who-am-i"><img src="./assets/courtyard/spring.webp" width="100%" alt="A spring feeds the turquoise courtyard canal"><br><b>Who am I</b></a></td><td align="center" width="25%"><a href="#stack"><img src="./assets/courtyard/loom.webp" width="100%" alt="An artisan weaving atlas silk beside the canal"><br><b>Stack</b></a></td><td align="center" width="25%"><a href="#philosophy"><img src="./assets/courtyard/tapchan.webp" width="100%" alt="Two clay elders share tea on a carved tapchan"><br><b>Philosophy</b></a></td><td align="center" width="25%"><a href="#connect"><img src="./assets/courtyard/gate.webp" width="100%" alt="A seated clay elder near the waterwheel and garden gate"><br><b>Connect</b></a></td></tr></table>
+
 
 ## Who am I
 
