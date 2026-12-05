@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="./assets/hero_zimi.svg" width="100%" alt="Zimi — developer profile">
+<img src="./assets/uzbek/hero.webp" width="100%" alt="Azimjon “Zimi” — Software Engineer · Backend · Algorithms · AI. PDP University, Python, Linux, Postgres, Docker, GitHub, Go, Golang.">
 
 
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2800&pause=900&color=00C97A&background=00000000&center=true&vCenter=true&width=650&lines=Backend+%E2%80%A2+Algorithms+%E2%80%A2+AI;Linux+is+my+primary+environment;scraps+of+logic%2C+glued+into+systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2800&pause=900&color=3A8586&background=00000000&center=true&vCenter=true&width=650&lines=Backend+%E2%80%A2+Algorithms+%E2%80%A2+AI;Linux+is+my+primary+environment;scraps+of+logic%2C+glued+into+systems" alt="Typing SVG" />
 
 <br>
 
-<img src="https://img.shields.io/badge/📌_pinned-since_2024-0d1117?style=flat-square&labelColor=0d1117&color=00C97A">
-<img src="https://img.shields.io/badge/torn_from-PDP_University-0d1117?style=flat-square&labelColor=0d1117&color=00C97A">
-<img src="https://img.shields.io/badge/glued_with-☕_patience-0d1117?style=flat-square&labelColor=0d1117&color=00C97A">
+<img src="https://img.shields.io/badge/📌_pinned-since_2024-202B47?style=flat-square&labelColor=202B47&color=26736C">
+<img src="https://img.shields.io/badge/torn_from-PDP_University-202B47?style=flat-square&labelColor=202B47&color=26736C">
+<img src="https://img.shields.io/badge/glued_with-☕_patience-202B47?style=flat-square&labelColor=202B47&color=26736C">
 
 </div>
 
 <br>
 
 <!-- ============ SCRAP 01 · WHOAMI ============ -->
-<img src="./assets/banner_01_whoami.svg" width="100%">
+<img src="./assets/uzbek/banner_01_whoami.webp" width="100%" alt="WHO AM I">
 
 ```yaml
 # clipped from a notebook margin
@@ -36,10 +36,10 @@ studying: AI Solutions & Applications @ PDP University
 🧩 LeetCode problem solver, one scrap at a time
 📚 42.uz Express Algorithm — graduated
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 02 · STACK ============ -->
-<img src="./assets/banner_02_stack.svg" width="100%">
+<img src="./assets/uzbek/banner_02_stack.webp" width="100%" alt="stack — cut from different sheets">
 
 <div align="center">
 
@@ -47,18 +47,18 @@ studying: AI Solutions & Applications @ PDP University
 
 <br><br>
 
-<img src="https://img.shields.io/badge/REST_APIs-0d1117?style=flat-square&color=00C97A">
-<img src="https://img.shields.io/badge/Data_Structures-0d1117?style=flat-square&color=00C97A">
-<img src="https://img.shields.io/badge/OOP-0d1117?style=flat-square&color=00C97A">
-<img src="https://img.shields.io/badge/OS_%26_Networks-0d1117?style=flat-square&color=00C97A">
-<img src="https://img.shields.io/badge/System_Design-0d1117?style=flat-square&color=00C97A">
+<img src="https://img.shields.io/badge/REST_APIs-245F60?style=flat-square&color=26736C">
+<img src="https://img.shields.io/badge/Data_Structures-24365A?style=flat-square&color=26736C">
+<img src="https://img.shields.io/badge/OOP-934732?style=flat-square&color=26736C">
+<img src="https://img.shields.io/badge/OS_%26_Networks-245F60?style=flat-square&color=26736C">
+<img src="https://img.shields.io/badge/System_Design-24365A?style=flat-square&color=26736C">
 
 </div>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 03 · CURRENTLY ============ -->
-<img src="./assets/banner_03_currently.svg" width="100%">
+<img src="./assets/uzbek/banner_03_currently.webp" width="100%" alt="currently — sticky notes on the desk">
 
 ```diff
 + Solving problems on LeetCode
@@ -70,10 +70,10 @@ studying: AI Solutions & Applications @ PDP University
 + Understanding systems beyond the abstraction
 ```
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 04 · PHILOSOPHY ============ -->
-<img src="./assets/banner_04_philosophy.svg" width="100%">
+<img src="./assets/uzbek/banner_04_philosophy.webp" width="100%" alt="philosophy — cut in a loop, pinned in a circle">
 
 <div align="center">
 
@@ -85,10 +85,10 @@ studying: AI Solutions & Applications @ PDP University
 
 </div>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 05 · PROBLEM SOLVING ============ -->
-<img src="./assets/banner_05_problem_solving.svg" width="100%">
+<img src="./assets/uzbek/banner_05_problem_solving.webp" width="100%" alt="problem_solving — thread connecting the pins">
 
 ```text
 Read → Understand → Pattern → Design → Complexity → Implement → Test → Learn
@@ -98,25 +98,25 @@ Read → Understand → Pattern → Design → Complexity → Implement → Test
 > I don't solve problems just to move a number.
 > **The goal is to become better at thinking.**
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 06 · BACKEND DIAGRAM ============ -->
-<img src="./assets/banner_06_backend.svg" width="100%">
+<img src="./assets/uzbek/banner_06_backend.webp" width="100%" alt="backend — the blueprint clipping">
 
 <div align="center">
 
-<img src="./assets/backend_diagram.svg" width="90%">
+<img src="./assets/uzbek/backend_diagram.svg" width="90%" alt="Client to API, FastAPI or Node.js, business logic and PostgreSQL">
 
 </div>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 07 · LINUX ============ -->
-<img src="./assets/banner_07_linux.svg" width="100%">
+<img src="./assets/uzbek/banner_07_linux.webp" width="100%" alt="linux — the corner sticker">
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/terminal-gif.gif" width="220" style="border:6px solid #f2e9d6; border-radius:2px; transform:rotate(-3deg); box-shadow:0 6px 14px rgba(0,0,0,0.5);">
+<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/terminal-gif.gif" width="220">
 
 </div>
 
@@ -135,34 +135,34 @@ Linux
 
 **Linux isn't something I occasionally use — it's where I work.**
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 08 · INTERESTS ============ -->
-<img src="./assets/banner_08_interests.svg" width="100%">
+<img src="./assets/uzbek/banner_08_interests.webp" width="100%" alt="interests — a scatter of clippings">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Software_Engineering-0d1117?style=flat-square&logo=codeforces&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Backend_Development-0d1117?style=flat-square&logo=fastapi&logoColor=00C97A">
-<img src="https://img.shields.io/badge/DSA-0d1117?style=flat-square&logo=leetcode&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Artificial_Intelligence-0d1117?style=flat-square&logo=openai&logoColor=00C97A">
+<img src="https://img.shields.io/badge/Software_Engineering-202B47?style=flat-square&logo=codeforces&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Backend_Development-202B47?style=flat-square&logo=fastapi&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/DSA-202B47?style=flat-square&logo=leetcode&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Artificial_Intelligence-202B47?style=flat-square&logo=openai&logoColor=7FCCC0">
 <br><br>
-<img src="https://img.shields.io/badge/Data_Analytics-0d1117?style=flat-square&logo=googleanalytics&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Systems-0d1117?style=flat-square&logo=cachet&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Databases-0d1117?style=flat-square&logo=postgresql&logoColor=00C97A">
-<img src="https://img.shields.io/badge/Computer_Networks-0d1117?style=flat-square&logo=cisco&logoColor=00C97A">
+<img src="https://img.shields.io/badge/Data_Analytics-202B47?style=flat-square&logo=googleanalytics&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Linux-202B47?style=flat-square&logo=linux&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Systems-202B47?style=flat-square&logo=cachet&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Databases-202B47?style=flat-square&logo=postgresql&logoColor=7FCCC0">
+<img src="https://img.shields.io/badge/Computer_Networks-202B47?style=flat-square&logo=cisco&logoColor=7FCCC0">
 
 </div>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 09 · 42.uz ============ -->
-<img src="./assets/banner_09_42_uz.svg" width="100%">
+<img src="./assets/uzbek/banner_09_42_uz.webp" width="100%" alt="42_uz — the certificate cutout">
 
 <div align="center">
 
-<img src="./assets/cert_42uz.jpg" width="230" style="border:10px solid #f2e9d6; border-radius:2px; transform:rotate(-2.5deg); box-shadow:0 8px 18px rgba(0,0,0,0.55);">
+<img src="./assets/cert_42uz.jpg" width="230" alt="42.uz Express Algorithm certificate">
 <br><sub>📌 pinned — the actual cutout</sub>
 
 </div>
@@ -179,26 +179,26 @@ RESULT
 └── More problems to solve
 ```
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 10 · PROJECTS ============ -->
-<img src="./assets/banner_10_projects.svg" width="100%">
+<img src="./assets/uzbek/banner_10_projects.webp" width="100%" alt="projects — an empty frame, waiting">
 
 <table><tr><td>📌 <b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br><sub>Interactive graph traversal · JavaScript</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">View demo ↗</a></td><td>🔔 <b><a href="https://github.com/zimiDev/navbatchi-bot-">Navbatchi Bot</a></b><br><sub>Rotating duty schedules and reminders · Python &amp; Telegram</sub></td></tr><tr><td>🧩 <b><a href="https://github.com/zimiDev/leetcode_solutions">LeetCode Solutions</a></b><br><sub>Algorithms and data structures · Python</sub></td><td>✂️ <b><a href="https://zimi.uz/#projects">Portfolio</a></b><br><sub>Personal site · HTML, CSS &amp; JavaScript</sub></td></tr></table>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 11 · STATS COLLAGE ============ -->
-<img src="./assets/banner_11_github_stats.svg" width="100%">
+<img src="./assets/uzbek/banner_11_github_stats.webp" width="100%" alt="github_stats — the numbers pinboard">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&color=00C97A&labelColor=0d1117&logo=github&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FzimiDev" alt="Public repos" />
-<img src="https://img.shields.io/github/followers/zimiDev?style=for-the-badge&logo=github&color=00C97A&label=Followers&labelColor=0d1117" alt="Followers" />
+<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&color=26736C&labelColor=202B47&logo=github&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FzimiDev" alt="Public repos" />
+<img src="https://img.shields.io/github/followers/zimiDev?style=for-the-badge&logo=github&color=26736C&label=Followers&labelColor=202B47" alt="Followers" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=zimiDev&theme=radical&hide_border=true&background=0d1117&ring=00C97A&fire=00C97A&currStreakLabel=00C97A" width="55%" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=zimiDev&theme=radical&hide_border=true&background=202B47&ring=D1A461&fire=ECAD8E&currStreakLabel=8FD3C5" width="55%" alt="GitHub streak" />
 
 <br><br>
 
@@ -206,10 +206,10 @@ RESULT
 
 </div>
 
-<img src="./assets/divider_a.svg" width="100%">
+<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 12 · PAC-MAN CONTRIBUTION GRAPH ============ -->
-<img src="./assets/banner_12_contribution_snake.svg" width="100%">
+<img src="./assets/uzbek/banner_12_contribution_snake.webp" width="100%" alt="contribution_snake — the ribbon holding it together">
 
 <div align="center">
 
@@ -221,10 +221,10 @@ RESULT
 
 </div>
 
-<img src="./assets/divider_b.svg" width="100%">
+<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
 
 <!-- ============ SCRAP 14 · CONNECT ============ -->
-<img src="./assets/banner_14_connect.svg" width="100%">
+<img src="./assets/uzbek/banner_14_connect.webp" width="100%" alt="connect — the last sticker on the board">
 
 <div align="center">
 
@@ -241,10 +241,10 @@ RESULT
 
 <br><br>
 
-<a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-0d1117?style=flat-square&logo=leetcode&logoColor=00C97A"></a>
+<a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-202B47?style=flat-square&logo=leetcode&logoColor=7FCCC0"></a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:12241d,100:0d1117&height=100&section=footer" width="100%">
+<img src="./assets/uzbek/footer.webp" width="100%" alt="">
 
 </div>
