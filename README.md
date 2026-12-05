@@ -2,6 +2,8 @@
 
 <img src="./assets/uzbek/hero.webp" width="100%" alt="Azimjon “Zimi” — Software Engineer · Backend · Algorithms · AI. PDP University, Python, Linux, Postgres, Docker, GitHub, Go, Golang.">
 
+<sub>PYTHON · LINUX · POSTGRES · DOCKER · GITHUB · Go · GOLANG</sub>
+
 
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2800&pause=900&color=3A8586&background=00000000&center=true&vCenter=true&width=650&lines=Backend+%E2%80%A2+Algorithms+%E2%80%A2+AI;Linux+is+my+primary+environment;scraps+of+logic%2C+glued+into+systems" alt="Typing SVG" />
@@ -17,7 +19,7 @@
 <br>
 
 <!-- ============ SCRAP 01 · WHOAMI ============ -->
-<img src="./assets/uzbek/banner_01_whoami.webp" width="100%" alt="WHO AM I">
+## Who am I
 
 ```yaml
 # clipped from a notebook margin
@@ -36,10 +38,12 @@ studying: AI Solutions & Applications @ PDP University
 🧩 LeetCode problem solver, one scrap at a time
 📚 42.uz Express Algorithm — graduated
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 02 · STACK ============ -->
-<img src="./assets/uzbek/banner_02_stack.webp" width="100%" alt="stack — cut from different sheets">
+<img src="./assets/uzbek/ceramics.webp" width="100%" alt="">
+
+## Stack
+
+<sub>cut from different sheets</sub>
 
 <div align="center">
 
@@ -55,10 +59,10 @@ studying: AI Solutions & Applications @ PDP University
 
 </div>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 03 · CURRENTLY ============ -->
-<img src="./assets/uzbek/banner_03_currently.webp" width="100%" alt="currently — sticky notes on the desk">
+## Currently
+
+<sub>sticky notes on the desk</sub>
 
 ```diff
 + Solving problems on LeetCode
@@ -70,10 +74,10 @@ studying: AI Solutions & Applications @ PDP University
 + Understanding systems beyond the abstraction
 ```
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 04 · PHILOSOPHY ============ -->
-<img src="./assets/uzbek/banner_04_philosophy.webp" width="100%" alt="philosophy — cut in a loop, pinned in a circle">
+## Philosophy
+
+<sub>cut in a loop, pinned in a circle</sub>
 
 <div align="center">
 
@@ -85,10 +89,10 @@ studying: AI Solutions & Applications @ PDP University
 
 </div>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 05 · PROBLEM SOLVING ============ -->
-<img src="./assets/uzbek/banner_05_problem_solving.webp" width="100%" alt="problem_solving — thread connecting the pins">
+## Problem solving
+
+<sub>thread connecting the pins</sub>
 
 ```text
 Read → Understand → Pattern → Design → Complexity → Implement → Test → Learn
@@ -98,10 +102,10 @@ Read → Understand → Pattern → Design → Complexity → Implement → Test
 > I don't solve problems just to move a number.
 > **The goal is to become better at thinking.**
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 06 · BACKEND DIAGRAM ============ -->
-<img src="./assets/uzbek/banner_06_backend.webp" width="100%" alt="backend — the blueprint clipping">
+## Backend
+
+<sub>the blueprint clipping</sub>
 
 <div align="center">
 
@@ -109,10 +113,10 @@ Read → Understand → Pattern → Design → Complexity → Implement → Test
 
 </div>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 07 · LINUX ============ -->
-<img src="./assets/uzbek/banner_07_linux.webp" width="100%" alt="linux — the corner sticker">
+## Linux
+
+<sub>the corner sticker</sub>
 
 <div align="center">
 
@@ -135,10 +139,12 @@ Linux
 
 **Linux isn't something I occasionally use — it's where I work.**
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 08 · INTERESTS ============ -->
-<img src="./assets/uzbek/banner_08_interests.webp" width="100%" alt="interests — a scatter of clippings">
+<img src="./assets/uzbek/textiles.webp" width="100%" alt="">
+
+## Interests
+
+<sub>a scatter of clippings</sub>
 
 <div align="center">
 
@@ -155,10 +161,10 @@ Linux
 
 </div>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 09 · 42.uz ============ -->
-<img src="./assets/uzbek/banner_09_42_uz.webp" width="100%" alt="42_uz — the certificate cutout">
+## 42.uz
+
+<sub>the certificate cutout</sub>
 
 <div align="center">
 
@@ -179,17 +185,17 @@ RESULT
 └── More problems to solve
 ```
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 10 · PROJECTS ============ -->
-<img src="./assets/uzbek/banner_10_projects.webp" width="100%" alt="projects — an empty frame, waiting">
+## Projects
+
+<sub>an empty frame, waiting</sub>
 
 <table><tr><td>📌 <b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br><sub>Interactive graph traversal · JavaScript</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">View demo ↗</a></td><td>🔔 <b><a href="https://github.com/zimiDev/navbatchi-bot-">Navbatchi Bot</a></b><br><sub>Rotating duty schedules and reminders · Python &amp; Telegram</sub></td></tr><tr><td>🧩 <b><a href="https://github.com/zimiDev/leetcode_solutions">LeetCode Solutions</a></b><br><sub>Algorithms and data structures · Python</sub></td><td>✂️ <b><a href="https://zimi.uz/#projects">Portfolio</a></b><br><sub>Personal site · HTML, CSS &amp; JavaScript</sub></td></tr></table>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 11 · STATS COLLAGE ============ -->
-<img src="./assets/uzbek/banner_11_github_stats.webp" width="100%" alt="github_stats — the numbers pinboard">
+## GitHub stats
+
+<sub>the numbers pinboard</sub>
 
 <div align="center">
 
@@ -206,10 +212,10 @@ RESULT
 
 </div>
 
-<img src="./assets/uzbek/divider_a.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 12 · PAC-MAN CONTRIBUTION GRAPH ============ -->
-<img src="./assets/uzbek/banner_12_contribution_snake.webp" width="100%" alt="contribution_snake — the ribbon holding it together">
+## Contribution snake
+
+<sub>the ribbon holding it together</sub>
 
 <div align="center">
 
@@ -221,10 +227,12 @@ RESULT
 
 </div>
 
-<img src="./assets/uzbek/divider_b.webp" width="100%" alt="">
-
 <!-- ============ SCRAP 14 · CONNECT ============ -->
-<img src="./assets/uzbek/banner_14_connect.webp" width="100%" alt="connect — the last sticker on the board">
+<img src="./assets/uzbek/craft.webp" width="100%" alt="">
+
+## Connect
+
+<sub>the last sticker on the board</sub>
 
 <div align="center">
 
