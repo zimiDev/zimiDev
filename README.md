@@ -1,11 +1,43 @@
-<p align="center"><img src="./assets/code-courtyard/courtyard-full.webp" width="100%" alt="Azimjon Zimi’s illustrated Uzbek courtyard, from the spring and atlas loom to the tea platform and garden gate."></p>
+# Azimjon Zimi
+
+**AI & Software Engineer**
+
+I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
+
+[Projects](#projects) · [Stack](#stack) · [Connect](#connect)
+
+<p align="center"><img src="./assets/code-courtyard/courtyard-full.webp" width="660" alt="Azimjon Zimi’s illustrated Uzbek courtyard, from the spring and atlas loom to the tea platform and garden gate."></p>
 
 <details>
 <summary>Explore the profile</summary>
 
-[Who am I](#who-am-i) · [Stack](#stack) · [Currently](#currently) · [Philosophy](#philosophy) · [Problem solving](#problem-solving) · [Backend](#backend) · [Linux](#linux) · [Interests](#interests) · [42.uz](#42uz) · [Projects](#projects) · [GitHub stats](#github-stats) · [Contribution snake](#contribution-snake) · [Connect](#connect)
+[Projects](#projects) · [Who am I](#who-am-i) · [Stack](#stack) · [Currently](#currently) · [Philosophy](#philosophy) · [Problem solving](#problem-solving) · [Backend](#backend) · [Linux](#linux) · [Interests](#interests) · [42.uz](#42uz) · [GitHub stats](#github-stats) · [Contribution snake](#contribution-snake) · [Connect](#connect)
 
 </details>
+
+## Projects
+
+<a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/project-art/waterways.webp" width="620" alt="Garden channels branching between tiled pools"></a>
+
+**[BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization)**  
+Interactive graph traversal · JavaScript · [View demo ↗](https://zimidev.github.io/bfs_and_dfs_visualization/)
+
+<a href="https://github.com/zimiDev/navbatchi-bot-"><img src="./assets/project-art/rotation.webp" width="620" alt="A brass pointer on a circular ceramic dial"></a>
+
+**[Navbatchi Bot](https://github.com/zimiDev/navbatchi-bot-)**  
+Rotating duty schedules and reminders · Python & Telegram
+
+<a href="https://github.com/zimiDev/leetcode_solutions"><img src="./assets/project-art/quroq.webp" width="620" alt="Indigo and madder patchwork stars"></a>
+
+**[LeetCode Solutions](https://github.com/zimiDev/leetcode_solutions)**  
+Algorithms and data structures · Python
+
+<a href="https://zimi.uz/#projects"><img src="./assets/project-art/gateway.webp" width="620" alt="An open turquoise gate into the courtyard"></a>
+
+**[Portfolio](https://zimi.uz/#projects)**  
+Personal site · HTML, CSS & JavaScript
+
+<img src="./assets/project-art/selvage.webp" width="100%" alt="">
 
 ## Who am I
 
@@ -21,7 +53,6 @@ studying: AI Solutions & Applications @ PDP University
 > ✂️ *"I like understanding how things work, not just making them work."*
 
 - 🎓 Student — Artificial Intelligence Solutions and Applications
-- 💻 I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
 - 🐧 Linux is where I actually live, not just where I `ssh` into
 - 🧩 LeetCode problem solver, one scrap at a time
 - 📚 42.uz Express Algorithm — graduated
@@ -96,6 +127,8 @@ Linux
 
 Software Engineering · Backend Development · DSA · Artificial Intelligence · Data Analytics · Linux · Systems · Databases · Computer Networks
 
+<img src="./assets/project-art/selvage.webp" width="100%" alt="">
+
 ## 42.uz
 
 **Express Algorithm** · Completed ✓  
@@ -105,30 +138,20 @@ Issued 8-June-2026 · Mentor: Azim Pulat
 - Stronger algorithmic thinking
 - More problems to solve
 
-[![42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)](./assets/cert_42uz.jpg)
+<details>
+<summary>View certificate</summary>
 
-## Projects
+<a href="./assets/cert_42uz.jpg"><img src="./assets/cert_42uz.jpg" width="380" alt="42.uz Express Algorithm certificate"></a>
 
-**[BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization)**  
-Interactive graph traversal · JavaScript · [View demo ↗](https://zimidev.github.io/bfs_and_dfs_visualization/)
-
-**[Navbatchi Bot](https://github.com/zimiDev/navbatchi-bot-)**  
-Rotating duty schedules and reminders · Python & Telegram
-
-**[LeetCode Solutions](https://github.com/zimiDev/leetcode_solutions)**  
-Algorithms and data structures · Python
-
-**[Portfolio](https://zimi.uz/#projects)**  
-Personal site · HTML, CSS & JavaScript
+</details>
 
 ## GitHub stats
-
-<div align="center">
 
 <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&color=26736C&labelColor=202B47&logo=github&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FzimiDev" alt="Public repos" />
 <img src="https://img.shields.io/github/followers/zimiDev?style=for-the-badge&logo=github&color=26736C&label=Followers&labelColor=202B47" alt="Followers" />
 
-<br><br>
+<details>
+<summary>GitHub streak and LeetCode activity</summary>
 
 <img src="https://streak-stats.demolab.com?user=zimiDev&theme=radical&hide_border=true&background=202B47&ring=D1A461&fire=ECAD8E&currStreakLabel=8FD3C5" width="480" alt="GitHub streak" />
 
@@ -136,7 +159,7 @@ Personal site · HTML, CSS & JavaScript
 
 <img src="https://leetcard.jacoblin.cool/zimi_dev?theme=dark&font=Fira%20Code&ext=heatmap" width="480" alt="LeetCode stats" />
 
-</div>
+</details>
 
 ## Contribution snake
 
@@ -145,6 +168,8 @@ Personal site · HTML, CSS & JavaScript
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg" width="100%">
 </picture>
+
+<img src="./assets/project-art/selvage.webp" width="100%" alt="">
 
 ## Connect
 
