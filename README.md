@@ -1,8 +1,5 @@
-<img align="right" src="./assets/tea-elder.webp" width="96" alt="Uzbek ceramic elder in a doppi pouring tea">
+<h1><img src="./assets/folio/masthead.webp" width="100%" alt="Azimjon Zimi — AI &amp; Software Engineer"></h1>
 
-# Azimjon Zimi
-
-**AI & Software Engineer**  
 Artificial Intelligence Solutions and Applications student at PDP University
 
 I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
@@ -15,7 +12,7 @@ I build LLM-powered tools and business software with Python, FastAPI, and Postgr
 
 ## Stack
 
-<img align="right" src="./assets/miniatures/atlas.webp" width="76" alt="">
+<img align="right" src="./assets/folio/woven.webp" width="145" alt="">
 
 **Languages and tools**  
 Python · Go · FastAPI · Node.js · PostgreSQL · Linux · Git · GitHub · Docker
@@ -25,8 +22,6 @@ REST APIs · Data Structures · OOP · OS & Networks · System Design
 
 ## Currently
 
-<img align="right" src="./assets/miniatures/doppi.webp" width="73" alt="">
-
 - Solving problems on LeetCode
 - Sharpening Data Structures & Algorithms
 - Building Python backend systems
@@ -35,25 +30,21 @@ REST APIs · Data Structures · OOP · OS & Networks · System Design
 - Strengthening software engineering fundamentals
 - Understanding systems beyond the abstraction
 
-<details>
-<summary><img src="./assets/miniatures/spring.webp" width="32" height="32" align="middle" alt=""> Philosophy</summary>
+## Philosophy
+
+<img align="right" src="./assets/folio/water.webp" width="145" alt="">
 
 > **"If I don't understand it, I don't consider it learned."**
 
 Learn → Build → Break → Debug → Understand → Repeat
 
-</details>
-
-<details>
-<summary>Problem solving</summary>
+### Problem solving
 
 Read → Understand → Pattern → Design → Complexity → Implement → Test → Learn
 
 > Consistency > Motivation
 
 I don't solve problems just to move a number. **The goal is to become better at thinking.**
-
-</details>
 
 <details>
 <summary>Backend</summary>
@@ -82,15 +73,12 @@ Linux
 
 </details>
 
-<details>
-<summary><img src="./assets/miniatures/artisan.webp" width="32" height="32" align="middle" alt=""> Interests</summary>
+### Interests
 
 Software Engineering · Backend Development · DSA · Artificial Intelligence · Data Analytics · Linux · Systems · Databases · Computer Networks
 
-</details>
-
 <details>
-<summary><img src="./assets/miniatures/non.webp" width="32" height="32" align="middle" alt=""> 42.uz · Express Algorithm</summary>
+<summary>42.uz · Express Algorithm</summary>
 
 **Express Algorithm** · Completed ✓  
 Issued 8-June-2026 · Mentor: Azim Pulat
@@ -131,6 +119,6 @@ Issued 8-June-2026 · Mentor: Azim Pulat
 
 ## Connect
 
-<img align="right" src="./assets/miniatures/tea-set.webp" width="68" alt="">
+<img align="right" src="./assets/folio/table.webp" width="145" alt="">
 
 [Website](https://zimi.uz/) · [GitHub](https://github.com/zimiDev) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com) · [LeetCode](https://leetcode.com/u/zimi_dev/)
