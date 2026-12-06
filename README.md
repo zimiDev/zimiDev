@@ -15,6 +15,8 @@ I build LLM-powered tools and business software with Python, FastAPI, and Postgr
 
 ## Stack
 
+<img align="right" src="./assets/miniatures/atlas.webp" width="76" alt="">
+
 **Languages and tools**  
 Python · Go · FastAPI · Node.js · PostgreSQL · Linux · Git · GitHub · Docker
 
@@ -22,6 +24,8 @@ Python · Go · FastAPI · Node.js · PostgreSQL · Linux · Git · GitHub · Do
 REST APIs · Data Structures · OOP · OS & Networks · System Design
 
 ## Currently
+
+<img align="right" src="./assets/miniatures/doppi.webp" width="73" alt="">
 
 - Solving problems on LeetCode
 - Sharpening Data Structures & Algorithms
@@ -32,7 +36,7 @@ REST APIs · Data Structures · OOP · OS & Networks · System Design
 - Understanding systems beyond the abstraction
 
 <details>
-<summary>Philosophy</summary>
+<summary><img src="./assets/miniatures/spring.webp" width="32" height="32" align="middle" alt=""> Philosophy</summary>
 
 > **"If I don't understand it, I don't consider it learned."**
 
@@ -79,14 +83,14 @@ Linux
 </details>
 
 <details>
-<summary>Interests</summary>
+<summary><img src="./assets/miniatures/artisan.webp" width="32" height="32" align="middle" alt=""> Interests</summary>
 
 Software Engineering · Backend Development · DSA · Artificial Intelligence · Data Analytics · Linux · Systems · Databases · Computer Networks
 
 </details>
 
 <details>
-<summary>42.uz · Express Algorithm</summary>
+<summary><img src="./assets/miniatures/non.webp" width="32" height="32" align="middle" alt=""> 42.uz · Express Algorithm</summary>
 
 **Express Algorithm** · Completed ✓  
 Issued 8-June-2026 · Mentor: Azim Pulat
@@ -126,5 +130,7 @@ Issued 8-June-2026 · Mentor: Azim Pulat
 </details>
 
 ## Connect
+
+<img align="right" src="./assets/miniatures/tea-set.webp" width="68" alt="">
 
 [Website](https://zimi.uz/) · [GitHub](https://github.com/zimiDev) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com) · [LeetCode](https://leetcode.com/u/zimi_dev/)
