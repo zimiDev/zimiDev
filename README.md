@@ -1,95 +1,23 @@
-<h1><img src="./assets/folio/masthead.webp" width="100%" alt="Azimjon Zimi — AI &amp; Software Engineer"></h1>
+<h1><img src="./assets/folio/masthead.webp" width="780" alt="Azimjon Yusupov · Zimi — AI &amp; Software Engineer"></h1>
 
-Artificial Intelligence Solutions and Applications student at PDP University
+I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP University. I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
 
-I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
+[Website](https://zimi.uz/) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com)
 
-- Linux is where I actually live, not just where I `ssh` into
-- LeetCode problem solver, one scrap at a time
-- 42.uz Express Algorithm — graduated
+## What I build
 
-> "I like understanding how things work, not just making them work."
+- **[UZEX AI](https://github.com/zimiDev/uzex-ai)** turns natural-language questions into validated, read-only SQL. Answers include the rows behind the result and a CSV export.
+- **[BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization)** replays two search algorithms step by step on editable grids. [Try the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/).
 
-## Stack
+## Tools & interests
 
-<img align="right" src="./assets/folio/woven.webp" width="145" alt="">
+<img align="right" src="./assets/folio/woven.webp" width="130" alt="">
 
-**Languages and tools**  
-Python · Go · FastAPI · Node.js · PostgreSQL · Linux · Git · GitHub · Docker
+- **Core:** Python · FastAPI · PostgreSQL · Linux · Docker · Git
+- **Learning:** Go · algorithms and data structures
+- **Practice:** [LeetCode](https://leetcode.com/u/zimi_dev/) · [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
 
-**Engineering**  
-REST APIs · Data Structures · OOP · OS & Networks · System Design
-
-## Currently
-
-- Solving problems on LeetCode
-- Sharpening Data Structures & Algorithms
-- Building Python backend systems
-- Learning Go
-- Exploring AI Engineering
-- Strengthening software engineering fundamentals
-- Understanding systems beyond the abstraction
-
-## Philosophy
-
-<img align="right" src="./assets/folio/water.webp" width="145" alt="">
-
-> **"If I don't understand it, I don't consider it learned."**
-
-Learn → Build → Break → Debug → Understand → Repeat
-
-### Problem solving
-
-Read → Understand → Pattern → Design → Complexity → Implement → Test → Learn
-
-> Consistency > Motivation
-
-I don't solve problems just to move a number. **The goal is to become better at thinking.**
-
-<details>
-<summary>Backend</summary>
-
-<img src="./assets/courtyard/backend.svg" width="100%" alt="Client to API, FastAPI or Node.js, business logic and PostgreSQL">
-
-</details>
-
-<details>
-<summary>Linux</summary>
-
-```bash
-$ my Linux toolkit
-
-Linux
-├── Terminal
-├── Shell
-├── Processes
-├── Filesystems
-├── Networking
-├── Permissions
-└── Automation
-```
-
-**Linux isn't something I occasionally use — it's where I work.**
-
-</details>
-
-### Interests
-
-Software Engineering · Backend Development · DSA · Artificial Intelligence · Data Analytics · Linux · Systems · Databases · Computer Networks
-
-<details>
-<summary>42.uz · Express Algorithm</summary>
-
-**Express Algorithm** · Completed ✓  
-Issued 8-June-2026 · Mentor: Azim Pulat
-
-- Better problem solving
-- Stronger algorithmic thinking
-- More problems to solve
-
-[![42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)](./assets/cert_42uz.jpg)
-
-</details>
+> “I like understanding how things work, not just making them work.”
 
 <details>
 <summary>GitHub activity</summary>
@@ -116,9 +44,3 @@ Issued 8-June-2026 · Mentor: Azim Pulat
 </picture>
 
 </details>
-
-## Connect
-
-<img align="right" src="./assets/folio/table.webp" width="145" alt="">
-
-[Website](https://zimi.uz/) · [GitHub](https://github.com/zimiDev) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com) · [LeetCode](https://leetcode.com/u/zimi_dev/)
