@@ -1,4 +1,4 @@
-<h1><img src="./assets/folio/masthead.webp" width="780" alt="Azimjon Yusupov · Zimi — AI &amp; Software Engineer"></h1>
+<h1><img src="./assets/choyxona/hero.webp" width="100%" alt="Azimjon Yusupov · Zimi — AI &amp; Software Engineer"></h1>
 
 I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP University. I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
 
@@ -6,12 +6,17 @@ I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP Univer
 
 ## What I build
 
+<a href="https://github.com/zimiDev/uzex-ai"><img src="./assets/choyxona/question.webp" width="100%" alt="Example UZEX AI question: How many tonnes of cotton were sold in 2025?"></a>
+
 - **[UZEX AI](https://github.com/zimiDev/uzex-ai)** turns natural-language questions into validated, read-only SQL. Answers include the rows behind the result and a CSV export.
+
+<a href="https://zimidev.github.io/bfs_and_dfs_visualization/"><img src="./assets/choyxona/bfs.svg" width="100%" alt="Breadth-first search as a teahouse: tea flows from a spring and fills the nearest bowls first"></a>
+
 - **[BFS & DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization)** replays two search algorithms step by step on editable grids. [Try the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/).
 
 ## Tools & interests
 
-<img align="right" src="./assets/folio/woven.webp" width="130" alt="">
+<img align="right" src="./assets/tea-elder.webp" width="170" alt="Ceramic figurine of an Uzbek elder pouring tea">
 
 - **Core:** Python · FastAPI · PostgreSQL · Linux · Docker · Git
 - **Learning:** Go · algorithms and data structures
@@ -24,12 +29,12 @@ I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP Univer
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&color=26736C&labelColor=202B47&logo=github&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FzimiDev" alt="Public repos" />
-<img src="https://img.shields.io/github/followers/zimiDev?style=for-the-badge&logo=github&color=26736C&label=Followers&labelColor=202B47" alt="Followers" />
+<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&color=B8711A&labelColor=04020D&logo=github&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FzimiDev" alt="Public repos" />
+<img src="https://img.shields.io/github/followers/zimiDev?style=for-the-badge&logo=github&color=B8711A&label=Followers&labelColor=04020D" alt="Followers" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=zimiDev&theme=radical&hide_border=true&background=202B47&ring=D1A461&fire=ECAD8E&currStreakLabel=8FD3C5" width="480" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=zimiDev&theme=radical&hide_border=true&background=04020D&ring=F0A63C&fire=F0A63C&currStreakLabel=4CC3C7" width="480" alt="GitHub streak" />
 
 <br><br>
 
