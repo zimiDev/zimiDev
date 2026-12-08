@@ -2,7 +2,7 @@
 
 I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP University. I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL.
 
-<a href="https://zimi.uz/"><img src="./assets/logos/website.svg" width="22" height="22" align="absmiddle" alt=""> Website</a> &nbsp;&nbsp; <a href="https://linkedin.com/in/zimidev"><img src="./assets/logos/linkedin.svg" width="22" height="22" align="absmiddle" alt=""> LinkedIn</a> &nbsp;&nbsp; <a href="https://t.me/zimidev"><img src="./assets/logos/telegram.svg" width="22" height="22" align="absmiddle" alt=""> Telegram</a> &nbsp;&nbsp; <a href="mailto:zimidevs@gmail.com"><img src="./assets/logos/gmail.svg" width="22" height="22" align="absmiddle" alt=""> Email</a>
+<a href="https://zimi.uz/"><img src="./assets/logos/website.svg" width="30" height="30" align="absmiddle" alt="Website" title="Website"></a> &nbsp;&nbsp; <a href="https://linkedin.com/in/zimidev"><img src="./assets/logos/linkedin.svg" width="30" height="30" align="absmiddle" alt="LinkedIn" title="LinkedIn"></a> &nbsp;&nbsp; <a href="https://t.me/zimidev"><img src="./assets/logos/telegram.svg" width="30" height="30" align="absmiddle" alt="Telegram" title="Telegram"></a> &nbsp;&nbsp; <a href="mailto:zimidevs@gmail.com"><img src="./assets/logos/gmail.svg" width="30" height="30" align="absmiddle" alt="Email" title="Email"></a>
 
 ## What I build
 
@@ -18,9 +18,9 @@ I’m Azimjon Yusupov (Zimi), an AI and software engineer studying at PDP Univer
 
 <img align="right" src="./assets/tea-elder.webp" width="170" alt="Ceramic figurine of an Uzbek elder pouring tea">
 
-- **Core:** <picture><img src="./assets/logos/python.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;Python &nbsp;&nbsp; <picture><img src="./assets/logos/fastapi.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;FastAPI &nbsp;&nbsp; <picture><img src="./assets/logos/postgresql.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;PostgreSQL &nbsp;&nbsp; <picture><img src="./assets/logos/linux.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;Linux &nbsp;&nbsp; <picture><img src="./assets/logos/docker.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;Docker &nbsp;&nbsp; <picture><img src="./assets/logos/git.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;Git
-- **Learning:** <picture><img src="./assets/logos/go.svg" width="22" height="22" align="absmiddle" alt=""></picture>&nbsp;Go · algorithms and data structures
-- **Practice:** <a href="https://leetcode.com/u/zimi_dev/"><img src="./assets/logos/leetcode.svg" width="22" height="22" align="absmiddle" alt=""> LeetCode</a> · [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
+- **Core:** <picture><img src="./assets/logos/python.svg" width="30" height="30" align="absmiddle" alt="Python" title="Python"></picture> &nbsp;&nbsp; <picture><img src="./assets/logos/fastapi.svg" width="30" height="30" align="absmiddle" alt="FastAPI" title="FastAPI"></picture> &nbsp;&nbsp; <picture><img src="./assets/logos/postgresql.svg" width="30" height="30" align="absmiddle" alt="PostgreSQL" title="PostgreSQL"></picture> &nbsp;&nbsp; <picture><img src="./assets/logos/linux.svg" width="30" height="30" align="absmiddle" alt="Linux" title="Linux"></picture> &nbsp;&nbsp; <picture><img src="./assets/logos/docker.svg" width="30" height="30" align="absmiddle" alt="Docker" title="Docker"></picture> &nbsp;&nbsp; <picture><img src="./assets/logos/git.svg" width="30" height="30" align="absmiddle" alt="Git" title="Git"></picture>
+- **Learning:** <picture><img src="./assets/logos/go.svg" width="30" height="30" align="absmiddle" alt="Go" title="Go"></picture> · algorithms and data structures
+- **Practice:** <a href="https://leetcode.com/u/zimi_dev/"><img src="./assets/logos/leetcode.svg" width="30" height="30" align="absmiddle" alt="LeetCode" title="LeetCode"></a> · [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
 
 > “I like understanding how things work, not just making them work.”
 
