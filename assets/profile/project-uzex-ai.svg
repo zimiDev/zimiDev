@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+<title>UZEX AI — natural-language analytics over validated, read-only SQL</title>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}.e{text-anchor:end}</style>
+<rect width="1200" height="300" rx="14" fill="#0B0D10"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".09"/>
+<text x="64" y="76" class="m" font-size="13" font-weight="400" letter-spacing="1" fill="#E3A044">01</text>
+<text x="1136" y="76" class="m e" font-size="12" font-weight="400" letter-spacing="1.2" fill="#5A616B">LLM · DATA</text>
+<text x="62" y="134" class="s" font-size="40" font-weight="600" letter-spacing="-0.6" fill="#F2EFE9">UZEX AI</text>
+<text x="64" y="176" class="s" font-size="19" font-weight="400" letter-spacing="0" fill="#8B929B">Natural-language analytics for Uzbekistan’s commodity exchange registry.</text>
+<text x="64" y="205" class="s" font-size="19" font-weight="400" letter-spacing="0" fill="#8B929B">Questions become validated, read-only SQL — with the source rows and CSV export.</text>
+<line x1="64" y1="232" x2="1136" y2="232" stroke="#fff" stroke-opacity=".08"/>
+<text x="64" y="262" class="m" font-size="12" font-weight="400" letter-spacing="1.2" fill="#F2EFE9" fill-opacity=".8" xml:space="preserve">PYTHON  /  FASTAPI  /  DUCKDB  /  GEMINI</text>
+<path d="M1118 263 L1136 245 M1123 245 H1136 V258" stroke="#F2EFE9" stroke-opacity=".7" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>
