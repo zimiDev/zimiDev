@@ -79,12 +79,12 @@
 <img src="./assets/retro/divider.svg" width="100%">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0D10&title_color=E8B04A&icon_color=E8B04A&text_color=C9CED4" height="170" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&hide_border=true&bg_color=0B0D10&title_color=E8B04A&text_color=C9CED4" height="170" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&count_private=true&hide_border=true&disable_animations=true&border_radius=12&bg_color=2B1B3D&title_color=FF9ECD&icon_color=C3A6FF&text_color=F3E8FF&ring_color=FF9ECD&rank_icon=github" height="170" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&hide_border=true&disable_animations=true&border_radius=12&bg_color=2B1B3D&title_color=FF9ECD&text_color=F3E8FF" height="170" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=zimiDev&hide_border=true&background=0B0D10&ring=E8B04A&fire=E8B04A&currStreakLabel=E8B04A&sideLabels=C9CED4&currStreakNum=F2EFE9&sideNums=F2EFE9&dates=8B929B&stroke=2F7FB7" width="70%" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=zimiDev&hide_border=true&border_radius=12&background=2B1B3D&ring=FF9ECD&fire=FFB86B&currStreakLabel=FF9ECD&sideLabels=C3A6FF&currStreakNum=F3E8FF&sideNums=F3E8FF&dates=B9A3D9&stroke=5A3E7A" width="70%" alt="GitHub contribution streak">
 </p>
 
 <picture>
