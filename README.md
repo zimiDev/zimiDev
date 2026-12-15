@@ -1,23 +1,66 @@
 <p align="center">
-  <img src="./assets/profile/hero.svg" width="100%" alt="Azimjon Yusupov — AI & Software Engineer">
+  <img src="./assets/retro/banner.svg" width="100%" alt="Zimi the Builder — night city banner">
 </p>
+
+<h2 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h2>
+
+<img src="./assets/retro/divider.svg" width="100%">
+
+🌟 I'm an AI & Software Engineer studying at **PDP University**. I build LLM-powered tools and business software with **Python, FastAPI and PostgreSQL** — and I care about understanding how systems work, not only making them work.
+
+### 💫 About Me
+
+<img align="right" src="./assets/retro/coder.svg" width="44%" alt="Developer at work">
+
+🌱 Currently sharpening backend skills and learning **Go**.<br>
+🔭 Built [**UZEX AI**](https://github.com/zimiDev/uzex-ai) — natural-language analytics over Uzbekistan's commodity exchange data.<br>
+🧠 Practising algorithms & data structures on [LeetCode](https://leetcode.com/u/zimi_dev/).<br>
+💬 Ask me about Python, FastAPI, PostgreSQL, Linux.<br>
+⚡ Interested in LLMs, automation, backend systems and ERP software.<br>
+🏅 [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg).
+
+### 🌐 Reach Me On
+
+[![Website](https://img.shields.io/badge/Website-0B0D10?style=for-the-badge&logo=googlechrome&logoColor=E8B04A)](https://zimi.uz/)
+[![Gmail](https://img.shields.io/badge/Gmail-1f1f1f?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:zimidevs@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zimidev)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zimidev)
+
+<br clear="right">
+
+<h3 align="center">📚 Languages & Tools I Have Placed My Hands On</h3>
+
+<img src="./assets/retro/divider.svg" width="100%">
 
 <p align="center">
-  <a href="https://zimi.uz/">Website</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/zimidev">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://t.me/zimidev">Telegram</a> &nbsp;·&nbsp;
-  <a href="mailto:zimidevs@gmail.com">Email</a>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,docker,linux,bash,git,github,vscode&perline=10" alt="Tools row 1"><br>
+    <img src="https://skillicons.dev/icons?i=go,js,ts,html,css,react,nodejs,firebase,figma,ubuntu&perline=10" alt="Tools row 2">
+  </a>
 </p>
 
-<br>
+<h3 align="center">💻 Tech Stack</h3>
 
-### About
+<img src="./assets/retro/divider.svg" width="100%">
 
-I’m an AI and software engineer studying at PDP University. I build LLM-powered tools and business software with Python, FastAPI, and PostgreSQL. I care about understanding how systems work, not only making them work.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+</p>
 
-<br>
+<h3 align="center">🚀 Selected Work</h3>
 
-### Selected work
+<img src="./assets/retro/divider.svg" width="100%">
 
 <a href="https://github.com/zimiDev/uzex-ai">
   <img src="./assets/profile/project-uzex-ai.svg" width="100%" alt="UZEX AI — natural-language analytics over validated, read-only SQL">
@@ -29,22 +72,19 @@ I’m an AI and software engineer studying at PDP University. I build LLM-powere
   <img src="./assets/profile/project-bfs-dfs.svg" width="100%" alt="BFS & DFS Lab — step-by-step search algorithm visualizer">
 </a>
 
-<p><sub><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Open the BFS &amp; DFS Lab live demo →</a></sub></p>
+<p align="center"><sub><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Open the BFS &amp; DFS Lab live demo →</a></sub></p>
 
-<br>
+<h3 align="center">⭐ Support Me</h3>
 
-### Technical skills
+<img src="./assets/retro/divider.svg" width="100%">
 
-| Area | Tools |
-| :-- | :-- |
-| Languages & frameworks | Python, FastAPI |
-| Databases | PostgreSQL |
-| Infrastructure | Linux, Docker, Git |
-| Currently learning | Go, algorithms and data structures |
+<p align="center">
+  <a href="https://github.com/zimiDev?tab=followers"><img src="https://img.shields.io/github/followers/zimiDev?label=Follow&style=for-the-badge&logo=github&color=E8B04A&labelColor=0B0D10"></a>
+  <a href="https://github.com/zimiDev?tab=repositories"><img src="https://img.shields.io/badge/Star_a_repo-⭐-0B0D10?style=for-the-badge&labelColor=E8B04A"></a>
+</p>
 
-<br>
+<p align="center">
+  <img src="./assets/retro/footer.svg" width="100%" alt="Pixel Samarkand evening">
+</p>
 
-### Certifications & practice
-
-- [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
-- [LeetCode profile](https://leetcode.com/u/zimi_dev/)
+<img src="./assets/retro/divider.svg" width="100%">

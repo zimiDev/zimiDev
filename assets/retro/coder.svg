@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="400" viewBox="0 0 520 400" role="img">
+<title>Developer at work</title>
+<style>.l{fill:none;stroke:#7c7fd6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.d{stroke-dasharray:6 6}.bl{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}.ty rect{animation:t 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:left}@keyframes t{0%{transform:scaleX(0)}40%,100%{transform:scaleX(1)}}.hd{animation:h 2.4s ease-in-out infinite}@keyframes h{50%{transform:translateY(2px)}}.fl{animation:f 4s ease-in-out infinite}@keyframes f{50%{transform:translateY(-8px)}}</style>
+<path class="l d" d="M20 330H500M60 120H200M300 40H400"/>
+<text x="190" y="125" fill="#7c7fd6" font-size="16" font-family="sans-serif">+</text><text x="400" y="45" fill="#7c7fd6" font-size="16" font-family="sans-serif">+</text>
+<g class="fl"><circle class="l" cx="440" cy="80" r="38"/><rect x="412" y="52" width="54" height="58" rx="6" fill="#fff" stroke="#7c7fd6" stroke-width="2"/><text x="439" y="82" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" fill="#7c7fd6">&lt;/&gt;</text><path class="l" d="M422 94h34M422 102h22"/></g>
+<rect x="40" y="150" width="200" height="140" rx="8" fill="#fff" stroke="#7c7fd6" stroke-width="2"/>
+<rect x="52" y="162" width="176" height="18" rx="3" fill="#e4e6fb"/>
+<rect x="58" y="192" width="40" height="50" fill="#f6c66c"/><rect x="104" y="192" width="40" height="50" fill="#f29b7f"/><rect x="150" y="192" width="40" height="50" fill="#8fd1a6"/>
+<rect x="58" y="250" width="160" height="8" rx="2" fill="#e4e6fb"/><rect x="58" y="264" width="110" height="8" rx="2" fill="#e4e6fb"/>
+<rect x="270" y="150" width="210" height="140" rx="8" fill="#fff" stroke="#7c7fd6" stroke-width="2"/>
+<rect x="282" y="162" width="186" height="116" rx="4" fill="#2b2d42"/>
+<g class="ty"><rect x="294" y="176" width="90" height="6" fill="#e8b04a" style="animation-delay:0s"/><rect x="304" y="190" width="120" height="6" fill="#8fd1a6" style="animation-delay:.3s"/><rect x="304" y="204" width="70" height="6" fill="#c9ced4" style="animation-delay:.6s"/><rect x="294" y="218" width="100" height="6" fill="#7c7fd6" style="animation-delay:.9s"/><rect x="304" y="232" width="60" height="6" fill="#f29b7f" style="animation-delay:1.2s"/></g>
+<rect class="bl" x="370" y="230" width="6" height="10" fill="#fff"/>
+<path class="l" d="M140 290v24M110 314h60M375 290v24M345 314h60"/>
+<g class="hd">
+<path d="M190 400c0-60 30-95 70-95s70 35 70 95z" fill="#9ad9b5" stroke="#7c7fd6" stroke-width="2"/>
+<path d="M240 312h40v-14h-40z" fill="#f4d7b5"/>
+<circle cx="260" cy="262" r="42" fill="#e9c38f" stroke="#7c7fd6" stroke-width="2"/>
+<path d="M218 262a42 42 0 0 1 84 0" fill="none" stroke="#3ad43a" stroke-width="10" stroke-linecap="round"/>
+<rect x="208" y="252" width="16" height="30" rx="7" fill="#2fbf2f"/><rect x="296" y="252" width="16" height="30" rx="7" fill="#2fbf2f"/>
+</g>
+</svg>
