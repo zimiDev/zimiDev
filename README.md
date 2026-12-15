@@ -74,6 +74,24 @@
 
 <p align="center"><sub><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Open the BFS &amp; DFS Lab live demo →</a></sub></p>
 
+<h3 align="center">📈 GitHub Contributions</h3>
+
+<img src="./assets/retro/divider.svg" width="100%">
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0D10&title_color=E8B04A&icon_color=E8B04A&text_color=C9CED4" height="170" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&hide_border=true&bg_color=0B0D10&title_color=E8B04A&text_color=C9CED4" height="170" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zimiDev&hide_border=true&background=0B0D10&ring=E8B04A&fire=E8B04A&currStreakLabel=E8B04A&sideLabels=C9CED4&currStreakNum=F2EFE9&sideNums=F2EFE9&dates=8B929B&stroke=2F7FB7" width="70%" alt="GitHub contribution streak">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph">
+</picture>
+
 <h3 align="center">⭐ Support Me</h3>
 
 <img src="./assets/retro/divider.svg" width="100%">
