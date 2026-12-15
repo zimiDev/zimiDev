@@ -23,7 +23,7 @@
 
 [![Website](https://img.shields.io/badge/Website-0B0D10?style=for-the-badge&logo=googlechrome&logoColor=E8B04A)](https://zimi.uz/)
 [![Gmail](https://img.shields.io/badge/Gmail-1f1f1f?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:zimidevs@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zimidev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=)](https://linkedin.com/in/zimidev)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zimidev)
 
 <br clear="right">
@@ -34,8 +34,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,docker,linux,bash,git,github,vscode&perline=10" alt="Tools row 1"><br>
-    <img src="https://skillicons.dev/icons?i=go,js,ts,html,css,react,nodejs,firebase,figma,ubuntu&perline=10" alt="Tools row 2">
+    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,docker,linux,bash,git,github,vscode,go,js,ts,html,css,react,nodejs,firebase,figma,ubuntu&perline=10&theme=dark" alt="Languages and tools">
   </a>
 </p>
 
@@ -98,7 +97,7 @@
 
 <p align="center">
   <a href="https://github.com/zimiDev?tab=followers"><img src="https://img.shields.io/github/followers/zimiDev?label=Follow&style=for-the-badge&logo=github&color=E8B04A&labelColor=0B0D10"></a>
-  <a href="https://github.com/zimiDev?tab=repositories"><img src="https://img.shields.io/badge/Star_a_repo-⭐-0B0D10?style=for-the-badge&labelColor=E8B04A"></a>
+  <a href="https://github.com/zimiDev?tab=repositories"><img src="https://img.shields.io/badge/Star_a_repo-%E2%AD%90-0B0D10?style=for-the-badge&labelColor=E8B04A&logo=github&logoColor=0B0D10"></a>
 </p>
 
 <p align="center">
