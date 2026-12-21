@@ -66,6 +66,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zimiDev&theme=github_dark" width="100%" alt="Profile summary">
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zimiDev&theme=github_dark" width="32.5%" alt="Repos per language">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zimiDev&theme=github_dark" width="32.5%" alt="Most commit language">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zimiDev&theme=github_dark&utcOffset=5" width="32.5%" alt="Productive time">
