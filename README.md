@@ -3,11 +3,17 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/zimiDev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=BB9AF7&center=true&vCenter=true&width=720&lines=Building+LLM+apps+that+answer+from+real+data;Text-to-SQL+you+can+verify%2C+row+by+row;Real-time+computer+vision+on+a+laptop+CPU;Tests+that+run+without+an+API+key" alt="Building LLM apps that answer from real data"></a>
+</p>
+
+<p align="center">
   <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/Website-zimi.uz-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LinkedIn-zimidev-1a1b26?style=for-the-badge&logo=linkedin&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="https://t.me/zimidev"><img src="https://img.shields.io/badge/Telegram-@zimidev-1a1b26?style=for-the-badge&logo=telegram&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="mailto:zimidevs@gmail.com"><img src="https://img.shields.io/badge/Email-zimidevs-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-1a1b26?style=for-the-badge&logo=leetcode&logoColor=bb9af7&labelColor=16161e"></a>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=zimiDev&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views">
 </p>
 
 <br>
@@ -36,6 +42,22 @@
 
 <p align="center">
   <img src="./assets/ai/principles.svg" width="100%" alt="How I build: the model proposes and code verifies; tests run without an API key; held-out data with counts; reproducible from a clean clone">
+</p>
+
+### GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&include_all_commits=true" height="175" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&theme=tokyonight&hide_border=true&border_radius=14&langs_count=8" height="175" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zimiDev&theme=tokyonight&hide_border=true&border_radius=14" height="175" alt="Contribution streak">
+  <img src="https://leetcard.jacoblin.cool/zimi_dev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zimiDev&theme=tokyo-night&hide_border=true&radius=14&area=true" width="100%" alt="Contribution activity graph">
 </p>
 
 ### Stack
