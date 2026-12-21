@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/Website-zimi.uz-0B0D10?style=for-the-badge&logo=googlechrome&logoColor=E3A044&labelColor=0B0D10"></a>
-  <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LinkedIn-zimidev-0B0D10?style=for-the-badge&logo=linkedin&logoColor=E3A044&labelColor=0B0D10"></a>
-  <a href="https://t.me/zimidev"><img src="https://img.shields.io/badge/Telegram-@zimidev-0B0D10?style=for-the-badge&logo=telegram&logoColor=E3A044&labelColor=0B0D10"></a>
-  <a href="mailto:zimidevs@gmail.com"><img src="https://img.shields.io/badge/Email-zimidevs-0B0D10?style=for-the-badge&logo=gmail&logoColor=E3A044&labelColor=0B0D10"></a>
-  <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-0B0D10?style=for-the-badge&logo=leetcode&logoColor=E3A044&labelColor=0B0D10"></a>
+  <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/Website-zimi.uz-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=bb9af7&labelColor=16161e"></a>
+  <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LinkedIn-zimidev-1a1b26?style=for-the-badge&logo=linkedin&logoColor=bb9af7&labelColor=16161e"></a>
+  <a href="https://t.me/zimidev"><img src="https://img.shields.io/badge/Telegram-@zimidev-1a1b26?style=for-the-badge&logo=telegram&logoColor=bb9af7&labelColor=16161e"></a>
+  <a href="mailto:zimidevs@gmail.com"><img src="https://img.shields.io/badge/Email-zimidevs-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7&labelColor=16161e"></a>
+  <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-1a1b26?style=for-the-badge&logo=leetcode&logoColor=bb9af7&labelColor=16161e"></a>
 </p>
 
 <br>
@@ -46,6 +46,10 @@
 
 <p align="center">
   <img src="./assets/ai/divider.svg" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/ai/footer.svg" width="100%" alt="Tokyo night skyline: see you in the next commit">
 </p>
 
 <p align="center"><sub>
