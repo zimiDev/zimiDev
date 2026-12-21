@@ -53,7 +53,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=zimiDev&theme=tokyonight&hide_border=true&border_radius=14" height="175" alt="Contribution streak">
-  <img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats">
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats"></a>
 </p>
 
 <p align="center">
