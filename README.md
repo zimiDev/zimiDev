@@ -1,34 +1,53 @@
-# Azimjon Yusupov
+<p align="center">
+  <img src="./assets/ai/header.svg" width="100%" alt="Azimjon Yusupov, AI engineer. I build LLM applications that answer from real data, and computer-vision tools that run on ordinary hardware.">
+</p>
 
-**AI engineer.** I build LLM applications that answer from real data, and computer-vision tools that run on ordinary hardware.
-Python · FastAPI · PyTorch · DuckDB / PostgreSQL · Docker · Linux
+<p align="center">
+  <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/Website-zimi.uz-0B0D10?style=for-the-badge&logo=googlechrome&logoColor=E3A044&labelColor=0B0D10"></a>
+  <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LinkedIn-zimidev-0B0D10?style=for-the-badge&logo=linkedin&logoColor=E3A044&labelColor=0B0D10"></a>
+  <a href="https://t.me/zimidev"><img src="https://img.shields.io/badge/Telegram-@zimidev-0B0D10?style=for-the-badge&logo=telegram&logoColor=E3A044&labelColor=0B0D10"></a>
+  <a href="mailto:zimidevs@gmail.com"><img src="https://img.shields.io/badge/Email-zimidevs-0B0D10?style=for-the-badge&logo=gmail&logoColor=E3A044&labelColor=0B0D10"></a>
+  <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-0B0D10?style=for-the-badge&logo=leetcode&logoColor=E3A044&labelColor=0B0D10"></a>
+</p>
 
-[Website](https://zimi.uz/) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com) · [LeetCode](https://leetcode.com/u/zimi_dev/)
-
----
+<br>
 
 ### What I work on
 
-- **Grounded LLM systems.** Text-to-SQL over real registries: the model proposes a query, code validates it and runs it read-only, and every figure in the answer comes from the returned rows, with the SQL and evidence shown to the user.
-- **Applied computer vision.** Real-time detection on a CPU, and in the browser with ONNX Runtime Web, where video never leaves the device. Transfer learning with untouched test sets and written-down limitations.
-- **Backend for real operations.** FastAPI and PostgreSQL services, Docker deployments, and an ERP / LMS for an education centre (private).
+<p align="center">
+  <img src="./assets/ai/focus-01.svg" width="32.5%" alt="Grounded LLMs: text-to-SQL over real registries, validated by code">
+  <img src="./assets/ai/focus-02.svg" width="32.5%" alt="Applied vision: real-time detection on a CPU and in the browser">
+  <img src="./assets/ai/focus-03.svg" width="32.5%" alt="Production backend: FastAPI, PostgreSQL, Docker and an ERP">
+</p>
 
 ### Featured projects
 
-| Project | What it shows | Stack |
-| --- | --- | --- |
-| [**UZEX AI**](https://github.com/zimiDev/uzex-ai) | Ask questions in Uzbek or English about Uzbekistan's commodity exchange deal registry. Validated read-only SQL, answers filled from query results, CSV evidence export, 260+ offline tests with a fake LLM. Team project with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov). | FastAPI · DuckDB · Gemini · Docker |
-| [**YOLOv8 Webcam**](https://github.com/zimiDev/yolo-webcam) · [live demo](https://zimidev.github.io/yolo-webcam/) | Real-time object detection, about 15 FPS on a laptop CPU. The web version runs the model on the visitor's device with WebAssembly or WebGPU. | YOLOv8 · ONNX Runtime Web · OpenCV |
-| [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) | End-to-end image classifier: sampling, cleaning and de-duplication, a 70/15/15 split, 60/60 on the held-out test set, a confusion matrix and its known failure mode. | PyTorch · fastai · Hugging Face Datasets · Gradio |
-| [**BFS & DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Step-by-step search visualizer with a grid editor and tests that check BFS against an independent shortest-path count. | JavaScript |
+<p align="center">
+  <a href="https://github.com/zimiDev/uzex-ai"><img src="./assets/ai/project-uzex-ai.svg" width="49.3%" alt="UZEX AI: natural-language analytics with validated read-only SQL"></a>
+  <a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/ai/project-yolo-webcam.svg" width="49.3%" alt="YOLOv8 Webcam: real-time object detection on the device"></a>
+  <a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/ai/project-bird-vs-forest.svg" width="49.3%" alt="Bird vs Forest: end-to-end transfer learning"></a>
+  <a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/ai/project-bfs-dfs.svg" width="49.3%" alt="BFS and DFS Lab: interactive graph search visualizer"></a>
+</p>
 
-### How I build
+<p align="center"><sub>
+  Live demos: <a href="https://zimidev.github.io/yolo-webcam/">YOLOv8 Webcam</a> · <a href="https://zimidev.github.io/bfs_and_dfs_visualization/">BFS &amp; DFS Lab</a>
+  &nbsp;·&nbsp; UZEX AI is a team project with <a href="https://github.com/bekhzodakhmadjonov">Bexzod Axmadjonov</a>.
+</sub></p>
 
-- **The model proposes, the code verifies.** LLM output is checked before it touches data or reaches the user.
-- **Tests run without an API key.** Offline fakes keep CI fast, free and deterministic.
-- **Honest evaluation.** Held-out data, counts next to percentages, and a Limitations section in every README.
-- **Reproducible.** Pinned dependencies, fixed seeds, and setup steps that work from a clean clone.
+<p align="center">
+  <img src="./assets/ai/principles.svg" width="100%" alt="How I build: the model proposes and code verifies; tests run without an API key; held-out data with counts; reproducible from a clean clone">
+</p>
 
-### Now
+### Stack
 
-Studying at PDP University, sharpening backend skills with Go, and solving algorithm problems on [LeetCode](https://leetcode.com/u/zimi_dev/). [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,postgres,sqlite,docker,linux,bash,git,go,ts,js,react,vite&perline=15&theme=dark" alt="Python, PyTorch, OpenCV, FastAPI, PostgreSQL, SQLite, Docker, Linux, Bash, Git, Go, TypeScript, JavaScript, React, Vite">
+</p>
+
+<p align="center">
+  <img src="./assets/ai/divider.svg" width="100%">
+</p>
+
+<p align="center"><sub>
+  Studying at PDP University · learning Go · <a href="./assets/cert_42uz.jpg">42.uz Express Algorithm certificate</a>
+</sub></p>
