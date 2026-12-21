@@ -11,7 +11,7 @@
   <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LinkedIn-zimidev-1a1b26?style=for-the-badge&logo=linkedin&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="https://t.me/zimidev"><img src="https://img.shields.io/badge/Telegram-@zimidev-1a1b26?style=for-the-badge&logo=telegram&logoColor=bb9af7&labelColor=16161e"></a>
   <a href="mailto:zimidevs@gmail.com"><img src="https://img.shields.io/badge/Email-zimidevs-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7&labelColor=16161e"></a>
-  <a href="https://leetcode.com/u/zimi_dev/"><img src="https://img.shields.io/badge/LeetCode-zimi__dev-1a1b26?style=for-the-badge&logo=leetcode&logoColor=bb9af7&labelColor=16161e"></a>
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://img.shields.io/badge/LeetCode-zimidev-1a1b26?style=for-the-badge&logo=leetcode&logoColor=bb9af7&labelColor=16161e"></a>
   <br>
   <img src="https://komarev.com/ghpvc/?username=zimiDev&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views">
 </p>
@@ -53,7 +53,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=zimiDev&theme=tokyonight&hide_border=true&border_radius=14" height="175" alt="Contribution streak">
-  <img src="https://leetcard.jacoblin.cool/zimi_dev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats">
+  <img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats">
 </p>
 
 <p align="center">
