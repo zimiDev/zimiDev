@@ -70,10 +70,6 @@
   <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats"></a>
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/bb9af7/zimiDev" width="100%" alt="Contribution calendar">
-</p>
-
 ### Repositories
 
 <p align="center">
