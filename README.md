@@ -47,7 +47,7 @@
 ### GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zimiDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub trophies">
+  <img src="./assets/ai/milestones.svg" width="100%" alt="Milestones: 103 LeetCode problems solved, 267 offline tests in UZEX AI, 16 public repositories, 42.uz Express Algorithm certificate">
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zimiDev&theme=tokyo-night&hide_border=true&radius=14&area=true" width="100%" alt="Contribution activity graph">
+  <img src="https://ghchart.rshah.org/bb9af7/zimiDev" width="100%" alt="Contribution calendar">
 </p>
 
 ### Repositories
