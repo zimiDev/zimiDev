@@ -47,6 +47,20 @@
 ### GitHub activity
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=zimiDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub trophies">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zimiDev&theme=tokyonight" width="100%" alt="Profile summary">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zimiDev&theme=tokyonight" width="32.5%" alt="Repos per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zimiDev&theme=tokyonight" width="32.5%" alt="Most commit language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zimiDev&theme=tokyonight&utcOffset=5" width="32.5%" alt="Productive time">
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&include_all_commits=true" height="175" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&theme=tokyonight&hide_border=true&border_radius=14&langs_count=8" height="175" alt="Top languages">
 </p>
@@ -60,6 +74,15 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=zimiDev&theme=tokyo-night&hide_border=true&radius=14&area=true" width="100%" alt="Contribution activity graph">
 </p>
 
+### Repositories
+
+<p align="center">
+  <a href="https://github.com/zimiDev/uzex-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=uzex-ai&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="uzex-ai"></a>
+  <a href="https://github.com/zimiDev/yolo-webcam"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=yolo-webcam&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="yolo-webcam"></a>
+  <a href="https://github.com/zimiDev/bird-vs-forest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bird-vs-forest&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="bird-vs-forest"></a>
+  <a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bfs_and_dfs_visualization&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="bfs_and_dfs_visualization"></a>
+</p>
+
 ### Stack
 
 <p align="center">
@@ -68,6 +91,10 @@
 
 <p align="center">
   <img src="./assets/ai/divider.svg" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" alt="Random developer quote">
 </p>
 
 <p align="center">
