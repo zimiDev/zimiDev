@@ -53,44 +53,50 @@
 ### GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zimiDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub trophies">
+  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&include_all_commits=true&rank_icon=github&card_width=480&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22" width="49%" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&langs_count=8&card_width=480&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22" width="49%" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zimiDev&theme=tokyonight" width="100%" alt="Profile summary">
+  <img src="https://streak-stats.demolab.com?user=zimiDev&background=0E0F14&ring=FF4D6D&fire=FF4D6D&currStreakNum=F2F2F5&sideNums=F2F2F5&currStreakLabel=A78BFA&sideLabels=9A9CAB&dates=5D6070&stroke=2A2B33&hide_border=true&border_radius=22" width="80%" alt="Contribution streak">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zimiDev&theme=tokyonight" width="32.5%" alt="Repos per language">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zimiDev&theme=tokyonight" width="32.5%" alt="Most commit language">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zimiDev&theme=tokyonight&utcOffset=5" width="32.5%" alt="Productive time">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zimiDev&bg_color=0e0f14&color=9a9cab&title_color=f2f2f5&line=a78bfa&point=ff4d6d&area=true&area_color=8b5cf6&hide_border=true&radius=22" width="100%" alt="Contribution activity graph">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zimiDev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&include_all_commits=true" height="175" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&layout=compact&theme=tokyonight&hide_border=true&border_radius=14&langs_count=8" height="175" alt="Top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zimiDev&theme=github_dark" width="32.5%" alt="Repos per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zimiDev&theme=github_dark" width="32.5%" alt="Most commit language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zimiDev&theme=github_dark&utcOffset=5" width="32.5%" alt="Productive time">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=zimiDev&theme=tokyonight&hide_border=true&border_radius=14" height="175" alt="Contribution streak">
-  <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" height="175" alt="LeetCode stats"></a>
+  <img src="https://github-profile-trophy.vercel.app/?username=zimiDev&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies">
+</p>
+
+### LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcode-stats-six.vercel.app/?username=zimidev&theme=dark" width="49%" alt="LeetCode solved problems by difficulty"></a>
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Inter&ext=activity&border=0&radius=22" width="49%" alt="LeetCode recent submissions"></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zimiDev&theme=tokyo-night&hide_border=true&radius=14&area=true" width="100%" alt="Contribution activity graph">
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://leetcard.jacoblin.cool/zimidev?theme=dark&font=Inter&ext=heatmap&border=0&radius=22" width="80%" alt="LeetCode submission heatmap"></a>
 </p>
 
 ### Repositories
 
 <p align="center">
-  <a href="https://github.com/zimiDev/uzex-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=uzex-ai&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="uzex-ai"></a>
-  <a href="https://github.com/zimiDev/yolo-webcam"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=yolo-webcam&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="yolo-webcam"></a>
-  <a href="https://github.com/zimiDev/bird-vs-forest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bird-vs-forest&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="bird-vs-forest"></a>
-  <a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bfs_and_dfs_visualization&theme=tokyonight&hide_border=true&border_radius=14" width="49%" alt="bfs_and_dfs_visualization"></a>
+  <a href="https://github.com/zimiDev/uzex-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=uzex-ai&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22&description_lines_count=2" width="49%" alt="uzex-ai"></a>
+  <a href="https://github.com/zimiDev/yolo-webcam"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=yolo-webcam&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22&description_lines_count=2" width="49%" alt="yolo-webcam"></a>
+  <a href="https://github.com/zimiDev/bird-vs-forest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bird-vs-forest&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22&description_lines_count=2" width="49%" alt="bird-vs-forest"></a>
+  <a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zimiDev&repo=bfs_and_dfs_visualization&bg_color=0e0f14&title_color=f2f2f5&text_color=9a9cab&icon_color=a78bfa&ring_color=ff4d6d&hide_border=true&border_radius=22&description_lines_count=2" width="49%" alt="bfs_and_dfs_visualization"></a>
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" alt="Random developer quote">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="80%" alt="Random developer quote">
 </p>
 
 <p align="center"><sub>
