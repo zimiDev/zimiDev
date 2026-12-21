@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/ai/header.svg" width="100%" alt="Azimjon Yusupov, AI engineer. I build LLM applications that answer from real data, and computer-vision tools that run on ordinary hardware.">
-</p>
-
-<p align="center">
-  <a href="https://github.com/zimiDev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=BB9AF7&center=true&vCenter=true&width=720&lines=Building+LLM+apps+that+answer+from+real+data;Text-to-SQL+you+can+verify%2C+row+by+row;Real-time+computer+vision+on+a+laptop+CPU;Tests+that+run+without+an+API+key" alt="Building LLM apps that answer from real data"></a>
+  <img src="./assets/ai/header.svg" width="100%" alt="Azimjon Yusupov, AI engineer. LLM text-to-SQL, computer vision and FastAPI backends.">
 </p>
 
 <p align="center">
@@ -21,9 +17,9 @@
 ### What I work on
 
 <p align="center">
-  <img src="./assets/ai/focus-01.svg" width="32.5%" alt="Grounded LLMs: text-to-SQL over real registries, validated by code">
-  <img src="./assets/ai/focus-02.svg" width="32.5%" alt="Applied vision: real-time detection on a CPU and in the browser">
-  <img src="./assets/ai/focus-03.svg" width="32.5%" alt="Production backend: FastAPI, PostgreSQL, Docker and an ERP">
+  <img src="./assets/ai/focus-01.svg" width="32.5%" alt="Text-to-SQL: Gemini writes SQL, a DuckDB-parser guard allows one read-only SELECT">
+  <img src="./assets/ai/focus-02.svg" width="32.5%" alt="Object detection: YOLOv8n at about 15 FPS on a CPU, browser build on ONNX Runtime Web">
+  <img src="./assets/ai/focus-03.svg" width="32.5%" alt="Backend and LMS: FastAPI, DuckDB, PostgreSQL, Docker, Caddy">
 </p>
 
 ### Featured projects
@@ -39,10 +35,6 @@
   Live demos: <a href="https://zimidev.github.io/yolo-webcam/">YOLOv8 Webcam</a> · <a href="https://zimidev.github.io/bfs_and_dfs_visualization/">BFS &amp; DFS Lab</a>
   &nbsp;·&nbsp; UZEX AI is a team project with <a href="https://github.com/bekhzodakhmadjonov">Bexzod Axmadjonov</a>.
 </sub></p>
-
-<p align="center">
-  <img src="./assets/ai/principles.svg" width="100%" alt="How I build: the model proposes and code verifies; tests run without an API key; held-out data with counts; reproducible from a clean clone">
-</p>
 
 ### GitHub activity
 
@@ -90,11 +82,7 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" alt="Random developer quote">
-</p>
-
-<p align="center">
-  <img src="./assets/ai/footer.svg" width="100%" alt="Tokyo night skyline: see you in the next commit">
+  <img src="./assets/ai/footer.svg" width="100%" alt="Tokyo night skyline">
 </p>
 
 <p align="center"><sub>
