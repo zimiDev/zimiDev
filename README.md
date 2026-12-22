@@ -67,7 +67,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/retro/footer.svg" width="100%" alt="Pixel-art evening in Samarkand: blue domes, minarets, trees and a tea platform by the water">
+  <img src="./assets/retro/footer-desk.jpg" width="100%" alt="Illustration: a person in a white hood typing on a glowing keyboard among old computers and wires">
 </p>
 
 <img src="./assets/retro/divider.svg" width="100%" alt="">
