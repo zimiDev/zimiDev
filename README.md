@@ -8,7 +8,7 @@
 
 ## 💫 About Me
 
-<img align="right" src="./assets/retro/coder-v2.svg" width="46%" alt="Developer with headphones at two monitors">
+<img align="right" src="./assets/retro/library-desk.jpg" width="46%" alt="A person at an old computer, surrounded by stacks of books, under four large screens of maps and data">
 
 🔭 Built [**UZEX AI**](https://github.com/zimiDev/uzex-ai) with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov): questions in Uzbek or English, answered with checked SQL.
 
