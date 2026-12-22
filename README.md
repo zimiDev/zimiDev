@@ -10,7 +10,7 @@
 
 <img align="right" src="./assets/retro/coder-v2.svg" width="46%" alt="Developer with headphones at two monitors">
 
-🔭 Built [**UZEX AI**](https://github.com/zimiDev/uzex-ai): questions in Uzbek or English, answered with checked SQL.
+🔭 Built [**UZEX AI**](https://github.com/zimiDev/uzex-ai) with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov): questions in Uzbek or English, answered with checked SQL.
 
 👁️ Made a [**YOLOv8 webcam detector**](https://zimidev.github.io/yolo-webcam/) that runs in the browser.
 
@@ -42,12 +42,6 @@
 | [**YOLOv8 Webcam**](https://github.com/zimiDev/yolo-webcam) · [demo](https://zimidev.github.io/yolo-webcam/) | Detects objects live from a webcam. Video never leaves the device. | YOLOv8, OpenCV, ONNX |
 | [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) | Image classifier from data cleaning to demo, with its limits written down. | PyTorch, fastai, Gradio |
 | [**BFS &amp; DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Plays graph search step by step on a grid you can edit. | JavaScript |
-
-<h2 align="center">📚 Languages &amp; Tools I Have Placed My Hands On</h2>
-
-<p align="center">
-  <img src="./assets/retro/tools-v2.svg" width="68%" alt="Python, PyTorch, OpenCV, ONNX, Hugging Face, FastAPI, DuckDB, PostgreSQL, SQLite, Docker, Caddy, Linux, Bash, Git, GitHub, Go, JavaScript, TypeScript, React, Vite, Node.js, Express, Tailwind CSS, Firebase">
-</p>
 
 <h2 align="center">💻 Tech Stack</h2>
 
