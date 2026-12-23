@@ -1,73 +1,52 @@
 <p align="center">
-  <img src="./assets/retro/banner-desk.jpg" width="100%" alt="Illustration: a person in a white hoodie at a dark desk with four monitors full of code">
+  <img src="./assets/profile/hero.svg" width="100%" alt="Azimjon Yusupov — AI &amp; Software Engineer">
 </p>
 
-<h1 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h1>
-
-🌟 I'm an AI &amp; Software Engineer from Tashkent, studying AI Solutions &amp; Applications at **PDP University**. I build LLM-powered tools and business software with **Python, FastAPI and PostgreSQL**, and I like understanding how things work, not just making them work.
-
-## 💫 About Me
-
-<img align="right" src="./assets/retro/library-desk.jpg" width="46%" alt="A person at an old computer, surrounded by stacks of books, under four large screens of maps and data">
-
-🔭 Built [**UZEX AI**](https://github.com/zimiDev/uzex-ai) with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov): questions in Uzbek or English, answered with checked SQL.
-
-👁️ Made a [**YOLOv8 webcam detector**](https://zimidev.github.io/yolo-webcam/) that runs in the browser.
-
-🌱 Currently learning **Go**.
-
-🧠 Solved 100+ problems on [LeetCode](https://leetcode.com/u/zimidev/).
-
-💬 Ask me about Python, FastAPI, SQL and Linux.
-
-🏅 [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
-
-### 🌐 Reach Me On
-
-<p>
-  <a href="https://zimi.uz/"><img src="./assets/retro/badges/website.svg" height="32" alt="Website: zimi.uz"></a>
-  <a href="mailto:zimidevs@gmail.com"><img src="./assets/retro/badges/gmail.svg" height="32" alt="Email zimidevs@gmail.com"></a>
-  <a href="https://linkedin.com/in/zimidev"><img src="./assets/retro/badges/linkedin.svg" height="32" alt="LinkedIn: zimidev"></a>
-  <a href="https://t.me/zimidev"><img src="./assets/retro/badges/telegram.svg" height="32" alt="Telegram: @zimidev"></a>
-  <a href="https://leetcode.com/u/zimidev/"><img src="./assets/retro/badges/leetcode.svg" height="32" alt="LeetCode: zimidev"></a>
+<p align="center">Assalomu alaykum from Tashkent, Uzbekistan.</p>
+<p align="center">
+  <a href="https://zimi.uz/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/zimidev">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://t.me/zimidev">Telegram</a> &nbsp;·&nbsp;
+  <a href="mailto:zimidevs@gmail.com">Email</a>
 </p>
 
-<br clear="both">
+I study **AI Solutions &amp; Applications at PDP University** and build practical AI tools and business software with Python, FastAPI and PostgreSQL. I like understanding how things work, not just making them work.
 
-<h2 align="center">🚀 Selected Projects</h2>
+- **Focus:** LLM applications, backend engineering and computer vision.
+- **Currently learning:** Go.
+- **Problem solving:** [100+ LeetCode problems](https://leetcode.com/u/zimidev/) · [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg).
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**UZEX AI**](https://github.com/zimiDev/uzex-ai) | Answers questions about Uzbekistan's commodity exchange deals and shows the SQL and rows behind each answer. Team project with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov). | FastAPI, DuckDB, Gemini |
-| [**YOLOv8 Webcam**](https://github.com/zimiDev/yolo-webcam) · [demo](https://zimidev.github.io/yolo-webcam/) | Detects objects live from a webcam. Video never leaves the device. | YOLOv8, OpenCV, ONNX |
-| [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) | Image classifier from data cleaning to demo, with its limits written down. | PyTorch, fastai, Gradio |
-| [**BFS &amp; DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Plays graph search step by step on a grid you can edit. | JavaScript |
+## Featured project
 
-<h2 align="center">💻 Tech Stack</h2>
+[![UZEX AI — natural-language analytics over validated, read-only SQL](./assets/profile/project-uzex-ai.svg)](https://github.com/zimiDev/uzex-ai)
+
+An AI-powered analytics tool for Uzbekistan's commodity exchange data, built with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov). It answers questions in Uzbek or English, checks the generated SQL and shows the source rows behind each answer.
+
+[View source code](https://github.com/zimiDev/uzex-ai) · [Star this project](https://github.com/zimiDev/uzex-ai)
+
+## More projects
+
+| Project | Description |
+| :--- | :--- |
+| **[YOLOv8 Webcam](https://github.com/zimiDev/yolo-webcam)** · [Live demo](https://zimidev.github.io/yolo-webcam/) | Real-time object detection directly in the browser. Webcam video stays on the device. <br>`YOLOv8` `OpenCV` `ONNX` |
+| **[Bird vs Forest](https://github.com/zimiDev/bird-vs-forest)** | Image classifier, from dataset cleaning to a demo with documented limitations. <br>`PyTorch` `fastai` `Gradio` |
+| **[BFS &amp; DFS Lab](https://github.com/zimiDev/bfs_and_dfs_visualization)** · [Live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Interactive, step-by-step graph-search visualization on an editable grid. <br>`JavaScript` |
+
+## Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **AI &amp; ML** | Gemini, PyTorch, ONNX, OpenCV |
+| **Backend** | Python, FastAPI, PostgreSQL, DuckDB |
+| **Frontend** | JavaScript, TypeScript, React |
+| **Tools &amp; systems** | Docker, Linux |
+| **Learning** | Go |
+
+---
 
 <p align="center">
-  <img src="./assets/retro/badges/python.svg" height="32" alt="Python">
-  <img src="./assets/retro/badges/fastapi.svg" height="32" alt="FastAPI">
-  <img src="./assets/retro/badges/duckdb.svg" height="32" alt="DuckDB">
-  <img src="./assets/retro/badges/postgresql.svg" height="32" alt="PostgreSQL">
-  <img src="./assets/retro/badges/gemini.svg" height="32" alt="Gemini">
-  <img src="./assets/retro/badges/pytorch.svg" height="32" alt="PyTorch">
-  <img src="./assets/retro/badges/onnx.svg" height="32" alt="ONNX">
-  <img src="./assets/retro/badges/opencv.svg" height="32" alt="OpenCV">
-  <img src="./assets/retro/badges/docker.svg" height="32" alt="Docker">
-  <img src="./assets/retro/badges/linux.svg" height="32" alt="Linux">
-  <img src="./assets/retro/badges/typescript.svg" height="32" alt="TypeScript">
-  <img src="./assets/retro/badges/react.svg" height="32" alt="React">
+  <strong>Let's connect.</strong><br>
+  <a href="https://zimi.uz/">zimi.uz</a> &nbsp;·&nbsp;
+  <a href="https://github.com/zimiDev?tab=repositories">All repositories</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/zimidev/">LeetCode</a>
 </p>
-
-<h2 align="center">⭐ Support Me</h2>
-
-<p align="center">
-  <a href="https://github.com/zimiDev/uzex-ai"><img src="./assets/retro/badges/star.svg" height="32" alt="Star UZEX AI on GitHub"></a>
-</p>
-
-<p align="center">
-  <img src="./assets/retro/footer-desk.jpg" width="100%" alt="Illustration: a person in a white hood typing on a glowing keyboard among old computers and wires">
-</p>
-
-<img src="./assets/retro/divider.svg" width="100%" alt="">
