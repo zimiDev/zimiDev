@@ -59,17 +59,17 @@ An AI-powered analytics tool for Uzbekistan's commodity exchange data, built wit
   </a>
 </p>
 
-### Contribution animation
+### Contribution snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg">
-    <img width="100%" alt="Animated contribution calendar snapshot" src="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/github-snake-light.svg">
+    <img width="100%" alt="Animated snake traversing zimiDev's GitHub contribution calendar" src="https://raw.githubusercontent.com/zimiDev/zimiDev/output/github-snake-light.svg">
   </picture>
 </p>
 
-<p align="center"><sub>Contribution animation snapshot · October 25, 2026 · <a href="https://github.com/zimiDev">Current GitHub activity</a></sub></p>
+<p align="center"><sub>Contribution calendar · <a href="https://github.com/zimiDev">Current GitHub activity</a></sub></p>
 
 ---
 
