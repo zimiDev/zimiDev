@@ -1,62 +1,50 @@
-name: Refresh contribution animations
+name: Refresh contribution snake
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contributions.yml'
+      - 'scripts/contribution-snake.mjs'
 
 concurrency:
-  group: profile-contribution-animations
+  group: contribution-snake-output
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Generate light and dark snake animations
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
-        with:
-          github_user_name: zimiDev
-          outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=%23B7791F&color_dots=%23EBEDF0,%23F9E7C2,%23E7BC70,%23B7791F,%237B4813
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23E3A044&color_dots=%23161B22,%23442D13,%23795620,%23B77C2A,%23E3A044
-
-      - name: Upload generated images
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: contribution-animations
-          path: dist/*.svg
-          if-no-files-found: error
-          retention-days: 1
-
-  publish:
-    needs: generate
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    permissions:
-      contents: write
     steps:
-      - name: Check out existing output branch
+      - name: Check out generator
+        uses: actions/checkout@1d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Generate from GitHub contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/contribution-snake.mjs "$RUNNER_TEMP/snake"
+
+      - name: Check out output branch
         uses: actions/checkout@1d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: output
+          path: generated-output
 
-      - name: Download generated images
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with:
-          name: contribution-animations
-          path: ${{ runner.temp }}/profile-animations
-
-      - name: Publish only generated SVG files
-        env:
-          GENERATED_DIR: ${{ runner.temp }}/profile-animations
+      - name: Update generated SVGs
+        working-directory: generated-output
         run: |
           set -eu
-          for file in github-snake.svg github-snake-dark.svg; do
-            test -s "$GENERATED_DIR/$file"
-            cp "$GENERATED_DIR/$file" "$file"
+          for file in github-snake-light.svg github-snake-dark.svg; do
+            test -s "$RUNNER_TEMP/snake/$file"
+            cp "$RUNNER_TEMP/snake/$file" "$file"
             git add -- "$file"
           done
           if git diff --cached --quiet; then
@@ -64,5 +52,5 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution animations'
+          git commit -m 'Refresh contribution snake'
           git push origin HEAD:output
