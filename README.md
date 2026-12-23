@@ -42,6 +42,35 @@ An AI-powered analytics tool for Uzbekistan's commodity exchange data, built wit
 | **Tools &amp; systems** | Docker, Linux |
 | **Learning** | Go |
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/zimiDev">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=zimiDev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B0D10&amp;title_color=E3A044&amp;text_color=F2EFE9&amp;icon_color=E3A044&amp;rank_icon=github&amp;card_width=495" alt="zimiDev GitHub statistics">
+  </a>
+  <a href="https://github.com/zimiDev">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=zimiDev&amp;theme=dark&amp;hide_border=true&amp;background=0B0D10&amp;ring=E3A044&amp;fire=E3A044&amp;currStreakLabel=E3A044&amp;dates=8B929B&amp;card_width=495" alt="zimiDev GitHub contribution streak">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/zimiDev?tab=repositories">
+    <img width="62%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimiDev&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0B0D10&amp;title_color=E3A044&amp;text_color=F2EFE9&amp;card_width=495" alt="Languages used in zimiDev public repositories">
+  </a>
+</p>
+
+### Contribution animation
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg">
+    <img width="100%" alt="Animated contribution calendar snapshot" src="https://raw.githubusercontent.com/zimiDev/zimiDev/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+<p align="center"><sub>Contribution animation snapshot · October 25, 2026 · <a href="https://github.com/zimiDev">Current GitHub activity</a></sub></p>
+
 ---
 
 <p align="center">
