@@ -4,7 +4,7 @@
 
 <h1 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h1>
 
-🌟 I'm an AI &amp; Software Engineer from Tashkent, studying AI Solutions &amp; Applications at **PDP University**. I build LLM-powered tools and business software with **Python, FastAPI and PostgreSQL**, and I like understanding how things work, not just making them work.
+🌟 I'm a Software &amp; AI Engineer from Tashkent, studying AI Solutions &amp; Applications at **PDP University**. I build LLM-powered tools and business software with **Python, FastAPI and PostgreSQL**, and I like understanding how things work, not just making them work.
 
 ## 💫 About Me
 
