@@ -10,8 +10,6 @@
 
 <img align="right" src="./assets/retro/library-desk.jpg" width="46%" alt="A person at an old computer, surrounded by stacks of books, under four large screens of maps and data">
 
-🔭 Contributed three merged PRs, including offline API tests and deployment documentation, to [**UZEX AI**](https://github.com/zimiDev/uzex-ai) with [Bexzod Axmadjonov](https://github.com/bekhzodakhmadjonov): questions in Uzbek or English, answered with checked SQL.
-
 👁️ Made a [**YOLO Webcam**](https://zimidev.github.io/yolo-webcam/) detector with 80-class Fast and up-to-1,500-label Full modes.
 
 🤖 Maintain [**CrowdMind**](https://github.com/zimiDev/crowdmind), a multi-agent simulation project based on MiroFish and OASIS.
@@ -43,9 +41,7 @@
 | [**YOLO Webcam**](https://github.com/zimiDev/yolo-webcam) · [demo](https://zimidev.github.io/yolo-webcam/) | Browser-based detection; Fast loads ~13 MB, Full supports up to 1,500 labels. | YOLOv8n, YOLO-World, ONNX |
 | [**CrowdMind**](https://github.com/zimiDev/crowdmind) · [walkthrough](https://github.com/zimiDev/crowdmind#-screenshots) | Multi-agent simulations for exploring hypothetical reactions; based on MiroFish and OASIS. | Python, Flask, Vue, LLM |
 | [**BFS &amp; DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Plays graph search step by step on an editable grid. | JavaScript |
-| [**UZEX AI**](https://github.com/zimiDev/uzex-ai) · [case study](https://zimi.uz/projects/uzex-ai.html) | Team project: validated read-only SQL and supporting rows. My contributions: three merged PRs, offline API testing and deployment documentation. | FastAPI, DuckDB, Gemini |
-
-Additional ML work: [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) — ResNet-18 transfer learning, 60/60 on a held-out test set; out-of-distribution errors are documented.
+| [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) · [demo guide](https://github.com/zimiDev/bird-vs-forest#-demo) | ResNet-18 transfer learning; 60/60 on a held-out test set, with out-of-distribution errors documented. | PyTorch, fastai, Gradio |
 
 <h2 align="center">💻 Tech Stack</h2>
 
