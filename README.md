@@ -1,44 +1,21 @@
-<img src="./assets/readme/banner.jpg" width="100%" alt="Azimjon Yusupov, software and AI engineer, Tashkent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/hero-dark.svg">
+  <img src="./assets/live/hero-light.svg" width="100%" alt="Azimjon Yusupov, software and AI engineer, Tashkent. A breadth-first search finds its way around the name Azimjon.">
+</picture>
 
 Assalomu alaykum! I study AI Solutions & Applications at **PDP University** and build LLM-powered tools, browser-based computer vision and Python backends.
 
-[Portfolio](https://zimi.uz/) · [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com)
+**[Portfolio](https://zimi.uz/)** · **[CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/zimidev)** · **[Telegram](https://t.me/zimidev)** · **[Email](mailto:zimidevs@gmail.com)**
 
-## Projects
+<p>
+<a href="https://github.com/zimiDev/yolo-webcam"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live/yolo-dark.svg"><img src="./assets/live/yolo-light.svg" width="49%" alt="YOLO Webcam: object detection inside your browser"></picture></a>
+<a href="https://github.com/zimiDev/socimorrow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live/socimorrow-dark.svg"><img src="./assets/live/socimorrow-light.svg" width="49%" alt="SociMorrow: AI agents debate your document"></picture></a>
+<a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live/bfs-dark.svg"><img src="./assets/live/bfs-light.svg" width="49%" alt="BFS and DFS Lab: two searches solve one maze"></picture></a>
+<a href="https://github.com/zimiDev/bird-vs-forest"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live/bird-dark.svg"><img src="./assets/live/bird-light.svg" width="49%" alt="Bird vs Forest: 60 of 60 held-out test images correct"></picture></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/readme/yolo.jpg" width="100%" alt="YOLO detecting people and a bus in a street photo"></a>
-<h3><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></h3>
-<p>Object detection that runs in the browser. Fast mode loads about 13 MB; Full mode supports up to 1,500 labels.</p>
-<p><sub>YOLOv8n, YOLO-World, ONNX</sub><br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/zimiDev/socimorrow"><img src="./assets/readme/socimorrow.jpg" width="100%" alt="SociMorrow knowledge graph screen"></a>
-<h3><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></h3>
-<p>AI agents debate your document on simulated social networks. Built on MiroFish and OASIS.</p>
-<p><sub>Python, Flask, Vue, LLMs</sub><br><a href="https://github.com/zimiDev/socimorrow#-screenshots">Walkthrough</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/readme/bfs.jpg" width="100%" alt="BFS and DFS solving the same small maze"></a>
-<h3><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></h3>
-<p>Watch two graph searches solve the same maze, one step at a time.</p>
-<p><sub>JavaScript, no dependencies</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/readme/bird.jpg" width="100%" alt="Confusion matrix: 60 of 60 held-out test images correct"></a>
-<h3><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></h3>
-<p>ResNet-18 transfer learning, with its failures on unfamiliar images documented.</p>
-<p><sub>PyTorch, fastai, Gradio</sub><br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a></p>
-</td>
-</tr>
-</table>
+**Try them:** [YOLO Webcam](https://zimidev.github.io/yolo-webcam/) and [BFS & DFS Lab](https://zimidev.github.io/bfs_and_dfs_visualization/) run live in your browser. [SociMorrow](https://github.com/zimiDev/socimorrow#-screenshots) has a screenshot walkthrough (built on MiroFish and OASIS), and [Bird vs Forest](https://github.com/zimiDev/bird-vs-forest#-demo) has a demo guide.
 
-## Tools I use
+`Python` `FastAPI` `PostgreSQL` `PyTorch` `ONNX` `OpenCV` `Docker` `Linux`, and learning `Go` now.
 
-<p><img src="./assets/retro/badges/python.svg" height="28" alt="Python"> <img src="./assets/retro/badges/fastapi.svg" height="28" alt="FastAPI"> <img src="./assets/retro/badges/postgresql.svg" height="28" alt="PostgreSQL"> <img src="./assets/retro/badges/pytorch.svg" height="28" alt="PyTorch"> <img src="./assets/retro/badges/onnx.svg" height="28" alt="ONNX"> <img src="./assets/retro/badges/opencv.svg" height="28" alt="OpenCV"> <img src="./assets/retro/badges/docker.svg" height="28" alt="Docker"> <img src="./assets/retro/badges/linux.svg" height="28" alt="Linux"></p>
-
-Learning **Go** now. 100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/), and an [Express Algorithm certificate](./assets/cert_42uz.jpg) from 42.uz.
+100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/) · [Express Algorithm certificate](./assets/cert_42uz.jpg) from 42.uz
