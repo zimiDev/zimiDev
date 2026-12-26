@@ -2,7 +2,7 @@
 import datetime as D, json, os, urllib.request
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "assets/profile-v3"
+OUT = Path(__file__).resolve().parent.parent / "assets/profile-v4"
 FONT = 'font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif"'
 QUERY = 'query{user(login:"zimiDev"){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}'
 
