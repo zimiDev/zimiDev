@@ -1,0 +1,25 @@
+name: Update profile stats
+on:
+  schedule:
+    - cron: "17 19 * * *" # 00:17 in Tashkent
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/update_stats.py, .github/workflows/profile-stats.yml]
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git add assets/profile-v2
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile stats"
+          git push
