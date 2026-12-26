@@ -12,7 +12,7 @@
 
 👁️ Made a [**YOLO Webcam**](https://zimidev.github.io/yolo-webcam/) detector with 80-class Fast and up-to-1,500-label Full modes.
 
-🤖 Maintain [**CrowdMind**](https://github.com/zimiDev/crowdmind), a multi-agent simulation project based on MiroFish and OASIS.
+🤖 Maintain [**SociMorrow**](https://github.com/zimiDev/socimorrow), a multi-agent simulation project based on MiroFish and OASIS.
 
 🌱 Currently learning **Go**.
 
@@ -39,7 +39,7 @@
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
 | [**YOLO Webcam**](https://github.com/zimiDev/yolo-webcam) · [demo](https://zimidev.github.io/yolo-webcam/) | Browser-based detection; Fast loads ~13 MB, Full supports up to 1,500 labels. | YOLOv8n, YOLO-World, ONNX |
-| [**CrowdMind**](https://github.com/zimiDev/crowdmind) · [walkthrough](https://github.com/zimiDev/crowdmind#-screenshots) | Multi-agent simulations for exploring hypothetical reactions; based on MiroFish and OASIS. | Python, Flask, Vue, LLM |
+| [**SociMorrow**](https://github.com/zimiDev/socimorrow) · [walkthrough](https://github.com/zimiDev/socimorrow#-screenshots) | Multi-agent simulations for exploring hypothetical reactions; based on MiroFish and OASIS. | Python, Flask, Vue, LLM |
 | [**BFS &amp; DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Plays graph search step by step on an editable grid. | JavaScript |
 | [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) · [demo guide](https://github.com/zimiDev/bird-vs-forest#-demo) | ResNet-18 transfer learning; 60/60 on a held-out test set, with out-of-distribution errors documented. | PyTorch, fastai, Gradio |
 
@@ -63,7 +63,7 @@
 <h2 align="center">⭐ Support Me</h2>
 
 <p align="center">
-  <a href="https://github.com/zimiDev/crowdmind"><img src="./assets/retro/badges/star.svg" height="32" alt="Star CrowdMind on GitHub"></a>
+  <a href="https://github.com/zimiDev/socimorrow"><img src="./assets/retro/badges/star.svg" height="32" alt="Star SociMorrow on GitHub"></a>
 </p>
 
 <p align="center">
