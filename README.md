@@ -1,6 +1,6 @@
 <img src="./assets/readme/banner.jpg" width="100%" alt="Azimjon Yusupov, software and AI engineer, Tashkent">
 
-Assalomu alaykum! I study AI Solutions & Applications at **PDP University** and build LLM-powered tools, browser-based computer vision and Python backends. **I'm looking for a junior Software or AI Engineer role.**
+Assalomu alaykum! I study AI Solutions & Applications at **PDP University** and build LLM-powered tools, browser-based computer vision and Python backends.
 
 [Portfolio](https://zimi.uz/) · [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com)
 
