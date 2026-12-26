@@ -1,73 +1,44 @@
-<p align="center">
-  <img src="./assets/retro/banner-desk.jpg" width="100%" alt="Illustration: a person in a white hoodie at a dark desk with four monitors full of code">
-</p>
+<img src="./assets/readme/banner.jpg" width="100%" alt="Azimjon Yusupov, software and AI engineer, Tashkent">
 
-<h1 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h1>
+Assalomu alaykum! I study AI Solutions & Applications at **PDP University** and build LLM-powered tools, browser-based computer vision and Python backends. **I'm looking for a junior Software or AI Engineer role.**
 
-🌟 I'm a Software &amp; AI Engineer from Tashkent, studying AI Solutions &amp; Applications at **PDP University**. I build LLM-powered tools, on-device computer vision and software with **Python, FastAPI and PostgreSQL**. I'm exploring junior Software and AI Engineer opportunities; see [my portfolio](https://zimi.uz/) and [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf).
+[Portfolio](https://zimi.uz/) · [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com)
 
-## 💫 About Me
+## Projects
 
-<img align="right" src="./assets/retro/library-desk.jpg" width="46%" alt="A person at an old computer, surrounded by stacks of books, under four large screens of maps and data">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/readme/yolo.jpg" width="100%" alt="YOLO detecting people and a bus in a street photo"></a>
+<h3><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></h3>
+<p>Object detection that runs in the browser. Fast mode loads about 13 MB; Full mode supports up to 1,500 labels.</p>
+<p><sub>YOLOv8n, YOLO-World, ONNX</sub><br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/zimiDev/socimorrow"><img src="./assets/readme/socimorrow.jpg" width="100%" alt="SociMorrow knowledge graph screen"></a>
+<h3><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></h3>
+<p>AI agents debate your document on simulated social networks. Built on MiroFish and OASIS.</p>
+<p><sub>Python, Flask, Vue, LLMs</sub><br><a href="https://github.com/zimiDev/socimorrow#-screenshots">Walkthrough</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/readme/bfs.jpg" width="100%" alt="BFS and DFS solving the same small maze"></a>
+<h3><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></h3>
+<p>Watch two graph searches solve the same maze, one step at a time.</p>
+<p><sub>JavaScript, no dependencies</sub><br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/readme/bird.jpg" width="100%" alt="Confusion matrix: 60 of 60 held-out test images correct"></a>
+<h3><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></h3>
+<p>ResNet-18 transfer learning, with its failures on unfamiliar images documented.</p>
+<p><sub>PyTorch, fastai, Gradio</sub><br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a></p>
+</td>
+</tr>
+</table>
 
-👁️ Made a [**YOLO Webcam**](https://zimidev.github.io/yolo-webcam/) detector with 80-class Fast and up-to-1,500-label Full modes.
+## Tools I use
 
-🤖 Maintain [**SociMorrow**](https://github.com/zimiDev/socimorrow), a multi-agent simulation project based on MiroFish and OASIS.
+<p><img src="./assets/retro/badges/python.svg" height="28" alt="Python"> <img src="./assets/retro/badges/fastapi.svg" height="28" alt="FastAPI"> <img src="./assets/retro/badges/postgresql.svg" height="28" alt="PostgreSQL"> <img src="./assets/retro/badges/pytorch.svg" height="28" alt="PyTorch"> <img src="./assets/retro/badges/onnx.svg" height="28" alt="ONNX"> <img src="./assets/retro/badges/opencv.svg" height="28" alt="OpenCV"> <img src="./assets/retro/badges/docker.svg" height="28" alt="Docker"> <img src="./assets/retro/badges/linux.svg" height="28" alt="Linux"></p>
 
-🌱 Currently learning **Go**.
-
-🧠 Solved 100+ problems on [LeetCode](https://leetcode.com/u/zimidev/).
-
-💬 Ask me about Python, FastAPI, SQL and Linux.
-
-🏅 [42.uz Express Algorithm certificate](./assets/cert_42uz.jpg)
-
-### 🌐 Reach Me On
-
-<p>
-  <a href="https://zimi.uz/"><img src="./assets/retro/badges/website.svg" height="32" alt="Website: zimi.uz"></a>
-  <a href="mailto:zimidevs@gmail.com"><img src="./assets/retro/badges/gmail.svg" height="32" alt="Email zimidevs@gmail.com"></a>
-  <a href="https://linkedin.com/in/zimidev"><img src="./assets/retro/badges/linkedin.svg" height="32" alt="LinkedIn: zimidev"></a>
-  <a href="https://t.me/zimidev"><img src="./assets/retro/badges/telegram.svg" height="32" alt="Telegram: @zimidev"></a>
-  <a href="https://leetcode.com/u/zimidev/"><img src="./assets/retro/badges/leetcode.svg" height="32" alt="LeetCode: zimidev"></a>
-</p>
-
-<br clear="both">
-
-<h2 align="center">🚀 Selected Projects</h2>
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**YOLO Webcam**](https://github.com/zimiDev/yolo-webcam) · [demo](https://zimidev.github.io/yolo-webcam/) | Browser-based detection; Fast loads ~13 MB, Full supports up to 1,500 labels. | YOLOv8n, YOLO-World, ONNX |
-| [**SociMorrow**](https://github.com/zimiDev/socimorrow) · [walkthrough](https://github.com/zimiDev/socimorrow#-screenshots) | Multi-agent simulations for exploring hypothetical reactions; based on MiroFish and OASIS. | Python, Flask, Vue, LLM |
-| [**BFS &amp; DFS Lab**](https://github.com/zimiDev/bfs_and_dfs_visualization) · [demo](https://zimidev.github.io/bfs_and_dfs_visualization/) | Plays graph search step by step on an editable grid. | JavaScript |
-| [**Bird vs Forest**](https://github.com/zimiDev/bird-vs-forest) · [demo guide](https://github.com/zimiDev/bird-vs-forest#-demo) | ResNet-18 transfer learning; 60/60 on a held-out test set, with out-of-distribution errors documented. | PyTorch, fastai, Gradio |
-
-<h2 align="center">💻 Tech Stack</h2>
-
-<p align="center">
-  <img src="./assets/retro/badges/python.svg" height="32" alt="Python">
-  <img src="./assets/retro/badges/fastapi.svg" height="32" alt="FastAPI">
-  <img src="./assets/retro/badges/duckdb.svg" height="32" alt="DuckDB">
-  <img src="./assets/retro/badges/postgresql.svg" height="32" alt="PostgreSQL">
-  <img src="./assets/retro/badges/gemini.svg" height="32" alt="Gemini">
-  <img src="./assets/retro/badges/pytorch.svg" height="32" alt="PyTorch">
-  <img src="./assets/retro/badges/onnx.svg" height="32" alt="ONNX">
-  <img src="./assets/retro/badges/opencv.svg" height="32" alt="OpenCV">
-  <img src="./assets/retro/badges/docker.svg" height="32" alt="Docker">
-  <img src="./assets/retro/badges/linux.svg" height="32" alt="Linux">
-  <img src="./assets/retro/badges/typescript.svg" height="32" alt="TypeScript">
-  <img src="./assets/retro/badges/react.svg" height="32" alt="React">
-</p>
-
-<h2 align="center">⭐ Support Me</h2>
-
-<p align="center">
-  <a href="https://github.com/zimiDev/socimorrow"><img src="./assets/retro/badges/star.svg" height="32" alt="Star SociMorrow on GitHub"></a>
-</p>
-
-<p align="center">
-  <img src="./assets/retro/footer-desk.jpg" width="100%" alt="Illustration: a person in a white hood typing on a glowing keyboard among old computers and wires">
-</p>
-
-<img src="./assets/retro/divider.svg" width="100%" alt="">
+Learning **Go** now. 100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/), and an [Express Algorithm certificate](./assets/cert_42uz.jpg) from 42.uz.
