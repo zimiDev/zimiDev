@@ -9,13 +9,17 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow.png" width="100%" alt="SociMorrow knowledge graph of people and organizations"></a><br><b><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></b><br>Exploratory multi-agent scenario simulation, built on MiroFish and OASIS. Not a validated forecast.<br><a href="https://zimidev.github.io/socimorrow/">Rule-based sandbox</a> · <a href="https://github.com/zimiDev/socimorrow#-screenshots">Walkthrough</a> · <a href="https://github.com/zimiDev/socimorrow/actions">CI</a></td>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" width="100%" alt="Two people detected in a street photo"></a><br><b><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></b><br>Local browser object detection: Fast (80 classes) or Full (up to 1,500 names). No video upload.<br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a></td>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" width="100%" alt="Two people detected in a street photo"></a><br><b><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></b><br>Local browser object detection: Fast (80 classes) or Full (up to 1,500 names). No video upload.<br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/profile-v4/bird.png" width="100%" alt="60 of 60 test images correct"></a><br><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b><br>ResNet-18 transfer learning; 60/60 on a small held-out test set, with limitations documented.<br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a></td>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/profile-v4/bfs.png" width="100%" alt="BFS and DFS solving the same maze side by side"></a><br><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br>Compare graph search algorithms with an editable grid and step-by-step playback.<br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/profile-v4/bird.png" width="100%" alt="60 of 60 test images correct"></a><br><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b><br>ResNet-18 transfer learning; 60/60 on a small held-out test set, with limitations documented.<br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a> · <a href="https://github.com/zimiDev/bird-vs-forest/actions">CI</a></td>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/profile-v4/bfs.png" width="100%" alt="BFS and DFS solving the same maze side by side"></a><br><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br>Compare graph search algorithms with an editable grid and step-by-step playback.<br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a> · <a href="https://github.com/zimiDev/bfs_and_dfs_visualization/actions">CI</a></td>
 </tr>
 </table>
+
+<h2 align="center">Engineering Experience</h2>
+
+I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The codebase is private; no customer data, credentials or proprietary source code are shared here.
 
 <h2 align="center">🚀 About Me</h2>
 
@@ -61,3 +65,4 @@ More in my [portfolio](https://zimi.uz/) and [CV](https://zimi.uz/cv/Azimjon_Yus
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center"><img src="./assets/profile-v4/streak.svg" width="66%" alt="Contributions in the last year, current streak and longest streak"></p>
+<p align="center"><sub>Automated snapshot · <a href="https://github.com/zimiDev?tab=overview">Live contribution calendar</a></sub></p>
