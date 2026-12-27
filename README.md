@@ -21,6 +21,11 @@
 
 I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The codebase is private; no customer data, credentials or proprietary source code are shared here.
 
+<h2 align="center">Open-source contributions</h2>
+
+- [prd-maker #105](https://github.com/jcmaker/prd-maker/pull/105) — merged Unicode hidden-character handling fix with regression coverage (AI-assisted).
+- See my [external pull requests](https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev) for ongoing review and contribution history.
+
 <h2 align="center">🚀 About Me</h2>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/about-dark.png"><img src="./assets/profile-v4/about-light.png" align="right" width="44%" alt="Dithered drawing of an old computer surrounded by stacks of books"></picture>
