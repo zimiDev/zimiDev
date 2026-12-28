@@ -1,64 +1,80 @@
-# Azimjon Yusupov
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/hero-dark.png"><img src="./assets/profile-v4/hero-light.png" width="100%" alt="Dithered drawing of a hooded developer typing, framed by a window labelled zimidev"></picture>
 
-**Software & AI engineer in Tashkent.** I build AI systems people can open and use, and the business software behind an education company. I study AI Solutions & Applications at PDP University.
+<h1 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h1>
+<h3 align="center">Software and AI Engineer</h3>
+<p align="center">I build LLM-powered tools, browser-based computer vision and Python backend systems.<br><a href="https://zimi.uz/">Portfolio</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a></p>
 
-[Portfolio](https://zimi.uz/) · [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf) · [LinkedIn](https://linkedin.com/in/zimidev) · [Telegram](https://t.me/zimidev) · [Email](mailto:zimidevs@gmail.com)
+<h2 align="center">🧩 Projects</h2>
 
-## Projects
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow-v1-results.jpg" width="100%" alt="SociMorrow v1 browser demo: simulated strategy comparison chart"></a><br><b><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></b><br>Open-source Decision Lab with a native simulation engine and repeatable synthetic-agent comparisons. No real-world forecasts.<br><a href="https://zimidev.github.io/socimorrow/">Rule-based browser demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">v1 release</a> · <a href="https://github.com/zimiDev/socimorrow/actions">CI</a></td>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" width="100%" alt="Two people detected in a street photo"></a><br><b><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></b><br>Local browser object detection: Fast (80 classes) or Full (up to 1,500 names). No video upload.<br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/profile-v4/bird.png" width="100%" alt="60 of 60 test images correct"></a><br><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b><br>ResNet-18 transfer learning; binary baseline 60/60, three-class research run 135/135 on within-source held-out images (not independent validation).<br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a> · <a href="https://github.com/zimiDev/bird-vs-forest/actions">CI</a></td>
+<td width="50%" valign="top"><a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/profile-v4/bfs.png" width="100%" alt="BFS and DFS solving the same maze side by side"></a><br><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br>Compare graph search algorithms with an editable grid and step-by-step playback.<br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a> · <a href="https://github.com/zimiDev/bfs_and_dfs_visualization/actions">CI</a></td>
+</tr>
+</table>
 
-### SociMorrow
+<h2 align="center">Engineering Experience</h2>
 
-A decision lab that compares strategies on a simulated crowd, over many repeated runs.
+I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here. [Public-safe engineering case study](./docs/education-management-case-study.md). I also maintain [Inference Gateway](https://github.com/zimiDev/inference-gateway), a lightweight inference infrastructure demonstration with bounded concurrency, deadlines, provider adapters and measured synthetic HTTP latency ([CI](https://github.com/zimiDev/inference-gateway/actions)). Real local model HTTP integration is verified; external hosted-provider compatibility remains unvalidated.
 
-<a href="https://zimidev.github.io/socimorrow/"><img src="./assets/projects/socimorrow.webp" width="100%" alt="SociMorrow browser demo, experiment setup screen"></a>
+<h2 align="center">Open-source contributions</h2>
 
-- Seeded simulation engine with four network types, opinion influence and interventions
-- Decision Tournament that ranks strategies with confidence intervals, rank stability and downside risk
-- Runs offline, or with OpenAI-compatible, Anthropic, Gemini and Ollama models under a cost budget
+Selected merged contributions (AI-assisted; linked PRs document verification and limitations):
 
-**[Open the demo](https://zimidev.github.io/socimorrow/)** · [Code](https://github.com/zimiDev/socimorrow) · [v1.0 release](https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0)
+- [AppSec Research Library #9](https://github.com/cyberazy/appsec-research-library/pull/9) — restored keyboard focus after pagination; maintainer confirmed screen-reader behavior before merging.
+- [prd-maker #105](https://github.com/jcmaker/prd-maker/pull/105) — extended hidden Unicode character detection with regression coverage.
+- [HTTP Release Gate #18](https://github.com/ppsudipta/HTTP-Release-Gate/pull/18) — added regression tests for complete and interrupted chunked HTTP responses.
+- [WinHarbor #40](https://github.com/AtsukiMC/WinHarbor/pull/40) — extended bilingual compatibility catalog; shipped in [v3.6.2](https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2).
+- [Tabularis CockroachDB Plugin #206](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/206) — aligned session capability documentation with implementation.
+- [iEvolve #202](https://github.com/mxsm/iEvolve/pull/202) — corrected documentation of desktop window capabilities.
+- See my [external pull requests](https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev) for ongoing reviews and contribution history.
 
-<sub>For exploring scenarios, not forecasting opinion. Began as a fork of MiroFish; v1 adds its own engine.</sub>
+<h2 align="center">🚀 About Me</h2>
 
-### YOLO Webcam
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/about-dark.png"><img src="./assets/profile-v4/about-light.png" align="right" width="44%" alt="Dithered drawing of an old computer surrounded by stacks of books"></picture>
 
-Object detection that runs entirely in the browser, with up to 1,500 classes. Video never leaves the device.
+I'm **Azimjon Yusupov** from Tashkent, studying AI Solutions & Applications at **PDP University**.
 
-<a href="https://zimidev.github.io/yolo-webcam/"><img src="./assets/projects/yolo-webcam.webp" width="100%" alt="YOLO Webcam app with detected people and model settings"></a>
+I like taking a model or an algorithm and turning it into something people can open and try.
 
-**[Open the demo](https://zimidev.github.io/yolo-webcam/)** · [Code](https://github.com/zimiDev/yolo-webcam) · [Benchmarks](https://github.com/zimiDev/yolo-webcam#-speed)
+I work mostly with **Python, FastAPI and PostgreSQL**, and I'm learning **Go** now.
 
-### BFS & DFS Lab
+100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/), plus an [Express Algorithm certificate](./assets/cert_42uz.jpg) from 42.uz.
 
-Two search algorithms solving the same maze side by side, with the live queue and stack.
+More in my [portfolio](https://zimi.uz/) and [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf).
 
-<a href="https://zimidev.github.io/bfs_and_dfs_visualization/"><img src="./assets/projects/bfs-dfs.webp" width="100%" alt="BFS and DFS finding different routes through the same maze"></a>
+<br clear="both">
 
-**[Open the demo](https://zimidev.github.io/bfs_and_dfs_visualization/)** · [Code](https://github.com/zimiDev/bfs_and_dfs_visualization)
+<h2 align="center">🤝 Connect</h2>
 
-### Inference Gateway
+<p align="center">
+<a href="https://zimi.uz/"><img src="./assets/profile-v4/icons/website.png" width="52" height="52" alt="Website"></a>&nbsp;
+<a href="https://linkedin.com/in/zimidev"><img src="./assets/profile-v4/icons/linkedin.png" width="52" height="52" alt="LinkedIn"></a>&nbsp;
+<a href="https://t.me/zimidev"><img src="./assets/profile-v4/icons/telegram.png" width="52" height="52" alt="Telegram"></a>&nbsp;
+<a href="mailto:zimidevs@gmail.com"><img src="./assets/profile-v4/icons/gmail.png" width="52" height="52" alt="Email"></a>&nbsp;
+<a href="https://leetcode.com/u/zimidev/"><img src="./assets/profile-v4/icons/leetcode.png" width="52" height="52" alt="LeetCode"></a>&nbsp;
+</p>
 
-Keeps a model server responsive under overload. It caps concurrency and queue length, puts a deadline on every request, and refuses extra work at once instead of stalling. Written with the Python standard library and tested with a real local language model.
+<h2 align="center">💻 Tech Stack</h2>
 
-[Code](https://github.com/zimiDev/inference-gateway) · [Benchmark](https://github.com/zimiDev/inference-gateway#reproducible-local-http-benchmark)
+<p align="center">
+<img src="./assets/profile-v4/icons/python.png" width="52" height="52" alt="Python">&nbsp;
+<img src="./assets/profile-v4/icons/fastapi.png" width="52" height="52" alt="FastAPI">&nbsp;
+<img src="./assets/profile-v4/icons/postgresql.png" width="52" height="52" alt="PostgreSQL">&nbsp;
+<img src="./assets/profile-v4/icons/docker.png" width="52" height="52" alt="Docker">&nbsp;
+<img src="./assets/profile-v4/icons/linux.png" width="52" height="52" alt="Linux">&nbsp;
+<img src="./assets/profile-v4/icons/opencv.png" width="52" height="52" alt="OpenCV">&nbsp;
+<img src="./assets/profile-v4/icons/pytorch.png" width="52" height="52" alt="PyTorch">&nbsp;
+<img src="./assets/profile-v4/icons/onnx.png" width="52" height="52" alt="ONNX">&nbsp;
+<img src="./assets/profile-v4/icons/git.png" width="52" height="52" alt="Git">&nbsp;
+<img src="./assets/profile-v4/icons/go.png" width="52" height="52" alt="Go">&nbsp;
+</p>
 
-## Experience
+<h2 align="center">📊 GitHub Stats</h2>
 
-**Education management platform (ERP/LMS)**
-
-I work on the system an education company uses to run its branches, from student registration to monthly accounts. My work covers billing, refunds and debts, permissions by role and branch, database migrations, and automated tests. Built with FastAPI, PostgreSQL and React. The code is private; there is a [case study](./docs/education-management-case-study.md).
-
-## Open source
-
-Merged into other maintainers' projects:
-
-- [prd-maker](https://github.com/jcmaker/prd-maker/pull/105): detection of more hidden Unicode characters
-- [AppSec Research Library](https://github.com/cyberazy/appsec-research-library/pull/9): keyboard focus after pagination
-- [HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate/pull/18): tests for chunked HTTP responses
-- [WinHarbor](https://github.com/AtsukiMC/WinHarbor/pull/40): compatibility catalog, shipped in v3.6.2
-
-<sub>AI-assisted, with verification documented in each pull request. <a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev">All pull requests</a></sub>
-
-## Tools
-
-Python, FastAPI, PostgreSQL, PyTorch, ONNX, OpenCV, Docker and Linux. Currently learning Go. 100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/).
+<p align="center"><img src="./assets/profile-v4/streak.svg" width="66%" alt="Contributions in the last year, current streak and longest streak"></p>
+<p align="center"><sub>Automated snapshot · <a href="https://github.com/zimiDev?tab=overview">Live contribution calendar</a></sub></p>
