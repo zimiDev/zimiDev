@@ -19,7 +19,7 @@
 
 <h2 align="center">Engineering Experience</h2>
 
-I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here. [Public-safe engineering case study](./docs/education-management-case-study.md).
+I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here. [Public-safe engineering case study](./docs/education-management-case-study.md). I also maintain [Inference Gateway](https://github.com/zimiDev/inference-gateway), a lightweight inference infrastructure demonstration with bounded concurrency, deadlines, provider adapters and latency metrics ([CI](https://github.com/zimiDev/inference-gateway/actions)). Live model-provider compatibility is not yet validated.
 
 <h2 align="center">Open-source contributions</h2>
 
