@@ -19,7 +19,7 @@
 
 <h2 align="center">Engineering Experience</h2>
 
-I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here.
+I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here. [Public-safe engineering case study](./docs/education-management-case-study.md).
 
 <h2 align="center">Open-source contributions</h2>
 
