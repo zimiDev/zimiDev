@@ -19,12 +19,19 @@
 
 <h2 align="center">Engineering Experience</h2>
 
-I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The codebase is private; no customer data, credentials or proprietary source code are shared here.
+I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here.
 
 <h2 align="center">Open-source contributions</h2>
 
-- [prd-maker #105](https://github.com/jcmaker/prd-maker/pull/105) — merged Unicode hidden-character handling fix with regression coverage (AI-assisted).
-- See my [external pull requests](https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev) for ongoing review and contribution history.
+Selected merged contributions (AI-assisted; linked PRs document verification and limitations):
+
+- [AppSec Research Library #9](https://github.com/cyberazy/appsec-research-library/pull/9) — restored keyboard focus after pagination; maintainer confirmed screen-reader behavior before merging.
+- [prd-maker #105](https://github.com/jcmaker/prd-maker/pull/105) — extended hidden Unicode character detection with regression coverage.
+- [HTTP Release Gate #18](https://github.com/ppsudipta/HTTP-Release-Gate/pull/18) — added regression tests for complete and interrupted chunked HTTP responses.
+- [WinHarbor #40](https://github.com/AtsukiMC/WinHarbor/pull/40) — extended bilingual compatibility catalog; shipped in [v3.6.2](https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2).
+- [Tabularis CockroachDB Plugin #206](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/206) — aligned session capability documentation with implementation.
+- [iEvolve #202](https://github.com/mxsm/iEvolve/pull/202) — corrected documentation of desktop window capabilities.
+- See my [external pull requests](https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev) for ongoing reviews and contribution history.
 
 <h2 align="center">🚀 About Me</h2>
 
