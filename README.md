@@ -35,7 +35,7 @@ Point a camera and see what it finds. YOLOv8 and YOLO-World run on your own devi
 
 **[Live demo](https://zimidev.github.io/yolo-webcam/)** · [Benchmarks](https://github.com/zimiDev/yolo-webcam#-speed) · [CI](https://github.com/zimiDev/yolo-webcam/actions)
 
-<br clear="both">
+<br clear="both"><br>
 
 <a href="https://github.com/zimiDev/inference-gateway"><img src="./assets/profile-v5/gateway.svg" align="left" width="46%" alt="Overload test: of 300 requests, 24 were served and 276 were refused with HTTP 429"></a>
 
@@ -45,7 +45,7 @@ Keeps a model server responsive under overload. It caps concurrency and queue le
 
 **[Benchmark](https://github.com/zimiDev/inference-gateway#reproducible-local-http-benchmark)** · [CI](https://github.com/zimiDev/inference-gateway/actions)
 
-<br clear="both">
+<br clear="both"><br>
 
 <a href="https://zimidev.github.io/bfs_and_dfs_visualization/"><img src="./assets/profile-v4/bfs.png" align="left" width="46%" alt="BFS and DFS solving the same maze side by side"></a>
 
@@ -55,7 +55,7 @@ Draw a maze and watch both algorithms solve it side by side, step by step, with 
 
 **[Live demo](https://zimidev.github.io/bfs_and_dfs_visualization/)** · [CI](https://github.com/zimiDev/bfs_and_dfs_visualization/actions)
 
-<br clear="both">
+<br clear="both"><br>
 
 <a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/profile-v5/bird.svg" align="left" width="46%" alt="60 of 60 held-out test images classified correctly"></a>
 
