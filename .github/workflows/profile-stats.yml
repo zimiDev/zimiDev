@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/update_stats.py, tests/test_update_stats.py, .github/workflows/profile-stats.yml]
+    paths: [README.md, scripts/update_stats.py, tests/test_update_stats.py, tests/check_profile_layout.py, .github/workflows/profile-stats.yml]
 concurrency:
   group: profile-stats
   cancel-in-progress: false
@@ -20,6 +20,7 @@ jobs:
       - run: python3 scripts/update_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: python3 tests/check_profile_layout.py
       - run: |
           git add assets/profile-v4/streak.svg assets/profile-v5/stats/
           git diff --cached --quiet && exit 0
