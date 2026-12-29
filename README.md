@@ -15,6 +15,13 @@
 
 <h2>GitHub statistics</h2>
 
+<p align="center">
+  <img src="./assets/profile-v5/stats/dashboard.svg" alt="ZimiDev engineering dashboard: contributions, commits, repositories, merged pull requests, stars, followers, streaks, contribution calendar, monthly activity and language distribution" width="100%">
+</p>
+
+<details>
+<summary><b>View detailed statistics</b> — all metrics, languages and top repositories</summary>
+
 <p align="center"><img src="./assets/profile-v5/stats/overview.svg" alt="Public GitHub overview: repository, star, fork, follower, gist, pull request, issue and review counts" width="560"></p>
 
 <p align="center"><img src="./assets/profile-v5/stats/activity.svg" alt="Last 12 months: contributions, active days, streaks, commits, pull requests, issues and reviews" width="560"></p>
@@ -27,8 +34,10 @@
 
 <p align="center"><img src="./assets/profile-v5/stats/top-repositories.svg" alt="Top public repositories by stars with fork counts" width="560"></p>
 
-<p align="center"><sub>Automatically refreshed every six hours from GitHub APIs. Public repository and search totals; contribution activity covers the trailing 12 months. Language bytes are not a proficiency score.</sub></p>
-<p align="center"><a href="https://github.com/zimiDev?tab=overview">Contribution calendar</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev">Pull requests</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode profile</a></p>
+</details>
+
+<p align="center"><sub>GitHub API · refreshed every six hours · public data · activity covers the trailing 12 months.</sub></p>
+<p align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev">Pull requests</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode</a></p>
 
 <h2>Selected work</h2>
 
