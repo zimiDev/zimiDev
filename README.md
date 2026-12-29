@@ -60,7 +60,7 @@
 
 <ul>
 <li><b><a href="https://github.com/zimiDev/uzex-ai">UZEX AI</a></b> — Natural-language analytics with validated read-only SQL and query evidence. <a href="https://github.com/zimiDev/uzex-ai#demo-without-an-api-key">Demo guide</a>.</li>
-<li><b><a href="https://github.com/zimiDev/inference-gateway">Inference Gateway</a></b> — Bounded concurrency, deadlines and reproducible local HTTP benchmarks; real local model HTTP integration verified; external hosted-provider compatibility remains unvalidated. <a href="https://github.com/zimiDev/inference-gateway/actions">CI</a>.</li>
+<li><b><a href="https://github.com/zimiDev/inference-gateway">Inference Gateway</a></b> — Bounded concurrency, deadlines and reproducible local HTTP benchmarks. <a href="https://github.com/zimiDev/inference-gateway/blob/main/docs/load-matrix-2026-12-29.json">Recorded synthetic load matrix</a>: 900/900 normal requests completed across two runs; in a 1,000-request burst, 339 completed and 661 returned expected 429 overload responses. Real local model HTTP integration verified; production load and hosted-provider compatibility remain unvalidated. <a href="https://github.com/zimiDev/inference-gateway/actions">CI</a>.</li>
 <li><b><a href="https://github.com/zimiDev/zimi-studio">ZIMI Studio</a></b> — Local multi-track video editor with FFmpeg rendering and optional Claude Code agents; development project.</li>
 <li><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b> — Interactive graph search and algorithm visualization. <a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a>.</li>
 <li><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b> — ResNet-18 transfer learning: binary baseline 60/60; three-class research run 135/135 on within-source held-out images, not independent validation. <a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a>.</li>
@@ -69,7 +69,7 @@
 <h2>Engineering in practice</h2>
 <p><b>Kingdom LMS &amp; ERP</b> · Education-management software</p>
 <p>I work on business software with FastAPI, PostgreSQL, React and Docker, including role-based access, database migrations, tests, financial workflows and maintainable release processes. The production codebase is private; customer data, credentials and proprietary code are not shared.</p>
-<p><a href="./docs/education-management-case-study.md">Read the public-safe engineering case study</a>.</p>
+<p><a href="./docs/education-management-case-study.md">Read the public-safe engineering case study</a> (public mock prototype, not production metrics).</p>
 <p><b>Upward</b> · AI-powered job recommendations — contributed to backend development, job listing integration, PostgreSQL storage and Gemini API matching.</p>
 
 <h2>Technical expertise</h2>
@@ -83,10 +83,12 @@
 <ul>
 <li><a href="https://github.com/cyberazy/appsec-research-library/pull/9">AppSec Research Library #9</a> — keyboard focus after pagination; maintainer verified screen-reader behavior.</li>
 <li><a href="https://github.com/jcmaker/prd-maker/pull/105">prd-maker #105</a> — hidden Unicode detection with regression coverage.</li>
-<li><a href="https://github.com/ppsudipta/HTTP-Release-Gate/pull/18">HTTP Release Gate #18</a> — regression tests for complete and interrupted chunked HTTP responses.</li>
+<li><a href="https://github.com/ppsudipta/HTTP-Release-Gate/pull/18">HTTP Release Gate #18</a> — regression tests for complete and interrupted chunked HTTP responses; <a href="https://github.com/ppsudipta/HTTP-Release-Gate/pull/18#issuecomment-8158546402">maintainer feedback</a>.</li>
 <li><a href="https://github.com/AtsukiMC/WinHarbor/pull/40">WinHarbor #40</a> — bilingual compatibility catalog; shipped in <a href="https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2">v3.6.2</a>.</li>
 <li><a href="https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/206">Tabularis CockroachDB Plugin #206</a> — session capability documentation aligned with implementation.</li>
 <li><a href="https://github.com/mxsm/iEvolve/pull/202">iEvolve #202</a> — corrected desktop window capability documentation.</li>
+<li><a href="https://github.com/Junghwan0516/agent-commonroom/pull/2">agent-commonroom #2</a> — added a review example for missing CI completion events.</li>
+<li><a href="https://github.com/waltermoinac-cmyk/raziel_relay_llm/pull/41">Raziel Relay LLM #41</a> — aligned security and contributor documentation with current API access controls; <a href="https://github.com/waltermoinac-cmyk/raziel_relay_llm/actions/runs/52397600441">post-merge CI passed</a>.</li>
 </ul>
 <p><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev">Explore my external pull requests</a>.</p>
 
