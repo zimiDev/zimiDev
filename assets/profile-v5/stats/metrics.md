@@ -14,19 +14,19 @@ Updated 29 Dec 2026 UTC · automatically refreshed every six hours.
 - **Following:** 1
 - **Public gists:** 0
 - **Public prs:** 61
-- **Merged prs:** 50
-- **Open prs:** 10
+- **Merged prs:** 52
+- **Open prs:** 8
 - **Public issues:** 4
 - **Closed issues:** 1
 - **Prs reviewed:** 0
 
 ## Contribution activity (trailing 12 months)
 
-- **Contributions:** 1,101
+- **Contributions:** 1,103
 - **Active days:** 59
 - **Current streak:** 9 days
 - **Longest streak:** 9 days
-- **Commits:** 770
+- **Commits:** 772
 - **Prs:** 61
 - **Issues:** 4
 - **Pr reviews:** 0
@@ -48,19 +48,19 @@ The first and last months may be partial.
 - 2026-09: **35**
 - 2026-10: **10**
 - 2026-11: **29**
-- 2026-12: **788**
+- 2026-12: **790**
 
 ## Languages
 
 GitHub Linguist bytes in public, owned, non-fork repositories (not a proficiency score).
 
-- Python: **50.9%** (3,050,249 bytes)
-- TypeScript: **17.6%** (1,053,138 bytes)
-- JavaScript: **11.0%** (658,196 bytes)
+- Python: **50.9%** (3,064,640 bytes)
+- TypeScript: **17.5%** (1,053,138 bytes)
+- JavaScript: **11.1%** (666,892 bytes)
 - Vue: **10.4%** (623,953 bytes)
-- HTML: **8.1%** (485,931 bytes)
+- HTML: **8.1%** (486,174 bytes)
 - CSS: **1.9%** (112,688 bytes)
-- Shell: **0.1%** (5,323 bytes)
+- Shell: **0.1%** (8,685 bytes)
 - Jupyter Notebook: **0.1%** (4,369 bytes)
 - Dockerfile: **0.1%** (3,896 bytes)
 - Makefile: **0.0%** (749 bytes)
