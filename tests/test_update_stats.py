@@ -18,7 +18,10 @@ class Tests(unittest.TestCase):
         days=[(d+D.timedelta(days=i), i%6) for i in range(365)]
         data=({"public repos":30,"stars received":8},sum(n for _,n in days),days,{"commits":30,"PRs":3,"issues":2,"PR reviews":1,"repositories created":4},Counter({"Python":125,"C++":40}),[("repo<&",2,1)])
         cards=s.render(data)
-        self.assertEqual(len(cards),6)
+        self.assertEqual(len(cards),7)
+        self.assertIn("Engineering activity",cards["dashboard.svg"])
+        self.assertIn("Contribution calendar",cards["dashboard.svg"])
+        self.assertIn("Language distribution",cards["dashboard.svg"])
         for name,svg in cards.items():
             self.assertNotIn("NaN",svg)
             ET.fromstring(svg)

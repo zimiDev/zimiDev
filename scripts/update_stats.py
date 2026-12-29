@@ -201,10 +201,83 @@ def streak_svg(total,days):
     return stats_grid("Contribution streak", "Trailing 12 months · days", [("contributions",total),("current streak",len(live)),("longest streak",len(best))])
 
 
+def dashboard(counts, total, days, contrib, langs, top, date):
+    """A compact single canvas; detailed metrics remain available in the README."""
+    w, h = 720, 620
+    live, best = streaks(days)
+    defs = '<defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211518"/><stop offset="1" stop-color="#110e10"/></linearGradient><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#78252e"/><stop offset="1" stop-color="#f25a62"/></linearGradient></defs>'
+    body = defs + rect(1,1,w-2,h-2,"url(#surface)",LINE,13)
+    body += rect(20,24,4,32,RED,rx=2)
+    body += tx(34,39,"Engineering activity",23,INK,750)
+    body += tx(34,57,"Trailing 12 months · public GitHub data",13,MUTED)
+    body += tx(700,38,date+" UTC",12,MUTED,500,"end")
+    kpis = [("Contributions",total),("Commits",contrib["commits"]),("Public repos",counts.get("public repos",0)),("Merged PRs",counts.get("merged PRs",0))]
+    for i,(label,n) in enumerate(kpis):
+        x=20+i*172
+        body+=rect(x,73,164,76,"#2a1b20",LINE,8)+rect(x+12,84,19,3,RED,rx=1.5)
+        body+=tx(x+12,116,fmt(n),28,INK,750)+tx(x+12,136,label,14,MUTED)
+    quick = [("Stars",counts.get("stars received",0)),("Followers",counts.get("followers",0)),("Current streak",len(live)),("Best streak",len(best))]
+    body+=rect(20,159,680,59,"#1d1518",LINE,8)
+    for i,(label,n) in enumerate(quick):
+        x=20+i*170
+        if i: body+=rect(x,171,1,35,LINE,rx=0)
+        body+=tx(x+12,185,fmt(n)+("d" if i>=2 else ""),20,SOFT,700)+tx(x+12,204,label,13,MUTED)
+    # Contribution calendar, cells sized from the actual calendar span.
+    body+=rect(20,230,680,151,PANEL,LINE,8)
+    body+=tx(34,253,"Contribution calendar",17,INK,700)
+    body+=tx(686,253,f"{sum(n>0 for _,n in days)} active days",13,MUTED,500,"end")
+    start=days[0][0]-D.timedelta(days=(days[0][0].weekday()+1)%7)
+    span=(days[-1][0]-start).days//7+1
+    step=min(12,652/span)
+    palette=["#38262c","#64262f","#9b303d","#d44750","#ff8b88"]
+    maximum=max(n for _,n in days)
+    # Avoid colliding labels for the first partial week/month.
+    month=days[0][0].month if days[0][0].day>20 else None
+    for d,n in days:
+        col,row=divmod((d-start).days,7); x=34+col*step; y=280+row*step
+        if d.month!=month and (row==0 or month is None):
+            body+=tx(x,273,d.strftime("%b"),11,MUTED); month=d.month
+        level=0 if n==0 else min(4,1+int(3*n/max(1,maximum)))
+        body+=rect(x,y,step-2,step-2,palette[level],rx=2)
+    # Two aligned visualizations within one dashboard.
+    body+=rect(20,392,340,204,PANEL,LINE,8)+rect(372,392,328,204,PANEL,LINE,8)
+    body+=tx(34,417,"Monthly contributions",17,INK,700)+tx(386,417,"Language distribution",17,INK,700)
+    monthly_counts=Counter()
+    for d,n in days: monthly_counts[d.strftime("%Y-%m")]+=n
+    items=sorted(monthly_counts.items()); peak=max(monthly_counts.values(),default=1) or 1
+    step=310/len(items); baseline=565
+    for y in (445,485,525,565):
+        body+=rect(34,y,310,0.6,LINE,rx=0)
+    for i,(m,n) in enumerate(items):
+        x=35+i*step; bh=107*n/peak
+        body+=rect(x,baseline-bh,max(3,step-5),max(0.8,bh),"url(#bar)" if n else LINE,rx=2)
+        if i%2==0 or i==len(items)-1: body+=tx(x+(step-5)/2,582,m[-2:],10,MUTED,500,"middle")
+    body+=tx(344,440,"Peak "+fmt(max(monthly_counts.values(),default=0)),12,MUTED,500,"end")
+    lang_total=sum(langs.values())
+    top_langs=langs.most_common(5)
+    if len(langs)>5: top_langs.append(("Other",lang_total-sum(n for _,n in top_langs)))
+    colors=["#fa8586","#e94d57","#a63849","#a97077","#d18f77","#77505a"]
+    if lang_total:
+        x=386
+        for i,(label,n) in enumerate(top_langs):
+            sw=300*n/lang_total
+            body+=rect(x,433,sw,10,colors[i],rx=0); x+=sw
+        for i,(label,n) in enumerate(top_langs):
+            y=464+23*i
+            body+=rect(386,y-10,9,9,colors[i],rx=2)
+            body+=tx(402,y,label[:24],14,INK,500)+tx(686,y,f"{n/lang_total:.1%}",14,MUTED,600,"end")
+    else:
+        body+=tx(386,464,"No language bytes reported",14,MUTED)
+    body+=tx(20,612,"GitHub API · updated every 6 hours",11,MUTED)
+    body+=tx(700,612,"Repository language bytes",11,MUTED,500,"end")
+    return svg("ZimiDev engineering activity dashboard",w,h,body)
+
+
 def render(data):
     counts,total,days,contrib,langs,top=data
     date=D.datetime.now(D.timezone.utc).strftime("%d %b %Y")
     return {
+        "dashboard.svg":dashboard(counts,total,days,contrib,langs,top,date),
         "overview.svg":stats_grid("GitHub overview",f"Public GitHub data · {date} UTC",list(counts.items())),
         "activity.svg":activity(total,days,contrib),
         "contributions.svg":heatmap(days),
