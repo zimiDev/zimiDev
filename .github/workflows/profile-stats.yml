@@ -20,6 +20,11 @@ jobs:
       - run: python3 scripts/update_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser test driver
+        run: python3 -m pip install playwright==1.62.0
       - run: python3 tests/check_profile_layout.py
       - run: |
           git add assets/profile-v4/streak.svg assets/profile-v5/stats/
