@@ -1,80 +1,71 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/hero-dark.png"><img src="./assets/profile-v4/hero-light.png" width="100%" alt="Dithered drawing of a hooded developer typing, framed by a window labelled zimidev"></picture>
-
-<h1 align="center">Assalomu alaykum 👋 I'm Azimjon Yusupov</h1>
-<h3 align="center">Software and AI Engineer</h3>
-<p align="center">I build LLM-powered tools, browser-based computer vision and Python backend systems.<br><a href="https://zimi.uz/">Portfolio</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a></p>
-
-<h2 align="center">🧩 Projects</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow-v1-results.jpg" width="100%" alt="SociMorrow v1 browser demo: simulated strategy comparison chart"></a><br><b><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></b><br>Open-source Decision Lab with a native simulation engine and repeatable synthetic-agent comparisons. No real-world forecasts.<br><a href="https://zimidev.github.io/socimorrow/">Rule-based browser demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">v1 release</a> · <a href="https://github.com/zimiDev/socimorrow/actions">CI</a></td>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" width="100%" alt="Two people detected in a street photo"></a><br><b><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></b><br>Local browser object detection: Fast (80 classes) or Full (up to 1,500 names). No video upload.<br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/bird-vs-forest"><img src="./assets/profile-v4/bird.png" width="100%" alt="60 of 60 test images correct"></a><br><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b><br>ResNet-18 transfer learning; binary baseline 60/60, three-class research run 135/135 on within-source held-out images (not independent validation).<br><a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a> · <a href="https://github.com/zimiDev/bird-vs-forest/actions">CI</a></td>
-<td width="50%" valign="top"><a href="https://github.com/zimiDev/bfs_and_dfs_visualization"><img src="./assets/profile-v4/bfs.png" width="100%" alt="BFS and DFS solving the same maze side by side"></a><br><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b><br>Compare graph search algorithms with an editable grid and step-by-step playback.<br><a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a> · <a href="https://github.com/zimiDev/bfs_and_dfs_visualization/actions">CI</a></td>
-</tr>
-</table>
-
-<h2 align="center">Engineering Experience</h2>
-
-I work on business software for an education-management system (ERP/LMS), using FastAPI, PostgreSQL and React. My engineering focus includes role-based access, database migrations, automated tests, financial workflows and containerized development environments. The production codebase is private. I focus on maintainability, access control, financial workflow correctness and reproducible development; customer data, credentials and proprietary source code are not shared here. [Public-safe engineering case study](./docs/education-management-case-study.md). I also maintain [Inference Gateway](https://github.com/zimiDev/inference-gateway), a lightweight inference infrastructure demonstration with bounded concurrency, deadlines, provider adapters and measured synthetic HTTP latency ([CI](https://github.com/zimiDev/inference-gateway/actions)). Real local model HTTP integration is verified; external hosted-provider compatibility remains unvalidated.
-
-<h2 align="center">Open-source contributions</h2>
-
-Selected merged contributions (AI-assisted; linked PRs document verification and limitations):
-
-- [AppSec Research Library #9](https://github.com/cyberazy/appsec-research-library/pull/9) — restored keyboard focus after pagination; maintainer confirmed screen-reader behavior before merging.
-- [prd-maker #105](https://github.com/jcmaker/prd-maker/pull/105) — extended hidden Unicode character detection with regression coverage.
-- [HTTP Release Gate #18](https://github.com/ppsudipta/HTTP-Release-Gate/pull/18) — added regression tests for complete and interrupted chunked HTTP responses.
-- [WinHarbor #40](https://github.com/AtsukiMC/WinHarbor/pull/40) — extended bilingual compatibility catalog; shipped in [v3.6.2](https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2).
-- [Tabularis CockroachDB Plugin #206](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/206) — aligned session capability documentation with implementation.
-- [iEvolve #202](https://github.com/mxsm/iEvolve/pull/202) — corrected documentation of desktop window capabilities.
-- See my [external pull requests](https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev) for ongoing reviews and contribution history.
-
-<h2 align="center">🚀 About Me</h2>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/about-dark.png"><img src="./assets/profile-v4/about-light.png" align="right" width="44%" alt="Dithered drawing of an old computer surrounded by stacks of books"></picture>
-
-I'm **Azimjon Yusupov** from Tashkent, studying AI Solutions & Applications at **PDP University**.
-
-I like taking a model or an algorithm and turning it into something people can open and try.
-
-I work mostly with **Python, FastAPI and PostgreSQL**, and I'm learning **Go** now.
-
-100+ problems solved on [LeetCode](https://leetcode.com/u/zimidev/), plus an [Express Algorithm certificate](./assets/cert_42uz.jpg) from 42.uz.
-
-More in my [portfolio](https://zimi.uz/) and [CV](https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf).
-
-<br clear="both">
-
-<h2 align="center">🤝 Connect</h2>
-
 <p align="center">
-<a href="https://zimi.uz/"><img src="./assets/profile-v4/icons/website.png" width="52" height="52" alt="Website"></a>&nbsp;
-<a href="https://linkedin.com/in/zimidev"><img src="./assets/profile-v4/icons/linkedin.png" width="52" height="52" alt="LinkedIn"></a>&nbsp;
-<a href="https://t.me/zimidev"><img src="./assets/profile-v4/icons/telegram.png" width="52" height="52" alt="Telegram"></a>&nbsp;
-<a href="mailto:zimidevs@gmail.com"><img src="./assets/profile-v4/icons/gmail.png" width="52" height="52" alt="Email"></a>&nbsp;
-<a href="https://leetcode.com/u/zimidev/"><img src="./assets/profile-v4/icons/leetcode.png" width="52" height="52" alt="LeetCode"></a>&nbsp;
+  <a href="https://zimi.uz/"><img src="./assets/profile-v5/crimson-hero.jpg" alt="ZimiDev — crimson marble portrait of Azimjon Yusupov holding a laptop" width="100%"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h1 align="center">ZimiDev · Azimjon Yusupov</h1>
+<h3 align="center">Software &amp; AI Engineer</h3>
+<p align="center">Building reliable software, intelligent systems and practical AI.</p>
 
 <p align="center">
-<img src="./assets/profile-v4/icons/python.png" width="52" height="52" alt="Python">&nbsp;
-<img src="./assets/profile-v4/icons/fastapi.png" width="52" height="52" alt="FastAPI">&nbsp;
-<img src="./assets/profile-v4/icons/postgresql.png" width="52" height="52" alt="PostgreSQL">&nbsp;
-<img src="./assets/profile-v4/icons/docker.png" width="52" height="52" alt="Docker">&nbsp;
-<img src="./assets/profile-v4/icons/linux.png" width="52" height="52" alt="Linux">&nbsp;
-<img src="./assets/profile-v4/icons/opencv.png" width="52" height="52" alt="OpenCV">&nbsp;
-<img src="./assets/profile-v4/icons/pytorch.png" width="52" height="52" alt="PyTorch">&nbsp;
-<img src="./assets/profile-v4/icons/onnx.png" width="52" height="52" alt="ONNX">&nbsp;
-<img src="./assets/profile-v4/icons/git.png" width="52" height="52" alt="Git">&nbsp;
-<img src="./assets/profile-v4/icons/go.png" width="52" height="52" alt="Go">&nbsp;
+  <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/PORTFOLIO-zimi.uz-b8252c?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LINKEDIN-ZimiDev-b8252c?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/zimidev/"><img src="https://img.shields.io/badge/LEETCODE-ZimiDev-b8252c?style=for-the-badge" alt="LeetCode"></a>
+  <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-b8252c?style=for-the-badge" alt="CV"></a>
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2>Selected work</h2>
 
-<p align="center"><img src="./assets/profile-v4/streak.svg" width="66%" alt="Contributions in the last year, current streak and longest streak"></p>
-<p align="center"><sub>Automated snapshot · <a href="https://github.com/zimiDev?tab=overview">Live contribution calendar</a></sub></p>
+<h3><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></h3>
+<p align="center"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" alt="YOLO Webcam browser object detection" width="520"></a></p>
+<p>Local browser object detection. Fast: 80 classes; Full: up to 1,500 labels. No video upload.</p>
+<p><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></p>
+
+<h3><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></h3>
+<p align="center"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow-v1-results.jpg" alt="SociMorrow simulated strategy comparison" width="640"></a></p>
+<p>Open-source Decision Lab for repeatable synthetic-agent strategy comparisons. Not a real-world forecast.</p>
+<p><a href="https://zimidev.github.io/socimorrow/">Rule-based demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">v1 release</a> · <a href="https://github.com/zimiDev/socimorrow/actions">CI</a></p>
+
+<ul>
+<li><b><a href="https://github.com/zimiDev/uzex-ai">UZEX AI</a></b> — Natural-language analytics with validated read-only SQL and query evidence. <a href="https://github.com/zimiDev/uzex-ai#demo-without-an-api-key">Demo guide</a>.</li>
+<li><b><a href="https://github.com/zimiDev/inference-gateway">Inference Gateway</a></b> — Bounded concurrency, deadlines and reproducible local HTTP benchmarks; real local model HTTP integration verified; external hosted-provider compatibility remains unvalidated. <a href="https://github.com/zimiDev/inference-gateway/actions">CI</a>.</li>
+<li><b><a href="https://github.com/zimiDev/zimi-studio">ZIMI Studio</a></b> — Local multi-track video editor with FFmpeg rendering and optional Claude Code agents; development project.</li>
+<li><b><a href="https://github.com/zimiDev/bfs_and_dfs_visualization">BFS &amp; DFS Lab</a></b> — Interactive graph search and algorithm visualization. <a href="https://zimidev.github.io/bfs_and_dfs_visualization/">Live demo</a>.</li>
+<li><b><a href="https://github.com/zimiDev/bird-vs-forest">Bird vs Forest</a></b> — ResNet-18 transfer learning: binary baseline 60/60; three-class research run 135/135 on within-source held-out images, not independent validation. <a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a>.</li>
+</ul>
+
+<h2>Engineering in practice</h2>
+<p><b>Kingdom LMS &amp; ERP</b> · Education-management software</p>
+<p>I work on business software with FastAPI, PostgreSQL, React and Docker, including role-based access, database migrations, tests, financial workflows and maintainable release processes. The production codebase is private; customer data, credentials and proprietary code are not shared.</p>
+<p><a href="./docs/education-management-case-study.md">Read the public-safe engineering case study</a>.</p>
+<p><b>Upward</b> · AI-powered job recommendations — contributed to backend development, job listing integration, PostgreSQL storage and Gemini API matching.</p>
+
+<h2>Technical expertise</h2>
+<p><b>Backend &amp; databases</b> — Python · FastAPI · REST APIs · SQLAlchemy · PostgreSQL · DuckDB · learning Go</p>
+<p><b>Applied AI &amp; ML</b> — LLMs · Gemini API · YOLO · OpenCV · PyTorch · ONNX Runtime</p>
+<p><b>Frontend &amp; delivery</b> — React · TypeScript · JavaScript · Docker · Linux · GitHub Actions</p>
+<p><b>Engineering quality</b> — Git · Automated tests · pytest · Playwright · Data structures &amp; algorithms</p>
+
+<h2>Open-source contributions</h2>
+<p>Selected merged contributions (AI-assisted; linked PRs document verification and limitations):</p>
+<ul>
+<li><a href="https://github.com/cyberazy/appsec-research-library/pull/9">AppSec Research Library #9</a> — keyboard focus after pagination; maintainer verified screen-reader behavior.</li>
+<li><a href="https://github.com/jcmaker/prd-maker/pull/105">prd-maker #105</a> — hidden Unicode detection with regression coverage.</li>
+<li><a href="https://github.com/ppsudipta/HTTP-Release-Gate/pull/18">HTTP Release Gate #18</a> — regression tests for complete and interrupted chunked HTTP responses.</li>
+<li><a href="https://github.com/AtsukiMC/WinHarbor/pull/40">WinHarbor #40</a> — bilingual compatibility catalog; shipped in <a href="https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2">v3.6.2</a>.</li>
+<li><a href="https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/206">Tabularis CockroachDB Plugin #206</a> — session capability documentation aligned with implementation.</li>
+<li><a href="https://github.com/mxsm/iEvolve/pull/202">iEvolve #202</a> — corrected desktop window capability documentation.</li>
+</ul>
+<p><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev">Explore my external pull requests</a>.</p>
+
+<h2>Education &amp; milestones</h2>
+<p><b>2023–2025 · Academic lyceum</b><br>Exact sciences, mathematics, English and computer operator training.</p>
+<p><b>2024 · Software foundations</b><br>Python and front-end development.</p>
+<p><b>2025 · PDP Academy &amp; PDP University</b><br>C++ and algorithms; earned a grant for AI Solutions &amp; Applications at PDP University. Personal projects, hackathon projects and a university club platform.</p>
+<p><b>2026 · Applied engineering</b><br>DSA, LeetCode, <a href="./assets/cert_42uz.jpg">42.uz Express Algorithm</a>, Google Cloud Introduction to Responsible AI, open-source contributions, LMS, ERP, websites and HRM systems.</p>
+
+<h2>Developer activity</h2>
+<p align="center"><img src="./assets/profile-v4/streak.svg" width="100%" alt="Automated snapshot of contributions in the last year, current streak and longest streak"></p>
+<p align="center"><sub>Automated snapshot · <a href="https://github.com/zimiDev?tab=overview">GitHub contribution calendar</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode profile</a></sub></p>
+
+<h2>Connect</h2>
+<p align="center"><a href="https://zimi.uz/">Portfolio</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://t.me/zimidev">Telegram</a> · <a href="https://t.me/zimiDev_blog">Engineering blog</a> · <a href="mailto:zimidevs@gmail.com">Email</a></p>
