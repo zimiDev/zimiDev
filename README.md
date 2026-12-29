@@ -13,6 +13,23 @@
   <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-b8252c?style=for-the-badge" alt="CV"></a>
 </p>
 
+<h2>GitHub statistics</h2>
+
+<p align="center"><img src="./assets/profile-v5/stats/overview.svg" alt="Public GitHub overview: repository, star, fork, follower, gist, pull request, issue and review counts" width="560"></p>
+
+<p align="center"><img src="./assets/profile-v5/stats/activity.svg" alt="Last 12 months: contributions, active days, streaks, commits, pull requests, issues and reviews" width="560"></p>
+
+<p align="center"><img src="./assets/profile-v5/stats/contributions.svg" alt="GitHub contribution heatmap, trailing 12 months" width="560"></p>
+
+<p align="center"><img src="./assets/profile-v5/stats/monthly.svg" alt="Monthly contribution activity chart" width="560"></p>
+
+<p align="center"><img src="./assets/profile-v5/stats/languages.svg" alt="Top programming languages by GitHub Linguist bytes in public, owned, non-fork repositories" width="560"></p>
+
+<p align="center"><img src="./assets/profile-v5/stats/top-repositories.svg" alt="Top public repositories by stars with fork counts" width="560"></p>
+
+<p align="center"><sub>Automatically refreshed every six hours from GitHub APIs. Public repository and search totals; contribution activity covers the trailing 12 months. Language bytes are not a proficiency score.</sub></p>
+<p align="center"><a href="https://github.com/zimiDev?tab=overview">Contribution calendar</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev">Pull requests</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode profile</a></p>
+
 <h2>Selected work</h2>
 
 <h3><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></h3>
@@ -62,10 +79,6 @@
 <p><b>2024 · Software foundations</b><br>Python and front-end development.</p>
 <p><b>2025 · PDP Academy &amp; PDP University</b><br>C++ and algorithms; earned a grant for AI Solutions &amp; Applications at PDP University. Personal projects, hackathon projects and a university club platform.</p>
 <p><b>2026 · Applied engineering</b><br>DSA, LeetCode, <a href="./assets/cert_42uz.jpg">42.uz Express Algorithm</a>, Google Cloud Introduction to Responsible AI, open-source contributions, LMS, ERP, websites and HRM systems.</p>
-
-<h2>Developer activity</h2>
-<p align="center"><img src="./assets/profile-v4/streak.svg" width="100%" alt="Automated snapshot of contributions in the last year, current streak and longest streak"></p>
-<p align="center"><sub>Automated snapshot · <a href="https://github.com/zimiDev?tab=overview">GitHub contribution calendar</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode profile</a></sub></p>
 
 <h2>Connect</h2>
 <p align="center"><a href="https://zimi.uz/">Portfolio</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://t.me/zimidev">Telegram</a> · <a href="https://t.me/zimiDev_blog">Engineering blog</a> · <a href="mailto:zimidevs@gmail.com">Email</a></p>
