@@ -3,24 +3,31 @@
 </p>
 
 <h1 align="center">ZimiDev · Azimjon Yusupov</h1>
-<h3 align="center">Software &amp; AI Engineer</h3>
+<p align="center"><strong>Software &amp; AI Engineer</strong></p>
 <p align="center">Building reliable software, intelligent systems and practical AI.</p>
 
 <p align="center">
-  <a href="https://zimi.uz/"><img src="https://img.shields.io/badge/PORTFOLIO-zimi.uz-b8252c?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/zimidev"><img src="https://img.shields.io/badge/LINKEDIN-ZimiDev-b8252c?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/zimidev/"><img src="https://img.shields.io/badge/LEETCODE-ZimiDev-b8252c?style=for-the-badge" alt="LeetCode"></a>
-  <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-b8252c?style=for-the-badge" alt="CV"></a>
+  <a href="https://zimi.uz/"><img src="./assets/profile-v5/links/portfolio.svg" alt="Portfolio" width="124" height="44"></a>
+  <a href="https://linkedin.com/in/zimidev"><img src="./assets/profile-v5/links/linkedin.svg" alt="LinkedIn" width="124" height="44"></a>
+  <a href="https://leetcode.com/u/zimidev/"><img src="./assets/profile-v5/links/leetcode.svg" alt="LeetCode" width="124" height="44"></a>
+  <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf"><img src="./assets/profile-v5/links/cv.svg" alt="CV" width="124" height="44"></a>
 </p>
+
+<p align="center"><a href="#github-statistics">Statistics</a> · <a href="#selected-work">Projects</a> · <a href="#engineering-in-practice">Experience</a> · <a href="#open-source-contributions">Open source</a> · <a href="#education--milestones">Education</a></p>
 
 <h2>GitHub statistics</h2>
 
 <p align="center">
-  <img src="./assets/profile-v5/stats/dashboard.svg" alt="ZimiDev engineering dashboard: contributions, commits, repositories, merged pull requests, stars, followers, streaks, contribution calendar, monthly activity and language distribution" width="100%">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/profile-v5/stats/dashboard-mobile.svg">
+    <img src="./assets/profile-v5/stats/dashboard.svg" alt="ZimiDev engineering dashboard: contributions, commits, repositories, merged pull requests, stars, followers, streaks, contribution calendar, monthly activity and language distribution" width="100%">
+  </picture>
 </p>
 
 <details>
-<summary><b>View detailed statistics</b> — all metrics, languages and top repositories</summary>
+<summary><b>View detailed statistics</b></summary>
+
+<p><a href="./assets/profile-v5/stats/metrics.md"><strong>All metrics in accessible text</strong></a> — exact counts, full language breakdown, monthly activity and top repositories.</p>
 
 <p align="center"><img src="./assets/profile-v5/stats/overview.svg" alt="Public GitHub overview: repository, star, fork, follower, gist, pull request, issue and review counts" width="560"></p>
 
@@ -36,19 +43,19 @@
 
 </details>
 
-<p align="center"><sub>GitHub API · refreshed every six hours · public data · activity covers the trailing 12 months.</sub></p>
-<p align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev">Pull requests</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode</a></p>
+<p align="center"><sub>GitHub API · updated every six hours · activity: past 12 months · repository and PR totals: public.</sub></p>
+<p align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev">Pull requests</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a> · <a href="./assets/profile-v5/stats/metrics.md">Text statistics</a></p>
 
 <h2>Selected work</h2>
 
 <h3><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></h3>
-<p align="center"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" alt="YOLO Webcam browser object detection" width="520"></a></p>
 <p>Local browser object detection. Fast: 80 classes; Full: up to 1,500 labels. No video upload.</p>
+<p align="center"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/profile-v4/yolo.png" alt="YOLO Webcam browser object detection" width="640"></a></p>
 <p><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam#-speed">Benchmarks</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></p>
 
 <h3><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></h3>
-<p align="center"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow-v1-results.jpg" alt="SociMorrow simulated strategy comparison" width="640"></a></p>
 <p>Open-source Decision Lab for repeatable synthetic-agent strategy comparisons. Not a real-world forecast.</p>
+<p align="center"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/profile-v4/socimorrow-v1-results.jpg" alt="SociMorrow simulated strategy comparison" width="640"></a></p>
 <p><a href="https://zimidev.github.io/socimorrow/">Rule-based demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">v1 release</a> · <a href="https://github.com/zimiDev/socimorrow/actions">CI</a></p>
 
 <ul>
@@ -66,10 +73,10 @@
 <p><b>Upward</b> · AI-powered job recommendations — contributed to backend development, job listing integration, PostgreSQL storage and Gemini API matching.</p>
 
 <h2>Technical expertise</h2>
-<p><b>Backend &amp; databases</b> — Python · FastAPI · REST APIs · SQLAlchemy · PostgreSQL · DuckDB · learning Go</p>
-<p><b>Applied AI &amp; ML</b> — LLMs · Gemini API · YOLO · OpenCV · PyTorch · ONNX Runtime</p>
-<p><b>Frontend &amp; delivery</b> — React · TypeScript · JavaScript · Docker · Linux · GitHub Actions</p>
-<p><b>Engineering quality</b> — Git · Automated tests · pytest · Playwright · Data structures &amp; algorithms</p>
+<p><b>Backend &amp; databases</b><br>Python · FastAPI · REST APIs · SQLAlchemy · PostgreSQL · DuckDB · learning Go</p>
+<p><b>Applied AI &amp; ML</b><br>LLMs · Gemini API · YOLO · OpenCV · PyTorch · ONNX Runtime</p>
+<p><b>Frontend &amp; delivery</b><br>React · TypeScript · JavaScript · Docker · Linux · GitHub Actions</p>
+<p><b>Engineering quality</b><br>Git · Automated tests · pytest · Playwright · Data structures &amp; algorithms</p>
 
 <h2>Open-source contributions</h2>
 <p>Selected merged contributions (AI-assisted; linked PRs document verification and limitations):</p>
