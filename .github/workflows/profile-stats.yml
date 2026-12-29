@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/update_stats.py, .github/workflows/profile-stats.yml]
+    paths: [scripts/update_stats.py, tests/test_update_stats.py, .github/workflows/profile-stats.yml]
 concurrency:
   group: profile-stats
   cancel-in-progress: false
@@ -16,13 +16,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p 'test_update_stats.py'
       - run: python3 scripts/update_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
-          git add assets/profile-v4/streak.svg
+          git add assets/profile-v4/streak.svg assets/profile-v5/stats/
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update profile stats"
+          git pull --rebase
           git push
