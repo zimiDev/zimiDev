@@ -4,33 +4,33 @@ Updated 29 Dec 2026 UTC · automatically refreshed every six hours.
 
 ## Public repository and search totals
 
-- **Public repos:** 31
+- **Public repos:** 35
 - **Original repos:** 19
-- **Forked repos:** 12
+- **Forked repos:** 16
 - **Archived repos:** 8
 - **Stars received:** 30
 - **Forks received:** 0
 - **Followers:** 2
 - **Following:** 1
 - **Public gists:** 0
-- **Public prs:** 53
-- **Merged prs:** 48
-- **Open prs:** 4
+- **Public prs:** 61
+- **Merged prs:** 50
+- **Open prs:** 10
 - **Public issues:** 4
 - **Closed issues:** 1
 - **Prs reviewed:** 0
 
 ## Contribution activity (trailing 12 months)
 
-- **Contributions:** 1,074
+- **Contributions:** 1,101
 - **Active days:** 59
 - **Current streak:** 9 days
 - **Longest streak:** 9 days
-- **Commits:** 755
-- **Prs:** 53
+- **Commits:** 770
+- **Prs:** 61
 - **Issues:** 4
 - **Pr reviews:** 0
-- **Repositories created:** 30
+- **Repositories created:** 34
 
 ## Monthly contributions
 
@@ -48,13 +48,13 @@ The first and last months may be partial.
 - 2026-09: **35**
 - 2026-10: **10**
 - 2026-11: **29**
-- 2026-12: **761**
+- 2026-12: **788**
 
 ## Languages
 
 GitHub Linguist bytes in public, owned, non-fork repositories (not a proficiency score).
 
-- Python: **50.6%** (3,024,405 bytes)
+- Python: **50.9%** (3,050,249 bytes)
 - TypeScript: **17.6%** (1,053,138 bytes)
 - JavaScript: **11.0%** (658,196 bytes)
 - Vue: **10.4%** (623,953 bytes)
