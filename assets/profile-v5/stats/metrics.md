@@ -54,12 +54,12 @@ The first and last months may be partial.
 
 GitHub Linguist bytes in public, owned, non-fork repositories (not a proficiency score).
 
-- Python: **51.2%** (3,118,878 bytes)
-- TypeScript: **17.3%** (1,053,138 bytes)
-- JavaScript: **11.1%** (674,667 bytes)
+- Python: **51.1%** (3,125,424 bytes)
+- TypeScript: **17.2%** (1,053,138 bytes)
+- JavaScript: **11.2%** (682,898 bytes)
 - Vue: **10.2%** (623,953 bytes)
-- HTML: **8.0%** (486,174 bytes)
-- CSS: **1.9%** (112,688 bytes)
+- HTML: **8.0%** (487,364 bytes)
+- CSS: **2.1%** (126,273 bytes)
 - Shell: **0.1%** (8,685 bytes)
 - Jupyter Notebook: **0.1%** (4,369 bytes)
 - Dockerfile: **0.1%** (3,896 bytes)
