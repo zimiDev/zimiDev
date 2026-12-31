@@ -13,21 +13,21 @@ Updated 31 Dec 2026 UTC · automatically refreshed every six hours.
 - **Followers:** 2
 - **Following:** 1
 - **Public gists:** 0
-- **Public prs:** 70
-- **Merged prs:** 58
-- **Open prs:** 11
+- **Public prs:** 71
+- **Merged prs:** 60
+- **Open prs:** 10
 - **Public issues:** 4
 - **Closed issues:** 1
 - **Prs reviewed:** 0
 
 ## Contribution activity (trailing 12 months)
 
-- **Contributions:** 1,153
+- **Contributions:** 1,156
 - **Active days:** 61
 - **Current streak:** 11 days
 - **Longest streak:** 11 days
-- **Commits:** 809
-- **Prs:** 70
+- **Commits:** 811
+- **Prs:** 71
 - **Issues:** 4
 - **Pr reviews:** 0
 - **Repositories created:** 38
@@ -48,7 +48,7 @@ The first and last months may be partial.
 - 2026-09: **35**
 - 2026-10: **10**
 - 2026-11: **29**
-- 2026-12: **840**
+- 2026-12: **843**
 
 ## Languages
 
