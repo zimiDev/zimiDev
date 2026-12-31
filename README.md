@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://zimi.uz/"><img src="./assets/cinema/banner.jpg" alt="Azimjon Yusupov, Software and AI Engineer: crimson marble portrait holding a laptop. Opens zimi.uz" width="100%"></a>
+</p>
+
 <h1 align="center">Azimjon Yusupov</h1>
 <p align="center"><strong>Software &amp; AI Engineer</strong> · ZimiDev · Tashkent, Uzbekistan</p>
 <p align="center">Backend systems, applied AI and reliable software.</p>
