@@ -4,8 +4,8 @@ Updated 31 Dec 2026 UTC · automatically refreshed every six hours.
 
 ## Public repository and search totals
 
-- **Public repos:** 39
-- **Original repos:** 20
+- **Public repos:** 40
+- **Original repos:** 21
 - **Forked repos:** 19
 - **Archived repos:** 8
 - **Stars received:** 30
@@ -13,24 +13,24 @@ Updated 31 Dec 2026 UTC · automatically refreshed every six hours.
 - **Followers:** 2
 - **Following:** 1
 - **Public gists:** 0
-- **Public prs:** 71
-- **Merged prs:** 60
-- **Open prs:** 10
+- **Public prs:** 80
+- **Merged prs:** 64
+- **Open prs:** 15
 - **Public issues:** 4
 - **Closed issues:** 1
 - **Prs reviewed:** 0
 
 ## Contribution activity (trailing 12 months)
 
-- **Contributions:** 1,156
+- **Contributions:** 1,208
 - **Active days:** 61
 - **Current streak:** 11 days
 - **Longest streak:** 11 days
-- **Commits:** 811
-- **Prs:** 71
+- **Commits:** 846
+- **Prs:** 80
 - **Issues:** 4
 - **Pr reviews:** 0
-- **Repositories created:** 38
+- **Repositories created:** 39
 
 ## Monthly contributions
 
@@ -48,17 +48,17 @@ The first and last months may be partial.
 - 2026-09: **35**
 - 2026-10: **10**
 - 2026-11: **29**
-- 2026-12: **843**
+- 2026-12: **895**
 
 ## Languages
 
 GitHub Linguist bytes in public, owned, non-fork repositories (not a proficiency score).
 
-- Python: **51.1%** (3,125,424 bytes)
+- Python: **51.1%** (3,135,677 bytes)
 - TypeScript: **17.2%** (1,053,138 bytes)
-- JavaScript: **11.2%** (682,898 bytes)
+- JavaScript: **11.2%** (684,856 bytes)
 - Vue: **10.2%** (623,953 bytes)
-- HTML: **8.0%** (487,364 bytes)
+- HTML: **8.0%** (489,803 bytes)
 - CSS: **2.1%** (126,273 bytes)
 - Shell: **0.1%** (8,685 bytes)
 - Jupyter Notebook: **0.1%** (4,369 bytes)
