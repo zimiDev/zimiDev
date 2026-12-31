@@ -53,7 +53,7 @@
 <ol>
 <li><b>Test</b> — checks run automatically on GitHub when the code of my public projects changes, plus security scans in SociMorrow. <code>GitHub Actions</code> <code>pytest</code> <code>CodeQL</code> <code>pip-audit</code> <a href="https://github.com/zimiDev/socimorrow/tree/main/.github/workflows">SociMorrow workflows</a></li>
 <li><b>Package</b> — apps are packed with what they need to run, and can report whether they are healthy. <code>Docker</code> <code>Docker Compose</code> <code>Health checks</code> <a href="https://github.com/zimiDev/zimi-studio/blob/main/Dockerfile">ZIMI Studio Dockerfile</a></li>
-<li><b>Release</b> — on Kingdom LMS &amp; ERP, automated tests must pass and the database is backed up before each deployment. <code>GitHub Actions</code> <code>Backups</code> <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf">Details in CV</a></li>
+<li><b>Release</b> — for Kingdom Educational Center’s internal business software, automated tests must pass and the database is backed up before each deployment. <code>GitHub Actions</code> <code>Backups</code> <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf">Details in CV</a></li>
 <li><b>Run</b> — Linux servers with a web server in front for secure HTTPS connections; UZEX AI includes a deploy script for this setup. <code>Linux</code> <code>Nginx</code> <code>Caddy</code> <a href="https://github.com/zimiDev/uzex-ai/blob/main/deploy.sh">UZEX AI deploy script</a></li>
 </ol>
 
@@ -97,9 +97,10 @@
 <p>ResNet-18 transfer learning: binary baseline 60/60; three-class research run 135/135 on within-source held-out images, not independent validation. <a href="https://github.com/zimiDev/bird-vs-forest#-demo">Demo guide</a>.</p>
 
 <h2>Engineering in practice</h2>
-<p><b>Kingdom LMS &amp; ERP</b> · Education-management software</p>
+<p><b>Kingdom Educational Center</b> · Business process automation</p>
 <p>I work on business software with FastAPI, PostgreSQL, React and Docker, including role-based access, database migrations, tests, financial workflows and maintainable release processes. The production codebase is private; customer data, credentials and proprietary code are not shared.</p>
 <p><a href="./docs/education-management-case-study.md">Read the public-safe engineering case study</a> (public mock prototype, not production metrics).</p>
+<p><b>Lingvex &amp; Bold Steps</b> · Web platforms for education brands.</p>
 <p><b>Upward</b> · AI-powered job recommendations — contributed to backend development, job listing integration, PostgreSQL storage and Gemini API matching.</p>
 
 <h2>Technical expertise</h2>
