@@ -4,25 +4,37 @@
 
 <h1 align="center">Azimjon Yusupov</h1>
 <p align="center"><strong>Software &amp; AI Engineer</strong> · ZimiDev · Tashkent, Uzbekistan</p>
-<p align="center">Backend systems, applied AI and reliable software.</p>
+<p align="center">I build business software, AI-powered tools and practical open-source projects.</p>
 <p align="center"><a href="https://zimi.uz/">Portfolio</a> · <a href="https://zimi.uz/cv/Azimjon_Yusupov_ML_AI_Engineer_CV.pdf">Résumé</a> · <a href="https://linkedin.com/in/zimidev">LinkedIn</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode</a></p>
 
 <hr>
 
 <h2>Engineering in practice</h2>
 <p><strong>Kingdom Educational Center</strong> · Business process automation</p>
-<p>I build backend systems with FastAPI, PostgreSQL and React, including role-based access, data migrations, billing workflows and automated tests. I also developed web platforms for Lingvex and Bold Steps.</p>
+<p>I develop software that helps education centers manage students, attendance, scheduling and payments. I work with Python, FastAPI, PostgreSQL and React, and have built websites for Lingvex and Bold Steps.</p>
 <p><a href="./docs/education-management-case-study.md">Public engineering case study</a> · <a href="https://zimi.uz/">Professional experience</a></p>
 <p><sub>The production software is private. The case study uses a public mock prototype, not production metrics.</sub></p>
 
 <h2>Selected work</h2>
-<p><strong><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></strong> · AI decision lab<br>Repeatable multi-agent simulations for comparing strategies. Synthetic scenarios, not real-world forecasts.<br><a href="https://zimidev.github.io/socimorrow/">Live demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">v1.0.0 release</a></p>
-
-<p><strong><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></strong> · Computer vision<br>Local browser object detection with 80 fast-mode classes and up to 1,500 full-mode labels.<br><a href="https://zimidev.github.io/yolo-webcam/">Live demo</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">CI</a></p>
-
-<p><strong><a href="https://github.com/zimiDev/snapdesk">SnapDesk</a></strong> · Desktop interaction<br>Use a finger snap to hide and restore windows. Windows and Linux GNOME 50; Windows installation and basic operation tested by me on 31 December 2026. Visual and sound effects still need refinement.<br><a href="https://github.com/zimiDev/snapdesk#install-on-windows">Install</a> · <a href="https://github.com/zimiDev/snapdesk/actions">CI</a></p>
-
-<p><strong><a href="https://github.com/zimiDev/zimi-studio">ZIMI Studio</a></strong> · Video engineering<br>A local multi-track video editor with FFmpeg rendering and optional AI editor agents. Development project.<br><a href="https://github.com/zimiDev/zimi-studio">Source &amp; documentation</a></p>
+<p>Four projects, each built to solve a different problem.</p>
+<table width="100%">
+<tr>
+<td width="32%" valign="middle" align="center"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/cinema/socimorrow.jpg" alt="SociMorrow strategy comparison illustration" width="180"></a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></strong> · AI decision lab<br>Compare how synthetic groups respond to different decisions. A simulation, not a real-world prediction.<br><a href="https://zimidev.github.io/socimorrow/">Try the demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">Release</a></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/cinema/yolo.jpg" alt="YOLO detecting a bus and people" width="180"></a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/yolo-webcam">YOLO Webcam</a></strong> · Computer vision<br>Recognize objects in your camera directly in the browser. No video upload; 80 fast-mode classes and up to 1,500 full-mode labels.<br><a href="https://zimidev.github.io/yolo-webcam/">Try the demo</a> · <a href="https://github.com/zimiDev/yolo-webcam/actions">Tests</a></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/zimiDev/snapdesk"><img src="./assets/cinema/snapdesk.svg" alt="SnapDesk diagram: hide and restore desktop windows" width="180"></a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/snapdesk">SnapDesk</a></strong> · Desktop utility<br>Snap your fingers to hide your windows. Snap again to restore them. Basic Windows operation tested on 31 December 2026; visual and sound effects are being refined.<br><a href="https://github.com/zimiDev/snapdesk#install-on-windows">Install</a> · <a href="https://github.com/zimiDev/snapdesk/actions">Tests</a></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/zimiDev/zimi-studio"><img src="./assets/cinema/studio.jpg" alt="ZIMI Studio video-editing illustration" width="180"></a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/zimi-studio">ZIMI Studio</a></strong> · Video engineering<br>A local video editor with a timeline, FFmpeg rendering and optional AI editing agents. In development.<br><a href="https://github.com/zimiDev/zimi-studio">Source &amp; documentation</a></td>
+</tr>
+</table>
 
 <details>
 <summary>More projects</summary>
@@ -32,7 +44,7 @@
 </details>
 
 <h2>Open-source contributions</h2>
-<p>Selected merged contributions with public evidence (AI-assisted; linked PRs document verification and limitations).</p>
+<p>Fixes accepted by other open-source maintainers (AI-assisted; linked PRs document verification and limitations).</p>
 <ul>
 <li><a href="https://github.com/YuSabo90002/typsphinx/pull/280">Typsphinx #280</a> — preserved image alt text in Typst output; merged with 17 passing checks. <a href="https://github.com/YuSabo90002/typsphinx/pull/291">Changelog credit</a>.</li>
 <li><a href="https://github.com/AtsukiMC/WinHarbor/pull/40">WinHarbor #40</a> — bilingual compatibility records and regression tests. Credited in <a href="https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2">v3.6.2 release notes</a>.</li>
@@ -44,7 +56,7 @@
 <h2>Technical stack</h2>
 <p><strong>Backend:</strong> Python · FastAPI · PostgreSQL · SQLAlchemy · REST APIs<br>
 <strong>AI / ML:</strong> PyTorch · OpenCV · YOLO · LLMs · Gemini API · ONNX Runtime<br>
-<strong>Software delivery:</strong> React · TypeScript · Linux · Docker · GitHub Actions · pytest · Playwright<br>
+<strong>Web &amp; deployment:</strong> React · TypeScript · Linux · Docker · GitHub Actions · pytest · Playwright<br>
 <strong>Foundations:</strong> Data structures and algorithms · C++ · learning Go</p>
 
 <h2>GitHub statistics</h2>
