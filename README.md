@@ -3,9 +3,10 @@
 </p>
 
 <h1 align="center">ZimiDev</h1>
-<p align="center">Azimjon Yusupov</p>
+<p align="center">Azimjon Yusupov · also known as Zimi</p>
 <p align="center"><strong>Software &amp; AI Engineer</strong> · Tashkent, Uzbekistan</p>
 <p align="center">Building reliable software, intelligent systems and practical AI.</p>
+<p align="center">Personal portfolio: <a href="https://zimi.uz/">zimi.uz</a></p>
 
 <p align="center">
   <a href="https://zimi.uz/"><img src="./assets/profile-v5/links/portfolio.svg" alt="Portfolio" width="124" height="44"></a>
