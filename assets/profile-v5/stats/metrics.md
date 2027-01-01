@@ -1,6 +1,6 @@
 # GitHub statistics
 
-Updated 31 Dec 2026 UTC · automatically refreshed every six hours.
+Updated 01 Jan 2027 UTC · automatically refreshed every six hours.
 
 ## Public repository and search totals
 
@@ -14,19 +14,19 @@ Updated 31 Dec 2026 UTC · automatically refreshed every six hours.
 - **Following:** 1
 - **Public gists:** 0
 - **Public prs:** 80
-- **Merged prs:** 64
-- **Open prs:** 15
+- **Merged prs:** 65
+- **Open prs:** 14
 - **Public issues:** 4
 - **Closed issues:** 1
 - **Prs reviewed:** 0
 
 ## Contribution activity (trailing 12 months)
 
-- **Contributions:** 1,208
-- **Active days:** 61
-- **Current streak:** 11 days
-- **Longest streak:** 11 days
-- **Commits:** 846
+- **Contributions:** 1,214
+- **Active days:** 62
+- **Current streak:** 12 days
+- **Longest streak:** 12 days
+- **Commits:** 852
 - **Prs:** 80
 - **Issues:** 4
 - **Pr reviews:** 0
@@ -49,6 +49,7 @@ The first and last months may be partial.
 - 2026-10: **10**
 - 2026-11: **29**
 - 2026-12: **895**
+- 2027-01: **6**
 
 ## Languages
 
@@ -58,7 +59,7 @@ GitHub Linguist bytes in public, owned, non-fork repositories (not a proficiency
 - TypeScript: **17.2%** (1,053,138 bytes)
 - JavaScript: **11.2%** (684,856 bytes)
 - Vue: **10.2%** (623,953 bytes)
-- HTML: **8.0%** (489,803 bytes)
+- HTML: **8.0%** (489,813 bytes)
 - CSS: **2.1%** (126,273 bytes)
 - Shell: **0.1%** (8,685 bytes)
 - Jupyter Notebook: **0.1%** (4,369 bytes)
