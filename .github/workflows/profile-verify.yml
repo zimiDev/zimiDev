@@ -2,7 +2,7 @@ name: Profile verification
 on:
   pull_request:
     branches: [main]
-    paths: [README.md, assets/profile-v5/**, tests/**, scripts/update_stats.py, .github/workflows/profile-verify.yml]
+    paths: [README.md, assets/**, docs/**, tests/**, scripts/**, .github/workflows/profile-verify.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,6 +20,6 @@ jobs:
       - name: Install browser test driver
         run: python3 -m pip install playwright==1.62.0
       - name: Unit tests
-        run: python3 -m unittest discover -s tests -p test_update_stats.py
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Responsive README checks
         run: python3 tests/check_profile_layout.py
