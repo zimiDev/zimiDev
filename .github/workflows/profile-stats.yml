@@ -1,11 +1,7 @@
 name: Update profile stats
 on:
-  schedule:
-    - cron: "17 */6 * * *" # Four refreshes per day (UTC)
+  # The README no longer embeds these cards, so they are refreshed only on demand.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [README.md, scripts/update_stats.py, tests/test_update_stats.py, tests/check_profile_layout.py, .github/workflows/profile-stats.yml]
 concurrency:
   group: profile-stats
   cancel-in-progress: false

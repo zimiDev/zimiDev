@@ -20,7 +20,7 @@
 <table width="100%">
 <tr>
 <td width="32%" valign="middle" align="center"><a href="https://github.com/zimiDev/socimorrow"><img src="./assets/cinema/socimorrow.jpg" alt="SociMorrow strategy comparison illustration" width="180"></a></td>
-<td valign="middle"><strong><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></strong> · AI decision lab<br>Compare how synthetic groups respond to different decisions. A simulation, not a real-world prediction.<br><a href="https://zimidev.github.io/socimorrow/">Try the demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">Release</a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/socimorrow">SociMorrow</a></strong> · AI decision lab<br>Compare how synthetic groups respond to different decisions. A simulation, not a real-world prediction. Started from <a href="https://github.com/666ghj/MiroFish">MiroFish</a>; the native engine and Decision Lab are my work.<br><a href="https://zimidev.github.io/socimorrow/">Try the demo</a> · <a href="https://github.com/zimiDev/socimorrow/releases/tag/v1.0.0">Release</a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/zimiDev/yolo-webcam"><img src="./assets/cinema/yolo.jpg" alt="YOLO detecting a bus and people" width="180"></a></td>
@@ -44,29 +44,20 @@
 </details>
 
 <h2>Open-source contributions</h2>
-<p>Fixes accepted by other open-source maintainers (AI-assisted; linked PRs document verification and limitations).</p>
+<p>Ten pull requests merged into nine projects by their maintainers as of January 2027 (AI-assisted; each PR documents its checks and limitations). A few of them:</p>
 <ul>
 <li><a href="https://github.com/YuSabo90002/typsphinx/pull/280">Typsphinx #280</a> — preserved image alt text in Typst output; merged with 17 passing checks. <a href="https://github.com/YuSabo90002/typsphinx/pull/291">Changelog credit</a>.</li>
 <li><a href="https://github.com/AtsukiMC/WinHarbor/pull/40">WinHarbor #40</a> — bilingual compatibility records and regression tests. Credited in <a href="https://github.com/AtsukiMC/WinHarbor/releases/tag/v3.6.2">v3.6.2 release notes</a>.</li>
 <li><a href="https://github.com/cyberazy/appsec-research-library/pull/9">AppSec Research Library #9</a> — keyboard focus after pagination; maintainer verified screen-reader behavior.</li>
 <li><a href="https://github.com/ppsudipta/HTTP-Release-Gate/pull/18">HTTP Release Gate #18</a> — regression tests for complete and interrupted chunked HTTP responses.</li>
 </ul>
-<p><a href="https://github.com/pulls?q=is%3Apr+author%3AzimiDev+-user%3AzimiDev">All external pull requests</a> · <a href="https://github.com/zimiDev/yearbook">2026 evidence archive</a></p>
+<p><a href="https://github.com/search?q=author%3AzimiDev+-user%3AzimiDev+is%3Apr&amp;type=pullrequests">All external pull requests</a> · <a href="https://github.com/zimiDev/yearbook">2026 evidence archive</a></p>
 
 <h2>Technical stack</h2>
 <p><strong>Backend:</strong> Python · FastAPI · PostgreSQL · SQLAlchemy · REST APIs<br>
 <strong>AI / ML:</strong> PyTorch · OpenCV · YOLO · LLMs · Gemini API · ONNX Runtime<br>
 <strong>Web &amp; deployment:</strong> React · TypeScript · Linux · Docker · GitHub Actions · pytest · Playwright<br>
 <strong>Foundations:</strong> Data structures and algorithms · C++ · learning Go</p>
-
-<h2>GitHub statistics</h2>
-<p align="center"><img src="./assets/profile-v5/stats/activity.svg" alt="GitHub contributions, active days, streaks and commits" width="460"></p>
-<p align="center"><sub>Automatically refreshed every six hours · Activity over the trailing 12 months.</sub></p>
-<details>
-<summary><strong>Full GitHub dashboard</strong></summary>
-<p align="center"><picture><source media="(max-width: 767px)" srcset="./assets/profile-v5/stats/dashboard-mobile.svg"><img src="./assets/profile-v5/stats/dashboard.svg" alt="Full GitHub engineering dashboard with contribution activity and language breakdown" width="100%"></picture></p>
-<p><a href="./assets/profile-v5/stats/metrics.md">Accessible text statistics</a> · <a href="https://github.com/zimiDev/zimiDev/actions/workflows/profile-stats.yml">Stats workflow</a></p>
-</details>
 
 <h2>Education &amp; learning</h2>
 <p><strong>PDP University</strong> · AI Solutions &amp; Applications, scholarship recipient (2025)<br>PDP Academy — C++ and algorithms · <a href="./assets/cert_42uz.jpg">42.uz Express Algorithm</a> · <a href="https://leetcode.com/u/zimidev/">LeetCode</a> · Google Cloud Introduction to Responsible AI</p>

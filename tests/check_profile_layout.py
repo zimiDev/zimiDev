@@ -1,6 +1,6 @@
 """Offline responsive QA for the authored README, using the runner's Chrome.
 
-This validates the README's layout, picture breakpoint, links and assets; it
+This validates the README's layout, links and assets; it
 does not emulate or reproduce GitHub's proprietary outer profile interface.
 """
 import html
@@ -25,8 +25,6 @@ def heading(match):
 
 def main():
     body=README.read_text()
-    if "dashboard-mobile.svg" not in body:
-        raise RuntimeError("Responsive dashboard is missing from README")
     chrome=next((p for n in ("google-chrome","google-chrome-stable","chromium","chromium-browser") if (p:=shutil.which(n))),None)
     if not chrome:raise RuntimeError("Chrome is required for responsive layout QA")
     body=re.sub(r"<(h[23])>(.*?)</\1>",heading,body)
@@ -35,7 +33,6 @@ def main():
     # Each viewport is a real top-level browser page, not a concurrently loaded
     # iframe. Await navigation, then image decoding with a real-time deadline.
     check_js = """async (width) => {
-      const im = document.querySelector('picture img');
       const images = [...document.images];
       let timer;
       try {
@@ -56,7 +53,6 @@ def main():
       const m = {
         width,
         actualWidth: window.innerWidth,
-        selected: im.currentSrc.split('/').pop(),
         loaded: images.every(i => i.complete && i.naturalWidth > 0),
         overflow: document.documentElement.scrollWidth > window.innerWidth ||
           main.scrollWidth > main.clientWidth,
@@ -66,7 +62,6 @@ def main():
         details: opened && !details.open
       };
       m.pass = m.actualWidth === width &&
-        m.selected === (width <= 767 ? 'dashboard-mobile.svg' : 'dashboard.svg') &&
         m.loaded && !m.overflow && !m.brokenAnchors.length && m.details;
       return m;
     }"""
