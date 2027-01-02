@@ -31,8 +31,8 @@
 <td valign="middle"><strong><a href="https://github.com/zimiDev/snapdesk">SnapDesk</a></strong> · Desktop utility<br>Snap your fingers to hide your windows. Snap again to restore them. Basic Windows operation tested on 31 December 2026; visual and sound effects are being refined.<br><a href="https://github.com/zimiDev/snapdesk#install-on-windows">Install</a> · <a href="https://github.com/zimiDev/snapdesk/actions">Tests</a></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><a href="https://github.com/zimiDev/zimi-studio"><img src="./assets/cinema/studio.jpg" alt="ZIMI Studio video-editing illustration" width="180"></a></td>
-<td valign="middle"><strong><a href="https://github.com/zimiDev/zimi-studio">ZIMI Studio</a></strong> · Video engineering<br>A local video editor with a timeline, FFmpeg rendering and optional AI editing agents. In development.<br><a href="https://github.com/zimiDev/zimi-studio">Source &amp; documentation</a></td>
+<td align="center" valign="middle"><a href="https://github.com/zimiDev/vidrok"><img src="./assets/cinema/studio.jpg" alt="VIDROK video-editing illustration" width="180"></a></td>
+<td valign="middle"><strong><a href="https://github.com/zimiDev/vidrok">VIDROK</a></strong> · Video engineering<br>A local video editor with a timeline, FFmpeg rendering and optional AI editing agents. In development.<br><a href="https://github.com/zimiDev/vidrok">Source &amp; documentation</a></td>
 </tr>
 </table>
 
